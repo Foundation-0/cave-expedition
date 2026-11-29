@@ -1357,7 +1357,7 @@ def paired_sign_flip_diffs_p(
     n = len(diffs)
     require_ok(n >= 4, "PERM_LEN", "Need >=4 paired diffs")
     d_list = [float(x) for x in diffs]
-    obs = sum(d_list) / float(n)
+    obs = math.fsum(d_list) / float(n)
     nonzero = [d for d in d_list if d != 0.0]
     gains = sum(1 for d in d_list if d > 0.0)
     losses = sum(1 for d in d_list if d < 0.0)
@@ -1386,9 +1386,9 @@ def paired_sign_flip_diffs_p(
 def _mean_std(vals: Sequence[float]) -> dict[str, float]:
     n = len(vals)
     require_ok(n >= 1, "EMPTY_STATS", "Empty mean_std input")
-    m = sum(vals) / float(n)
+    m = math.fsum(vals) / float(n)
     if n >= 2:
-        var = sum((x - m) ** 2 for x in vals) / float(n - 1)
+        var = math.fsum((x - m) ** 2 for x in vals) / float(n - 1)
         sd = math.sqrt(max(var, 0.0))
     else:
         sd = 0.0
@@ -1422,7 +1422,7 @@ def _mean_vecs(vecs: Sequence[Sequence[float]]) -> list[float]:
     n = len(vecs[0])
     require_ok(all(len(v) == n for v in vecs), "VEC_LEN", "Unequal vector lengths in _mean_vecs")
     m = float(len(vecs))
-    return [sum(float(v[i]) for v in vecs) / m for i in range(n)]
+    return [math.fsum(float(v[i]) for v in vecs) / m for i in range(n)]
 
 
 # ---------------------------------------------------------------------------
@@ -1686,7 +1686,7 @@ def derive_verdict_from_outcomes(
         require_ok(lctc_layer_bytes == lctc_b, "LQ_LCTC_SUM", f"LoopQuant layer LCTC bytes {lctc_layer_bytes} != {lctc_b}")
         require_ok(abs(min_cut - round(min(layer_cuts), 2)) <= 0.02, "LQ_MIN_CUT", "LoopQuant min_func_mse_cut_pct mismatch")
         require_ok(abs(max_cut - round(max(layer_cuts), 2)) <= 0.02, "LQ_MAX_CUT", "LoopQuant max_func_mse_cut_pct mismatch")
-        require_ok(abs(mean_cut - round(sum(layer_cuts) / float(len(layer_cuts)), 2)) <= 0.02, "LQ_MEAN_CUT", "LoopQuant mean_func_mse_cut_pct mismatch")
+        require_ok(abs(mean_cut - round(math.fsum(layer_cuts) / float(len(layer_cuts)), 2)) <= 0.02, "LQ_MEAN_CUT", "LoopQuant mean_func_mse_cut_pct mismatch")
 
     arm_summaries: dict[str, Any] = {}
     wt2_tokens_total = 0
@@ -1707,11 +1707,11 @@ def derive_verdict_from_outcomes(
         wt2_tokens_total += int(wt_tok)
         ce = choice_eval[arm]
         arm_entry: dict[str, Any] = {
-            "arc_easy_acc_norm": _require_finite(sum(ae_acc) / float(len(ae_acc)), f"{arm}.ae_acc"),
-            "arc_easy_acc_01": _require_finite(sum(ae_a01) / float(len(ae_a01)), f"{arm}.ae_a01"),
-            "arc_easy_l_ans": _require_finite(sum(ae_la) / float(len(ae_la)), f"{arm}.ae_la"),
-            "arc_chal_acc_norm": _require_finite(sum(ac_acc) / float(len(ac_acc)), f"{arm}.ac_acc") if ac_acc else 0.0,
-            "all_acc_norm": _require_finite(sum(all_acc) / float(len(all_acc)), f"{arm}.all_acc"),
+            "arc_easy_acc_norm": _require_finite(math.fsum(ae_acc) / float(len(ae_acc)), f"{arm}.ae_acc"),
+            "arc_easy_acc_01": _require_finite(math.fsum(ae_a01) / float(len(ae_a01)), f"{arm}.ae_a01"),
+            "arc_easy_l_ans": _require_finite(math.fsum(ae_la) / float(len(ae_la)), f"{arm}.ae_la"),
+            "arc_chal_acc_norm": _require_finite(math.fsum(ac_acc) / float(len(ac_acc)), f"{arm}.ac_acc") if ac_acc else 0.0,
+            "all_acc_norm": _require_finite(math.fsum(all_acc) / float(len(all_acc)), f"{arm}.all_acc"),
             "arc_easy_choice_acc": float(ce["arc_easy_choice_acc"]),
             "arc_easy_choice_kl_to_k1": float(ce["arc_easy_choice_kl_to_k1"]),
             "arc_easy_choice_ent": float(ce["arc_easy_choice_ent"]),
@@ -1807,7 +1807,7 @@ def derive_verdict_from_outcomes(
             if len(k2_ac) >= 4 else {"n": 0, "mean_delta": 0.0, "gains": 0, "losses": 0, "p_one_sided": 1.0}
         )
 
-        wt_mean = sum(wt_vals) / float(len(wt_vals))
+        wt_mean = math.fsum(wt_vals) / float(len(wt_vals))
         family_summaries[fam] = {
             "runs": runs,
             "zero_task_labels": z_lbls,
