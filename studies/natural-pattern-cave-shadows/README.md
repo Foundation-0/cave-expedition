@@ -1,8 +1,10 @@
 # Natural-Pattern Tomography, Activation-Gram Error Feedback & Cave-Shadow Falsifications
 
-Self-contained, CPU-only, pure-Python standard-library study and offline verifier reproducing four empirical tomography and cave-shadow falsification arcs alongside exact zero-float $\mathbb{Z}/\mathbb{Q}$ foundations (`WEIGHTS=0`, zero binary audio/parquet artifacts committed).
+Self-contained, CPU-only, pure-Python standard-library study and offline verifier that records four empirical tomography and cave-shadow falsification arcs alongside exact zero-float $\mathbb{Z}/\mathbb{Q}$ foundations (`WEIGHTS=0`, zero binary audio/parquet artifacts committed).
 
-## Four Empirical & Falsification Arcs
+**What is replayed and what is recorded.** The exact `Z/Q` witnesses and three small synthetic checks (`ActGram-EF` with `Had.16.3`, the burst/chirp transform crossover, the Bayes-threshold sweep) are computed by `verify_study.py` on every run. The figures in the four arcs below come from external runs on real models and datasets. Their data and code are not in this tree, so the verifier does not replay them. It records them, recomputes every quantity derived from them (ratios, differences, `exp(NLL) = PPL`, decade span, counts, stress range), checks the stated polarity and threshold claims, and requires `README.md` and `STUDY_REPORT.md` to print the same figures as the recorded values. The receipt seal proves the receipt matches the code. It is no evidence that an arc figure is true. The provenance table is in `STUDY_REPORT.md`.
+
+## Four Empirical & Falsification Arcs (recorded figures, not replayed)
 
 1. **Weight-Cloud Cellular Geometry vs. `g=16` Gauge Absorption & Activation-Gram Error Feedback (`ActGram-EF`):**
    - **Real Cellular Geometry (`29` matrices across `Qwen2.5-1.5B` & `Gemma-4-E2B-it`):** Genuine 2D diffusion manifold clustering (`R_cell = 4.7211x` vs `0.9991` Wishart, max `12.643x`, `28/29` pure-2D label permutations `p <= 0.001`), multifractal box concavity (`Delta2_tau_fiedler = 0.0101` vs `0.0003` Wishart [`29/29` `p < 0.01`], `Delta2_tau_monna = 0.0120`), bispectral triad coherence (`C_triad = 0.4622` vs `0.1078`), tight spectral gap (`0.2549` vs `0.6533`), and zero hexagonal $A_2$ peak (`hex_fraction = 0.2917` vs `0.2952`).
@@ -19,19 +21,19 @@ Self-contained, CPU-only, pure-Python standard-library study and offline verifie
    - **Honest Cave-Shadow Falsification:** Held-out 4-regime Macro-F1 `0.4219` vs `IAAFT` `0.3491` (`p_acc = 0.0160`), silhouette `0.0023` vs `-0.0007` (`p_sil = 0.3686`), while `DCT-II` (`29.935 dB`) and `Slepian DPSS` (`28.784 dB`) exceed `Walsh-Hadamard` (`21.801 dB`) by `+8.13 dB` (`d=64`, 2-feature router `30.175 dB`; `d=16` `ActGram-EF` router `34.886 dB`, `+1.195 dB` over best fixed).
 
 4. **Chemosensory Metric Geometry & Evolutionary Taste (`4,075` `ChemTastesDB v2.1` Molecules + `5` OR Matrices):**
-   - Hyperbolic $\mathbb{H}^3$ embedding achieves `0.5046–0.5929` stress ratio vs $\mathbb{R}^3$ across human and mammalian odor spaces (`Dravnieks`, `Leffingwell`, `Saito`, `Mainland`, `Hallem`).
+   - Hyperbolic $\mathbb{H}^3$ embedding achieves `0.5046–0.6526` stress ratio vs $\mathbb{R}^3$ across human and mammalian odor spaces (`Dravnieks`, `Leffingwell`, `Saito`, `Mainland`, `Hallem`).
    - Mammalian OR matrices exhibit compressed-sensing sparsity (`Saito` `Gini = 0.9310`, `Hoyer = 0.8536`, `RIP_k3 = 1.56`; `Mainland` $r_{\text{eff}} = 3.09 / 70$).
-   - `Bitterness` topological covariance (`19.7327`) exceeds `Sweetness` (`12.5916`, `1.5671x`, `p = 0.0050`) and `Umaminess` (`7.4609`, `2.6448x`), giving pure-topology `ROC AUC = 0.6996` and an evolutionary `36.50:1` FN/FP minimax risk law under `25:1` `TAS2R:TAS1R` (`d_eff = 7.777`).
+   - `Bitterness` topological covariance (`19.7327`) exceeds `Sweetness` (`12.5916`, `1.5671x`, `p = 0.0050`) and `Umaminess` (`7.4609`, `2.6448x`), giving pure-topology `ROC AUC = 0.6996` and a recorded `36.50:1` FN/FP cost ratio under `25:1` `TAS2R:TAS1R` (`d_eff = 7.777`). The verifier checks that this ratio exceeds `25` and that `d_eff > 7`. No derivation of `36.50` is in this tree.
 
 ## Contents & Verification
 
 | File | Role |
 |---|---|
 | [`exact_operators.py`](exact_operators.py) | Pure-$\mathbb{Z}/\mathbb{Q}$ (`0` floats, `0` `ast.Div`) verifier for $C_{[16,11,4]}$, $A_{16}$ theta bounds, `7` orthogonal frames, `Had.16.3` `-3/7`, `78` Kozyrev eigenfunctions, al-Fārābī / Ibn al-Haytham / polygonal isoperimetry, `5` SMILES graphs, Gromov $\delta$, and hardened `O_NOFOLLOW` I/O |
-| [`verify_study.py`](verify_study.py) | Deterministic offline verifier executing exact $\mathbb{Q}$ checks, live `ActGram-EF`, transform-crossover, and minimax Bayes simulations, and byte-exact receipt validation |
+| [`verify_study.py`](verify_study.py) | Deterministic offline verifier executing exact $\mathbb{Q}$ checks, live `ActGram-EF` and transform-crossover checks on synthetic fixtures, a Bayes-threshold sweep, recorded-figure consistency checks (derived values and README/STUDY_REPORT agreement), and byte-exact receipt validation |
 | [`natural_pattern_cave_shadows_receipt.json`](natural_pattern_cave_shadows_receipt.json) | Canonical sealed JSON receipt (`payload_sha256` & `certificate_sha256`) |
 | [`test_natural_pattern_cave_shadows.py`](test_natural_pattern_cave_shadows.py) | Assertion-free unit, AST-hygiene, leak-scan, and R5 tamper-refusal suite (`0` stdout bytes on pass) |
-| [`STUDY_REPORT.md`](STUDY_REPORT.md) | Full technical study report and provenance table |
+| [`STUDY_REPORT.md`](STUDY_REPORT.md) | Full technical study report and provenance table (source, status, and guarding check for every figure group) |
 
 ```bash
 cd studies/natural-pattern-cave-shadows

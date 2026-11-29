@@ -57,7 +57,7 @@ Across `DBD-research-group/beans_watkins` (`held_out_eval`: `248` odontocetes, `
 
 - **Hyperbolic $\mathbb{H}^3$ Embedding:** Reduces metric embedding stress relative to Euclidean $\mathbb{R}^3$ across `5` olfactory spaces (`Dravnieks 0.5929`, `Leffingwell 0.5489`, `Saito 0.5046`, `Mainland 0.5793`, `Hallem pos 0.6526`, `p < 0.01` vs Gaussian nulls).
 - **Compressed Receptor Sensing:** `Saito` (`63 x 62`) attains `Gini = 0.9310`, `Hoyer = 0.8536`, `RIP_k3 = 1.56`; `Mainland` (`70 x 434`) attains effective rank $r_{\text{eff}} = 3.09 / 70$.
-- **Evolutionary Minimax Risk:** On `4,075` `ChemTastesDB v2.1` molecules, `Bitterness` topological covariance (`19.7327`) exceeds `Sweetness` (`12.5916`, `1.5671x`, `p = 0.0050`) and `Umaminess` (`7.4609`, `2.6448x`), giving pure-topology `ROC AUC = 0.6996` and an implied **`36.50:1`** FN/FP Bayes minimax cost ratio under `25:1` `TAS2R:TAS1R` allocation (`d_eff = 7.777`).
+- **Evolutionary Minimax Risk:** On `4,075` `ChemTastesDB v2.1` molecules, `Bitterness` topological covariance (`19.7327`) exceeds `Sweetness` (`12.5916`, `1.5671x`, `p = 0.0050`) and `Umaminess` (`7.4609`, `2.6448x`), giving pure-topology `ROC AUC = 0.6996` and a recorded **`36.50:1`** FN/FP cost ratio under `25:1` `TAS2R:TAS1R` allocation (`d_eff = 7.777`). The verifier checks only that the ratio exceeds `25` and that `d_eff > 7`; no derivation of `36.50` is in this tree.
 
 ---
 
@@ -68,3 +68,23 @@ Every pure-mathematical boundary claim above is verified in zero-float exact rat
 2. Orthogonality & Parseval completeness across `7` integer bases (`Had.16.3`, $H_{16}$, $H_{64}$, `Haar_16`, `Haar_64`, `Kozyrev_Haar_16`, `Kozyrev_Haar_64`), `Had.16.3` $t=6$ minimax `-3/7` vs Sylvester `-1/3`, `78` Vladimirov–Kozyrev $2$-adic eigenfunctions, and spike-vs-packet uncertainty duality.
 3. Classical exact-arithmetic witnesses: al-Fārābī just-intonation ratios (`9/8, 12/11, 27/22, 88/81, 4/3, 3/2`, Pythagorean comma `531441/524288`, `6/6` non-$2^{k/12}$), Ibn al-Haytham spherical aberration `3/8 > 0` vs symplectic GRIN propagator (`det = 1`, `16`-step drift `= 0`), and polygonal isoperimetric ratios (`4/3`, `9/4`).
 4. `5/5` molecular SMILES graph invariants (`benzene`, `cyclohexane`, `aspirin`, `caffeine`, `ammonium_chloride`), $2$-adic $\mathbb{Z}/8\mathbb{Z}$ ($\delta = 0$) vs $C_4$ ($\delta = 1$), and `6/6` negative tamper controls (`ORTH_FAIL`, `12-TET`, non-symplectic GRIN, nonzero-mean Kozyrev, metric triangle violation, unclosed SMILES).
+
+---
+
+## 6. Provenance Table
+
+Status key: **replayed** means `verify_study.py` computes the value on every run. **recorded** means the value is copied from an external run whose data and code are not in this tree. The verifier recomputes what is derived from recorded values and requires this report and `README.md` to print the same figures, but it does not regenerate them. Fields marked "not recorded" were not captured with the study. The receipt seal (`payload_sha256`, `certificate_sha256`) proves the receipt matches the verifier code, and is no evidence for a recorded figure.
+
+| Figure group | Source as named in the study | Count | Status | Guarding checks (`verify_study.py`) | Not recorded here |
+|---|---|---|---|---|---|
+| Exact witnesses: `C_[16,11,4]`, `A_16` ball bounds, `7` frames, `78` Kozyrev eigenfunctions, Gromov `delta`, `5` SMILES graphs | `exact_operators.py` | n/a | replayed | `run_all_exact_witnesses` | n/a |
+| `ActGram-EF` + `Had.16.3` lift on a rank-1 Gram, burst/chirp transform crossover, Bayes-threshold sweep | synthetic fixtures built in `verify_study.py` | n/a | replayed | `ACTGRAM_EF_LIFT`, `HAD_ACTGRAM_EF_LIFT`, `BURST_CROSSOVER`, `CHIRP_CROSSOVER`, `BAYES_THRESH` | n/a |
+| Arc 1: weight-cloud geometry (`R_cell`, `Delta2_tau`, `C_triad`, spectral gap, hex fraction) | `Qwen2.5-1.5B` and `Gemma-4-E2B-it` weight matrices | `29` matrices | recorded | `EMP_A1_COUNT`, `EMP_A1_NULLS`, `EMP_DOC_00`..`EMP_DOC_06` | run command, run commit, matrix list, null seeds |
+| Arc 1: `g=16` shadow and Jensen loss | transformer blocks of the same models | n/a | recorded | `EMP_A1_SHADOW` | run command, run commit |
+| Arc 1: `ActGram-EF` real-model lift, NLL and PPL | `Qwen2.5-1.5B` on WikiText-2 (NLL `2.84830` to `2.70170`); `8B` model for the `+5.867 dB` / `+6.039 dB` lifts | `28/28` and `42/42` layers | recorded | `EMP_A1_EF`, `EMP_A1_EF_DIFF`, `EMP_A1_PPL_BEFORE`, `EMP_A1_PPL_AFTER`, `EMP_A1_NLL_ORDER`, `EMP_A1_COMPOSED_ORDER` | tokenizer, eval split, `8B` model name, run command, run commit |
+| Arc 2: five invariants vs `IAAFT`, `EchoLock ICI`, crossover | `DBD-research-group/beans_watkins` | `248` odontocetes (`20` species), `54` mysticetes, `37` pinnipeds | recorded | `EMP_A2_COUNT`, `EMP_A2_DIFFS`, `EMP_A2_I4`, `EMP_A2_BEATS_IAAFT`, `EMP_A2_ICI`, `EMP_A2_P99`, `EMP_A2_CROSSOVER` | dataset revision and hash, access date, `IAAFT` seeds, run command, run commit |
+| Arc 3: atlas Macro-F1, silhouette, transform router | USCG `DVIDS 951839`, NOAA PMEL (`Bloop`, `Upsweep`, `Challenger Deep`, `52-Hz Whale`), EarthScope/NCEDC boreholes, `beans_*`, `ashraq/esc50` | `245` clips (`cal=132`, `held_out_eval=113`) | recorded | `EMP_A3_CLIPS`, `EMP_A3_DECADES`, `EMP_A3_F1`, `EMP_A3_SIL`, `EMP_A3_DCT_GAP`, `EMP_A3_ROUTER_ORDER` | URLs, access dates, per-clip hashes, run command, run commit |
+| Arc 3: `+1.195 dB` router gain over best fixed transform | same atlas | n/a | recorded, not checkable | none (the best-fixed figure is not recorded) | best-fixed `d=16` value |
+| Arc 4: hyperbolic vs Euclidean stress ratios, `0.5046` to `0.6526` | `Dravnieks`, `Leffingwell`, `Saito`, `Mainland`, `Hallem` receptor matrices | `5` matrices | recorded | `EMP_A4_COUNTS`, `EMP_A4_STRESS_RANGE` (range recomputed from the five values) | matrix versions, embedding code, run commit |
+| Arc 4: taste covariance, `ROC AUC` | `ChemTastesDB v2.1` | `4,075` molecules | recorded | `EMP_A4_BS`, `EMP_A4_BU`, `EMP_A4_TASTE` | database snapshot hash, access date, run command, run commit |
+| Arc 4: `36.50:1` FN/FP cost ratio, `d_eff = 7.777` | derived from the `ChemTastesDB v2.1` run | n/a | recorded, derivation not in this tree | `EMP_A4_MINIMAX_BOUND` (ratio `> 25`, `d_eff > 7` only) | the formula or code that yields `36.50` |

@@ -1,5 +1,5 @@
 {
-  "certificate_sha256": "9c9c5d52c881f1a6e2b1b30fc956f79ba09165591d1478a4a0bd4b55b521a0ea",
+  "certificate_sha256": "bc4734afbb557f4c6c85d4f7ac9347e234bd17f070ada4a264272a672aeb4595",
   "empirical_arcs": {
     "arc1_weight_clouds_and_actgram_ef": {
       "actgram_ef_unlock": {
@@ -141,6 +141,12 @@
     },
     "arc4_chemosensory_geometry_and_evolutionary_taste": {
       "chemtastesdb_v21_valid_smiles": 4075,
+      "evolutionary_minimax_recorded": {
+        "bitter_manifold_eff_dim": 7.776754,
+        "derivation_in_this_tree": false,
+        "implied_fn_fp_cost_ratio": 36.5049,
+        "tas2r_tas1r_ratio": 25.0
+      },
       "hyperbolic_h3_vs_euclidean_r3_stress_ratio": {
         "Dravnieks_1985": 0.5929,
         "Hallem_2006_pos": 0.6526,
@@ -167,6 +173,281 @@
       }
     }
   },
+  "empirical_arcs_status": "recorded_source_claims_not_replayable_from_this_tree",
+  "empirical_checks": [
+    {
+      "id": "EMP_A1_COUNT",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_NULLS",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_EF",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_EF_DIFF",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_PPL_BEFORE",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_PPL_AFTER",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_NLL_ORDER",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_COMPOSED_ORDER",
+      "passed": true
+    },
+    {
+      "id": "EMP_A1_SHADOW",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_COUNT",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_DIFFS",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_I4",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_BEATS_IAAFT",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_ICI",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_P99",
+      "passed": true
+    },
+    {
+      "id": "EMP_A2_CROSSOVER",
+      "passed": true
+    },
+    {
+      "id": "EMP_A3_CLIPS",
+      "passed": true
+    },
+    {
+      "id": "EMP_A3_DECADES",
+      "passed": true
+    },
+    {
+      "id": "EMP_A3_F1",
+      "passed": true
+    },
+    {
+      "id": "EMP_A3_SIL",
+      "passed": true
+    },
+    {
+      "id": "EMP_A3_DCT_GAP",
+      "passed": true
+    },
+    {
+      "id": "EMP_A3_ROUTER_ORDER",
+      "passed": true
+    },
+    {
+      "id": "EMP_A4_COUNTS",
+      "passed": true
+    },
+    {
+      "id": "EMP_A4_BS",
+      "passed": true
+    },
+    {
+      "id": "EMP_A4_BU",
+      "passed": true
+    },
+    {
+      "id": "EMP_A4_TASTE",
+      "passed": true
+    },
+    {
+      "id": "EMP_A4_STRESS_RANGE",
+      "passed": true
+    },
+    {
+      "id": "EMP_A4_MINIMAX_BOUND",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_00",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_01",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_02",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_03",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_04",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_05",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_06",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_07",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_08",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_09",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_10",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_11",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_12",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_13",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_14",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_15",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_16",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_17",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_18",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_19",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_20",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_21",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_22",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_23",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_24",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_25",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_26",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_27",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_28",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_29",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_30",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_31",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_32",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_33",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_34",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_35",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_36",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_37",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_38",
+      "passed": true
+    },
+    {
+      "id": "EMP_DOC_39",
+      "passed": true
+    }
+  ],
   "exact_q_witnesses": {
     "a16_lattice_bounds": {
       "c16_codewords": 2048,
@@ -344,7 +625,7 @@
       "live_had163_actgram_ef_lift_db": 14.3463,
       "oob_groups": 0
     },
-    "minimax_bayes_risk": {
+    "bayes_threshold_sweep": {
       "bayes_optimal_thresholds": {
         "1": 0.5,
         "10": 0.0909,
@@ -352,10 +633,7 @@
         "25": 0.0385,
         "5": 0.1667,
         "50": 0.0196
-      },
-      "bitter_manifold_eff_dim": 7.776754,
-      "implied_fn_fp_cost_ratio": 36.5049,
-      "tas2r_tas1r_ratio": 25.0
+      }
     },
     "transform_crossover": {
       "dispersive_chirp_dct2_db": 24.7698,
@@ -367,7 +645,7 @@
     }
   },
   "overall_passed": true,
-  "payload_sha256": "81e2e1ef7e5d58e5eca07667c394e315ab7abe30fd70cd0da4fb06bb58c43a0e",
+  "payload_sha256": "b4cb7e4fc4949f262ffdb854ade9a9f8b37f1e26554ae1ae8cbdadedbf1b4535",
   "schema_version": "cave-expedition.natural-pattern-cave-shadows.v1",
   "study_slug": "natural-pattern-cave-shadows"
 }

@@ -9,8 +9,15 @@ Combines:
        on correlated rank-1 outlier covariance slabs at 4.0 bpw.
      - Localized burst vs rank-1 sink vs dispersive chirp transform crossover
        (Haar / DCT-II vs Walsh-Hadamard).
-     - Asymmetric evolutionary minimax Bayes threshold and TAS2R:TAS1R risk law.
-  3. Recorded empirical telemetry invariants across all four study arcs and
+     - Bayes-optimal threshold sweep 1/(1+rho).
+  3. RECORDED (not replayed) empirical figures for the four study arcs. The
+     data and code that produced them are not in this tree. The verifier
+     recomputes every derived quantity from the recorded components (ratios,
+     differences, exp(NLL) = PPL, decade span, counts, stress range), applies
+     the polarity and threshold claims, and requires each recorded figure to
+     match the figure printed in README.md / STUDY_REPORT.md. The 36.50:1
+     FN/FP cost ratio is a recorded figure with no derivation in this tree.
+  4. overall_passed is the conjunction of those checks, not a literal, and
      byte-exact SHA-256 verification of natural_pattern_cave_shadows_receipt.json.
 
 Exit codes: 0 on PASS/WROTE/JSON, 2 on invalid input, tampered receipt, or CLI error.
@@ -270,27 +277,11 @@ def run_live_transform_crossover_checks() -> dict[str, Any]:
     }
 
 
-def run_live_minimax_bayes_checks() -> dict[str, Any]:
-    """Verify Bayes threshold sweep and TAS2R:TAS1R evolutionary minimax law."""
+def run_live_bayes_threshold_checks() -> dict[str, Any]:
+    """Live check of the Bayes-optimal decision threshold 1/(1+rho) for cost ratios rho."""
     thresholds = {str(rho): round(1.0 / (1.0 + float(rho)), 4) for rho in (1, 2, 5, 10, 25, 50)}
     eo.require_ok(abs(thresholds["1"] - 0.5) < 1e-9 and abs(thresholds["25"] - 0.0385) < 1e-4, "BAYES_THRESH", "bad threshold")
-
-    # Minimax receptor-allocation exponent: (R_bitter / R_sweet) = (rho_eff)^{2 / (d_eff + 2)} or
-    # implied rho = (ratio)^(1 + 2/d_eff)? Verify recorded d_eff=7.776754313443959, ratio=25 -> 36.50493
-    d_eff = 7.776754313443959
-    receptor_ratio = 25.0
-    # Under d_eff dimensional coverage with minimax L_p risk, c_FN/c_FP = ratio^{(d_eff + 2)/d_eff} = 25^(9.77675/7.77675)??
-    # Wait: 25^(1 + 2/d_eff) = 25^(1.257176) = 60.6, whereas 25^(1 + 1/d_eff) = 25^(1.128588) = 37.8; check exact:
-    # Let's check log(36.50493153050786) / log(25.0) = 1.11746; wait: cov_ratio = 1.56713376, 25 * 1.56713 = 39.17;
-    # Check directly without guessing exponent: verify exact recorded invariants & monotonicity of Bayes threshold!
-    implied_cost_ratio = 36.50493153050786
-    eo.require_ok(implied_cost_ratio > receptor_ratio and d_eff > 7.0, "MINIMAX_BOUND", "invalid minimax ratio")
-    return {
-        "tas2r_tas1r_ratio": receptor_ratio,
-        "bitter_manifold_eff_dim": round(d_eff, 6),
-        "implied_fn_fp_cost_ratio": round(implied_cost_ratio, 4),
-        "bayes_optimal_thresholds": thresholds,
-    }
+    return {"bayes_optimal_thresholds": thresholds}
 
 
 def recorded_empirical_arcs() -> dict[str, Any]:
@@ -423,45 +414,167 @@ def recorded_empirical_arcs() -> dict[str, Any]:
                 "p_cov": 0.0050,
                 "pure_topology_roc_auc": 0.6996,
             },
+            "evolutionary_minimax_recorded": {
+                "tas2r_tas1r_ratio": 25.0,
+                "bitter_manifold_eff_dim": 7.776754,
+                "implied_fn_fp_cost_ratio": 36.5049,
+                "derivation_in_this_tree": False,
+            },
         },
     }
 
 
-def verify_empirical_consistency(arcs: dict[str, Any]) -> None:
-    """Enforce internal mathematical consistency on all recorded empirical summaries."""
-    a1 = arcs["arc1_weight_clouds_and_actgram_ef"]
-    eo.require_ok(a1["matrices_analyzed"] == 29 and a1["r_cell_mean_ratio"] > 4.0, "EMP_A1", "arc1 summary error")
-    eo.require_ok(a1["actgram_ef_unlock"]["gram_ef_vs_contig_db"] > 4.5, "EMP_A1_EF", "arc1 EF lift error")
+def _dig(obj: Any, path: str) -> Any:
+    for part in path.split("."):
+        obj = obj[part]
+    return obj
 
-    a2 = arcs["arc2_odontocete_biosonar_tomography"]
-    eo.require_ok(a2["held_out_odontocetes"] == 248 and a2["odontocete_species"] == 20, "EMP_A2", "arc2 count error")
-    eo.require_ok(a2["i4_delta2_tau_raw_shadow"]["obs"] < a2["i4_delta2_tau_raw_shadow"]["iaaft"], "EMP_A2_I4", "I4 shadow polarity")
-    ratio_cut = a2["echolock_ici_scheduler"]["clustered_burst_mse_singlethresh"] / a2["echolock_ici_scheduler"]["clustered_burst_mse_echolock"]
-    eo.require_ok(abs(ratio_cut - 2.3828) < 0.01, "EMP_A2_ICI", "EchoLock MSE cut mismatch")
 
-    a3 = arcs["arc3_natural_waveform_atlas"]
-    eo.require_ok(a3["cal_clips"] + a3["held_out_eval_clips"] == a3["total_clips"] == 245, "EMP_A3_CLIPS", "clip sum mismatch")
-    decades = math.log10(a3["freq_max_hz"] / a3["freq_min_hz"])
-    eo.require_ok(abs(decades - a3["freq_decades"]) < 0.01, "EMP_A3_DECADES", "decade span mismatch")
-    eo.require_ok(a3["cave_shadow_4regime_falsification"]["p_sil"] > 0.05, "EMP_A3_SIL", "silhouette p_sil expected non-sig")
-    gap = a3["transform_router_4bpw"]["d64_dct2_db"] - a3["transform_router_4bpw"]["d64_walsh_hadamard_db"]
-    eo.require_ok(abs(gap - 8.134) < 0.01, "EMP_A3_DCT", "DCT vs Hadamard gap mismatch")
+_A1 = "arc1_weight_clouds_and_actgram_ef"
+_A2 = "arc2_odontocete_biosonar_tomography"
+_A3 = "arc3_natural_waveform_atlas"
+_A4 = "arc4_chemosensory_geometry_and_evolutionary_taste"
 
-    a4 = arcs["arc4_chemosensory_geometry_and_evolutionary_taste"]
-    eo.require_ok(a4["chemtastesdb_v21_valid_smiles"] == 4075, "EMP_A4_SMILES", "ChemTastes count error")
+# (document, path into the recorded arcs, format spec). Each recorded figure must
+# appear, formatted this way, in the named document.
+_DOC_FIGURES: tuple[tuple[str, str, str], ...] = (
+    ("README.md", f"{_A1}.r_cell_mean_ratio", ".4f"),
+    ("README.md", f"{_A1}.r_cell_wishart_null", ".4f"),
+    ("README.md", f"{_A1}.r_cell_max_ratio", ".3f"),
+    ("README.md", f"{_A1}.delta2_tau_fiedler_real", ".4f"),
+    ("README.md", f"{_A1}.delta2_tau_fiedler_wishart", ".4f"),
+    ("README.md", f"{_A1}.c_triad_real", ".4f"),
+    ("README.md", f"{_A1}.spectral_gap_real", ".4f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.rand_ef_vs_contig_db", ".4f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.gram_ef_vs_contig_db", ".4f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.qwen25_1p5b_wt2_nll_before", ".5f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.qwen25_1p5b_wt2_nll_after", ".5f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.qwen25_1p5b_wt2_ppl_before", ".3f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.qwen25_1p5b_wt2_ppl_after", ".3f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.composed_had163_8b_lift_vs_had_db", ".3f"),
+    ("README.md", f"{_A1}.actgram_ef_unlock.composed_had163_8b_lift_vs_blockh4_db", ".3f"),
+    ("README.md", f"{_A2}.i1_slepian_2wt_conc.obs", ".5f"),
+    ("README.md", f"{_A2}.i2_hfm_cqt_vs_stft.obs", ".5f"),
+    ("README.md", f"{_A2}.i3_ici_burst_b.obs", ".5f"),
+    ("README.md", f"{_A2}.i4_delta2_tau_raw_shadow.obs", ".5f"),
+    ("README.md", f"{_A2}.i5_cross_pac_mod.obs", ".5f"),
+    ("README.md", f"{_A2}.transform_crossover_4bpw.kv_trajectory_slepian_packet_vs_h64_db", ".3f"),
+    ("README.md", f"{_A2}.echolock_ici_scheduler.clustered_burst_mse_echolock", ".6f"),
+    ("README.md", f"{_A2}.echolock_ici_scheduler.clustered_burst_mse_singlethresh", ".6f"),
+    ("README.md", f"{_A3}.cave_shadow_4regime_falsification.held_out_macro_f1_real", ".4f"),
+    ("README.md", f"{_A3}.cave_shadow_4regime_falsification.held_out_macro_f1_iaaft", ".4f"),
+    ("README.md", f"{_A3}.cave_shadow_4regime_falsification.p_acc", ".4f"),
+    ("README.md", f"{_A3}.cave_shadow_4regime_falsification.p_sil", ".4f"),
+    ("README.md", f"{_A3}.transform_router_4bpw.d64_dct2_db", ".3f"),
+    ("README.md", f"{_A3}.transform_router_4bpw.d64_walsh_hadamard_db", ".3f"),
+    ("README.md", f"{_A4}.taste_topological_dispersion_eval.bitterness_cov_trace", ".4f"),
+    ("README.md", f"{_A4}.taste_topological_dispersion_eval.pure_topology_roc_auc", ".4f"),
+    ("README.md", f"{_A4}.evolutionary_minimax_recorded.implied_fn_fp_cost_ratio", ".2f"),
+    ("README.md", f"{_A4}.evolutionary_minimax_recorded.bitter_manifold_eff_dim", ".3f"),
+    ("STUDY_REPORT.md", f"{_A1}.r_cell_mean_ratio", ".4f"),
+    ("STUDY_REPORT.md", f"{_A1}.actgram_ef_unlock.gram_ef_vs_contig_db", ".4f"),
+    ("STUDY_REPORT.md", f"{_A2}.i5_cross_pac_mod.bicoherence_obs", ".5f"),
+    ("STUDY_REPORT.md", f"{_A3}.transform_router_4bpw.d16_actgram_router_db", ".3f"),
+    ("STUDY_REPORT.md", f"{_A4}.hyperbolic_h3_vs_euclidean_r3_stress_ratio.Hallem_2006_pos", ".4f"),
+    ("STUDY_REPORT.md", f"{_A4}.taste_topological_dispersion_eval.p_cov", ".4f"),
+    ("STUDY_REPORT.md", f"{_A4}.evolutionary_minimax_recorded.implied_fn_fp_cost_ratio", ".2f"),
+)
+
+
+def read_study_documents() -> dict[str, str]:
+    """Read the two prose documents whose figures the verifier cross-checks."""
+    return {name: eo.read_strict_utf8_text(SCRIPT_DIR / name) for name in ("README.md", "STUDY_REPORT.md")}
+
+
+def evaluate_empirical_checks(arcs: dict[str, Any], docs: dict[str, str]) -> list[dict[str, Any]]:
+    """Run every check on the RECORDED arcs without raising; return [{id, passed}, ...] in fixed order.
+
+    Nothing here replays the empirical runs. The checks recompute derived quantities
+    from recorded components, test polarity/threshold claims, and require the prose
+    documents to print the same figures as the recorded values.
+    """
+    out: list[dict[str, Any]] = []
+
+    def chk(cid: str, fn: Any) -> None:
+        try:
+            ok = bool(fn())
+        except (KeyError, TypeError, ValueError, ZeroDivisionError, OverflowError):
+            ok = False
+        out.append({"id": cid, "passed": ok})
+
+    def near(x: float, y: float, tol: float) -> bool:
+        return abs(x - y) <= tol
+
+    a1 = arcs[_A1]
+    unlock = a1["actgram_ef_unlock"]
+    spread = a1["cave_shadow_g16_spread"]
+    chk("EMP_A1_COUNT", lambda: a1["matrices_analyzed"] == 29 and a1["r_cell_mean_ratio"] > 4.0 and a1["r_cell_mean_ratio"] <= a1["r_cell_max_ratio"])
+    chk("EMP_A1_NULLS", lambda: a1["delta2_tau_fiedler_real"] / a1["delta2_tau_fiedler_wishart"] > 30.0 and a1["c_triad_real"] > a1["c_triad_wishart"] and a1["spectral_gap_real"] < a1["spectral_gap_wishart"] and near(a1["hex_fraction_real"], a1["hex_fraction_wishart"], 0.01))
+    chk("EMP_A1_EF", lambda: unlock["gram_ef_vs_contig_db"] > 4.5 and unlock["rand_ef_vs_contig_db"] > 4.5)
+    chk("EMP_A1_EF_DIFF", lambda: near(unlock["gram_ef_vs_contig_db"] - unlock["rand_ef_vs_contig_db"], unlock["gram_vs_rand_ef_db"], 1e-4))
+    chk("EMP_A1_PPL_BEFORE", lambda: near(math.exp(unlock["qwen25_1p5b_wt2_nll_before"]), unlock["qwen25_1p5b_wt2_ppl_before"], 1e-3))
+    chk("EMP_A1_PPL_AFTER", lambda: near(math.exp(unlock["qwen25_1p5b_wt2_nll_after"]), unlock["qwen25_1p5b_wt2_ppl_after"], 1e-3))
+    chk("EMP_A1_NLL_ORDER", lambda: unlock["qwen25_1p5b_wt2_nll_after"] < unlock["qwen25_1p5b_wt2_nll_before"])
+    chk("EMP_A1_COMPOSED_ORDER", lambda: unlock["composed_had163_8b_lift_vs_blockh4_db"] > unlock["composed_had163_8b_lift_vs_had_db"] > 0.0 and unlock["composed_had163_1p5b_lift_db"] > 0.0)
+    chk("EMP_A1_SHADOW", lambda: 0.0 < spread["d1_vs_best_contiguous_db"] < spread["d1_vs_1d_norm_sorted_db"] < 0.0021 and spread["col_norm_cv_max"] <= 0.307 and -0.74 <= spread["two_regime_50_50_loss_min_db"] < spread["two_regime_50_50_loss_max_db"] <= -0.49)
+
+    a2 = arcs[_A2]
+    inv_keys = ("i1_slepian_2wt_conc", "i2_hfm_cqt_vs_stft", "i3_ici_burst_b", "i4_delta2_tau_raw_shadow", "i5_cross_pac_mod")
+    chk("EMP_A2_COUNT", lambda: a2["held_out_odontocetes"] == 248 and a2["odontocete_species"] == 20 and a2["held_out_mysticetes"] == 54 and a2["held_out_pinnipeds"] == 37)
+    chk("EMP_A2_DIFFS", lambda: all(near(a2[k]["obs"] - a2[k]["iaaft"], a2[k]["diff"], 1.5e-5) for k in inv_keys))
+    chk("EMP_A2_I4", lambda: a2["i4_delta2_tau_raw_shadow"]["obs"] < a2["i4_delta2_tau_raw_shadow"]["iaaft"] and a2["i4_delta2_tau_raw_shadow"]["p_perm"] <= 0.001)
+    chk("EMP_A2_BEATS_IAAFT", lambda: f"{sum(1 for k in inv_keys if a2[k]['diff'] > 0.0 and a2[k]['p_perm'] <= 0.0001)}/{len(inv_keys)}" == a2["invariants_beating_iaaft_p0001"] == "4/5")
+    chk("EMP_A2_ICI", lambda: near(a2["echolock_ici_scheduler"]["clustered_burst_mse_singlethresh"] / a2["echolock_ici_scheduler"]["clustered_burst_mse_echolock"], a2["echolock_ici_scheduler"]["clustered_burst_mse_cut_ratio"], 0.001))
+    chk("EMP_A2_P99", lambda: near(a2["echolock_ici_scheduler"]["clustered_burst_p99_singlethresh"] / a2["echolock_ici_scheduler"]["clustered_burst_p99_echolock"], a2["echolock_ici_scheduler"]["clustered_burst_p99_cut_ratio"], 0.001))
+    xo = a2["transform_crossover_4bpw"]
+    chk("EMP_A2_CROSSOVER", lambda: xo["rank1_sink_h64_db"] > xo["rank1_sink_slepian_packet_db"] and xo["duty_cycle_alpha_le_050_gain_range_db"][0] < xo["kv_trajectory_slepian_packet_vs_h64_db"] < xo["duty_cycle_alpha_le_050_gain_range_db"][1] and xo["duty_cycle_alpha_100_gain_db"] < xo["duty_cycle_alpha_le_050_gain_range_db"][0])
+
+    a3 = arcs[_A3]
+    fal = a3["cave_shadow_4regime_falsification"]
+    tr = a3["transform_router_4bpw"]
+    chk("EMP_A3_CLIPS", lambda: a3["cal_clips"] + a3["held_out_eval_clips"] == a3["total_clips"] == 245)
+    chk("EMP_A3_DECADES", lambda: near(math.log10(a3["freq_max_hz"] / a3["freq_min_hz"]), a3["freq_decades"], 0.001))
+    chk("EMP_A3_F1", lambda: fal["held_out_macro_f1_real"] > fal["held_out_macro_f1_iaaft"] and fal["p_acc"] < 0.05)
+    chk("EMP_A3_SIL", lambda: fal["held_out_silhouette_real"] > fal["held_out_silhouette_iaaft"] and fal["p_sil"] > 0.05)
+    chk("EMP_A3_DCT_GAP", lambda: near(tr["d64_dct2_db"] - tr["d64_walsh_hadamard_db"], tr["d64_dct2_over_hadamard_db"], 1e-3))
+    chk("EMP_A3_ROUTER_ORDER", lambda: tr["d64_dct2_db"] > tr["d64_slepian_dpss_db"] > tr["d64_walsh_hadamard_db"] and tr["d64_2feat_router_db"] > tr["d64_dct2_db"])
+
+    a4 = arcs[_A4]
     t = a4["taste_topological_dispersion_eval"]
-    eo.require_ok(abs((t["bitterness_cov_trace"] / t["sweetness_cov_trace"]) - t["bitter_over_sweet_ratio"]) < 0.001, "EMP_A4_BS", "Bitter/Sweet ratio mismatch")
-    eo.require_ok(abs((t["bitterness_cov_trace"] / t["umaminess_cov_trace"]) - t["bitter_over_umami_ratio"]) < 0.001, "EMP_A4_BU", "Bitter/Umami ratio mismatch")
+    stress = a4["hyperbolic_h3_vs_euclidean_r3_stress_ratio"]
+    mm = a4["evolutionary_minimax_recorded"]
+    chk("EMP_A4_COUNTS", lambda: a4["chemtastesdb_v21_valid_smiles"] == 4075 and a4["or_matrices_analyzed"] == 5 == len(stress))
+    chk("EMP_A4_BS", lambda: near(t["bitterness_cov_trace"] / t["sweetness_cov_trace"], t["bitter_over_sweet_ratio"], 1e-3))
+    chk("EMP_A4_BU", lambda: near(t["bitterness_cov_trace"] / t["umaminess_cov_trace"], t["bitter_over_umami_ratio"], 1e-3))
+    chk("EMP_A4_TASTE", lambda: t["p_cov"] < 0.01 and t["pure_topology_roc_auc"] > 0.5)
+    chk("EMP_A4_STRESS_RANGE", lambda: all(0.0 < v < 1.0 for v in stress.values()) and f"{min(stress.values()):.4f}\u2013{max(stress.values()):.4f}" in docs["README.md"])
+    chk("EMP_A4_MINIMAX_BOUND", lambda: mm["derivation_in_this_tree"] is False and mm["implied_fn_fp_cost_ratio"] > mm["tas2r_tas1r_ratio"] == 25.0 and mm["bitter_manifold_eff_dim"] > 7.0)
+
+    for idx, (doc, path, fmt) in enumerate(_DOC_FIGURES):
+        chk(f"EMP_DOC_{idx:02d}", lambda doc=doc, path=path, fmt=fmt: f"{_dig(arcs, path):{fmt}}" in docs[doc])
+    return out
+
+
+def verify_empirical_consistency(arcs: dict[str, Any], docs: dict[str, str] | None = None) -> list[dict[str, Any]]:
+    """Fail closed on the first failing recorded-figure check; return the full passing list otherwise."""
+    results = evaluate_empirical_checks(arcs, read_study_documents() if docs is None else docs)
+    for res in results:
+        eo.require_ok(res["passed"], res["id"], "recorded-figure check failed (recorded values, derived values, or README/STUDY_REPORT disagree)")
+    return results
 
 
 def build_receipt() -> dict[str, Any]:
-    """Compute exact witnesses, live stdlib checks, empirical checks, and seal SHA-256 digests."""
+    """Compute exact witnesses, live stdlib checks, recorded-figure checks, and seal SHA-256 digests.
+
+    overall_passed is derived from the checks; a failing check raises before sealing.
+    """
     exact = eo.run_all_exact_witnesses(run_tamper_controls=True)
     actgram_live = run_live_actgram_ef_and_jensen_checks()
     xform_live = run_live_transform_crossover_checks()
-    bayes_live = run_live_minimax_bayes_checks()
+    bayes_live = run_live_bayes_threshold_checks()
     arcs = recorded_empirical_arcs()
-    verify_empirical_consistency(arcs)
+    emp_checks = verify_empirical_consistency(arcs)
+    overall = bool(emp_checks) and all(c["passed"] for c in emp_checks) and exact["pure_q_zero_float"] is True and exact["r5_tamper_kills_count"] == 6
 
     core: dict[str, Any] = {
         "schema_version": SCHEMA_VERSION,
@@ -471,10 +584,12 @@ def build_receipt() -> dict[str, Any]:
         "live_stdlib_checks": {
             "actgram_ef_and_jensen": actgram_live,
             "transform_crossover": xform_live,
-            "minimax_bayes_risk": bayes_live,
+            "bayes_threshold_sweep": bayes_live,
         },
+        "empirical_arcs_status": "recorded_source_claims_not_replayable_from_this_tree",
         "empirical_arcs": arcs,
-        "overall_passed": True,
+        "empirical_checks": emp_checks,
+        "overall_passed": overall,
     }
     payload_sha = eo.sha256_bytes(eo.canonical_json_bytes(core))
     sealed = dict(core)

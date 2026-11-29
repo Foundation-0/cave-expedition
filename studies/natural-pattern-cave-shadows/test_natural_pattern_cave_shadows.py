@@ -7,6 +7,7 @@ Zero bare asserts, zero stdout on pass, passes under -I -B, -I -O -B, and -I -B 
 from __future__ import annotations
 
 import ast
+import copy
 from contextlib import redirect_stderr, redirect_stdout
 from fractions import Fraction
 import io
@@ -19,6 +20,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 
 STUDY_DIR = Path(__file__).resolve().parent
@@ -247,6 +249,72 @@ class TestExactMathAndReceiptTamperControls(unittest.TestCase):
             outputs.append(proc.stdout)
         self.assertEqual(outputs[0], outputs[1])
         self.assertEqual(outputs[0], outputs[2])
+
+
+class TestRecordedFigureTamperControls(unittest.TestCase):
+    """Negative controls: a tampered recorded figure must fail, even when the receipt is re-sealed."""
+
+    def _fail_ids(self, arcs: dict, docs: dict | None = None) -> list[str]:
+        results = vs.evaluate_empirical_checks(arcs, vs.read_study_documents() if docs is None else docs)
+        return [r["id"] for r in results if not r["passed"]]
+
+    def test_untampered_recorded_figures_pass_and_overall_is_derived(self) -> None:
+        arcs = vs.recorded_empirical_arcs()
+        self.assertEqual(self._fail_ids(arcs), [])
+        receipt = vs.build_receipt()
+        self.assertTrue(receipt["overall_passed"])
+        self.assertEqual(receipt["overall_passed"], all(c["passed"] for c in receipt["empirical_checks"]))
+        self.assertEqual(receipt["empirical_arcs_status"], "recorded_source_claims_not_replayable_from_this_tree")
+        self.assertNotIn("minimax_bayes_risk", receipt["live_stdlib_checks"])
+
+    def test_tampered_headline_figures_fail_with_named_checks(self) -> None:
+        a1, a2, a3, a4 = (
+            "arc1_weight_clouds_and_actgram_ef",
+            "arc2_odontocete_biosonar_tomography",
+            "arc3_natural_waveform_atlas",
+            "arc4_chemosensory_geometry_and_evolutionary_taste",
+        )
+        cases = [
+            # (mutation, check id that must fail)
+            (lambda a: a[a1].__setitem__("r_cell_mean_ratio", 9.9999), "EMP_DOC_00"),
+            (lambda a: a[a4]["evolutionary_minimax_recorded"].__setitem__("implied_fn_fp_cost_ratio", 99.0), "EMP_DOC_31"),
+            (lambda a: a[a4]["evolutionary_minimax_recorded"].__setitem__("implied_fn_fp_cost_ratio", 20.0), "EMP_A4_MINIMAX_BOUND"),
+            (lambda a: a[a4]["hyperbolic_h3_vs_euclidean_r3_stress_ratio"].__setitem__("Hallem_2006_pos", 0.7001), "EMP_A4_STRESS_RANGE"),
+            (lambda a: a[a3]["cave_shadow_4regime_falsification"].__setitem__("p_acc", 0.90), "EMP_A3_F1"),
+            (lambda a: a[a2].__setitem__("invariants_beating_iaaft_p0001", "0/5"), "EMP_A2_BEATS_IAAFT"),
+            (lambda a: a[a1]["actgram_ef_unlock"].__setitem__("qwen25_1p5b_wt2_ppl_after", 20.0), "EMP_A1_PPL_AFTER"),
+            (lambda a: a[a3].__setitem__("cal_clips", 0), "EMP_A3_CLIPS"),
+        ]
+        for mutate, expected_id in cases:
+            arcs = copy.deepcopy(vs.recorded_empirical_arcs())
+            mutate(arcs)
+            self.assertIn(expected_id, self._fail_ids(arcs), expected_id)
+
+    def test_tampered_doc_figures_fail(self) -> None:
+        arcs = vs.recorded_empirical_arcs()
+        docs = vs.read_study_documents()
+        stale = dict(docs)
+        stale["README.md"] = docs["README.md"].replace("0.5046\u20130.6526", "0.5046\u20130.5929")
+        self.assertNotEqual(stale["README.md"], docs["README.md"])
+        self.assertIn("EMP_A4_STRESS_RANGE", self._fail_ids(arcs, stale))
+        stale2 = dict(docs)
+        stale2["STUDY_REPORT.md"] = docs["STUDY_REPORT.md"].replace("36.50", "99.00")
+        self.assertIn("EMP_DOC_39", self._fail_ids(arcs, stale2))
+
+    def test_tampered_literal_cannot_be_resealed_into_a_passing_receipt(self) -> None:
+        tampered = copy.deepcopy(vs.recorded_empirical_arcs())
+        tampered["arc4_chemosensory_geometry_and_evolutionary_taste"]["evolutionary_minimax_recorded"]["implied_fn_fp_cost_ratio"] = 99.0
+        with mock.patch.object(vs, "recorded_empirical_arcs", return_value=tampered):
+            with self.assertRaises(eo.StudyError) as ctx:
+                vs.build_receipt()
+        self.assertEqual(ctx.exception.code, "EMP_DOC_31")
+        with tempfile.TemporaryDirectory() as tmp:
+            out_p = Path(tmp) / "tampered.json"
+            with mock.patch.object(vs, "recorded_empirical_arcs", return_value=tampered):
+                with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                    rc = vs.main(["--write", "--cert-path", str(out_p)])
+            self.assertEqual(rc, 2)
+            self.assertFalse(out_p.exists())
 
 
 if __name__ == "__main__":
