@@ -1,0 +1,7 @@
+name = "FormalAtlas"
+version = "0.1.0"
+defaultTargets = ["FormalAtlas"]
+
+[[lean_lib]]
+name = "FormalAtlas"
+globs = ["FormalAtlas.*"]
