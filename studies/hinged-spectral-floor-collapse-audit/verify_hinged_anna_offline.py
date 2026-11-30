@@ -1426,7 +1426,7 @@ def scan_python_ast_and_hygiene(script_path: Path) -> dict[str, Any]:
         "O_CLOEXEC", "O_CREAT", "O_DIRECTORY", "O_EXCL", "O_NOFOLLOW", "O_RDONLY", "O_WRONLY",
         "close", "fstat", "fsync", "getpid", "read", "walk",
     } | set(scoped_os_ops)
-    allowed_sys_attrs = {"stdout", "stderr", "argv", "exit"}
+    allowed_sys_attrs = {"stdout", "stderr", "argv", "exit", "version_info"}
     allowed_path_fns = (["_script_path"], ["_resolve_cli_path"], ["scan_study_hygiene"], ["run_r5_closure_probes"])
     allowed_path_readonly_methods = {"resolve", "exists", "is_dir", "is_file", "is_symlink", "stat", "lstat"}
     allowed_tempfile_fns = (["run_r5_closure_probes"],)
@@ -3816,10 +3816,18 @@ def run_r5_closure_probes(spec: dict[str, Any], spec_sha: str, spec_raw: bytes |
         _run_synthetic_ast_probe(
             tmp_py,
             "p60c.py",
-            "x = 1\ntype x = int\n",
+            "x = 1\nclass x:\n    pass\n",
             "AST_DUP_DEF",
-            "r5_60_typealias_dup",
+            "r5_60_class_dup",
         )
+        if sys.version_info >= (3, 12):
+            _run_synthetic_ast_probe(
+                tmp_py,
+                "p60d.py",
+                "x = 1\ntype x = int\n",
+                "AST_DUP_DEF",
+                "r5_60_typealias_dup",
+            )
         passed_ids.append("r5_60_ast_augassign_raise_typealias_dup")
 
         m_ord1 = _clone_json(base_out)
