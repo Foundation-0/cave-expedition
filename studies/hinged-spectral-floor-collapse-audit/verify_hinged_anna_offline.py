@@ -1849,7 +1849,7 @@ def scan_study_hygiene(
 
 def _mean(xs: list[float]) -> float:
     _require(len(xs) > 0, "Empty list in _mean", code="STAT_EMPTY")
-    return sum(xs) / float(len(xs))
+    return math.fsum(xs) / float(len(xs))
 
 
 def _sample_std(xs: list[float]) -> float:
@@ -1857,7 +1857,7 @@ def _sample_std(xs: list[float]) -> float:
     if n < 2:
         return 0.0
     m = _mean(xs)
-    return math.sqrt(sum((x - m) ** 2 for x in xs) / float(n - 1))
+    return math.sqrt(math.fsum((x - m) ** 2 for x in xs) / float(n - 1))
 
 
 def _t_cdf_df2(t_val: float) -> float:
