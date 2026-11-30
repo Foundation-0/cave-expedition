@@ -1,0 +1,6 @@
+name = "CaveShadowGauge"
+version = "0.1.0"
+defaultTargets = ["GaugeShadow"]
+
+[[lean_lib]]
+name = "GaugeShadow"
