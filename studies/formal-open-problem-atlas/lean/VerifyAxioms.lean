@@ -1,0 +1,20 @@
+import FormalAtlas.AtlasGraph
+import FormalAtlas.AtlasTaxonomy
+
+#print axioms FormalAtlas.AtlasGraph.canonEdge_idempotent
+#print axioms FormalAtlas.AtlasGraph.canonEdges_preserves_reachability
+#print axioms FormalAtlas.AtlasGraph.dedupEdges_mem_iff
+#print axioms FormalAtlas.AtlasGraph.dedupEdges_len_le
+#print axioms FormalAtlas.AtlasGraph.dedupEdges_preserves_reachability
+#print axioms FormalAtlas.AtlasGraph.bridge_disconnects
+#print axioms FormalAtlas.AtlasGraph.chord_stability_twoEdgeConnected
+#print axioms FormalAtlas.AtlasGraph.nonvacuity_atlas_graph
+#print axioms FormalAtlas.AtlasGraph.dedupUndirEdges_preserves_reachability
+#print axioms FormalAtlas.AtlasTaxonomy.statusLe_refl
+#print axioms FormalAtlas.AtlasTaxonomy.statusLe_trans
+#print axioms FormalAtlas.AtlasTaxonomy.quarantined_bottom
+#print axioms FormalAtlas.AtlasTaxonomy.noveltyLe_trans
+#print axioms FormalAtlas.AtlasTaxonomy.noveltyTier_chain
+#print axioms FormalAtlas.AtlasTaxonomy.retraction_propagates_transitive
+#print axioms FormalAtlas.AtlasTaxonomy.quarantined_node_fails_verified
+#print axioms FormalAtlas.AtlasTaxonomy.nonvacuity_taxonomy
