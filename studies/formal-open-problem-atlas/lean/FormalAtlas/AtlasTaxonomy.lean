@@ -56,6 +56,10 @@ theorem retraction_propagates_transitive (status : Nat → DepStatus)
   rw [hcomp] at hroot
   cases hroot
 
+example : spec_retraction_propagates_transitive :=
+  fun status deps root u hdep hcomp =>
+    retraction_propagates_transitive status deps root u hdep hcomp
+
 theorem quarantined_node_fails_verified (status : Nat → DepStatus)
     (deps : Nat → List Nat) (u : Nat)
     (hstat : status u = .QUARANTINED) :

@@ -62,14 +62,6 @@ def allDepsVerified (status : Nat → DepStatus) (deps : Nat → List Nat) (u : 
   isCompromised (status u) = false ∧
   (∀ r, TransDep deps r u → isCompromised (status r) = false)
 
-def sumTo : Nat → (Nat → Int) → Int
-  | 0, _ => 0
-  | n + 1, f => sumTo n f + f n
-
-def is3APFree (N : Nat) (x : Nat → Int) : Prop :=
-  (∀ i, i < N → x i = 0 ∨ x i = 1) ∧
-  (∀ a d, 0 < d → a + 2 * d < N → x a + x (a + d) + x (a + 2 * d) ≤ 2)
-
 def canonUndirEdge (e : Nat × Nat) : Nat × Nat :=
   if e.1 ≤ e.2 then e else (e.2, e.1)
 
@@ -89,14 +81,5 @@ def spec_chord_stability_twoEdgeConnected : Prop :=
 def spec_retraction_propagates_transitive : Prop :=
   ∀ (status : Nat → DepStatus) (deps : Nat → List Nat) (root u : Nat),
     TransDep deps root u → isCompromised (status root) = true → ¬ allDepsVerified status deps u
-
-def spec_sa_bound_N11 : Prop :=
-  ∀ x : Nat → Int, is3APFree 11 x → 7 * sumTo 11 x ≤ 4 * 11
-
-def spec_sa_bound_N12 : Prop :=
-  ∀ x : Nat → Int, is3APFree 12 x → 7 * sumTo 12 x ≤ 4 * 12
-
-def spec_sa_bound_N14 : Prop :=
-  ∀ x : Nat → Int, is3APFree 14 x → 7 * sumTo 14 x ≤ 4 * 14
 
 end FormalAtlas.Challenge

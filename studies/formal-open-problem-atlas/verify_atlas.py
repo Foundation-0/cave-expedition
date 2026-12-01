@@ -1,7 +1,12 @@
 """Pure-stdlib verifier for the Formal Open-Problem Atlas study.
 
 Checks:
-1. Lean 4.36.0 axiom profile (`[propext, Quot.sound]` only, zero `Classical.choice` or `sorryAx`).
+1. Lean 4.36.0 axiom profile, fail-closed: `lake` must be on PATH and every one of
+   the 17 exported theorems must print a `#print axioms` report whose axioms are all
+   in the strict allowlist {propext, Quot.sound} (zero `Classical.choice`/`sorryAx`).
+   If `lake` is missing the verifier raises and exits nonzero, unless the explicit
+   `--allow-no-lean` flag is passed; that flag only runs the static checks, reports
+   `mode="static_only"`, and never claims `overall_pass=True` (Lean is unverified).
 2. Canonical alias normalization, iterative Tarjan biconnectivity, and fail-closed
    transitive retraction propagation on a clean open-problem atlas fixture.
 3. Zero-float AST hygiene across all Python modules in the study.
@@ -25,6 +30,28 @@ LEAN_DIR = HERE / "lean"
 COMPROMISED_STATUSES = frozenset({"RETRACTED", "QUARANTINED", "COMPROMISED"})
 VALID_EPISTEMIC_STATUSES = frozenset(
     {"OPEN", "CONJECTURED", "PARTIAL", "FALSIFIED", "PROVED", "RETRACTED", "QUARANTINED", "COMPROMISED"}
+)
+
+AXIOM_ALLOWLIST = frozenset({"propext", "Quot.sound"})
+
+EXPECTED_THEOREMS = (
+    "FormalAtlas.AtlasGraph.canonEdge_idempotent",
+    "FormalAtlas.AtlasGraph.canonEdges_preserves_reachability",
+    "FormalAtlas.AtlasGraph.dedupEdges_mem_iff",
+    "FormalAtlas.AtlasGraph.dedupEdges_len_le",
+    "FormalAtlas.AtlasGraph.dedupEdges_preserves_reachability",
+    "FormalAtlas.AtlasGraph.bridge_disconnects",
+    "FormalAtlas.AtlasGraph.chord_stability_twoEdgeConnected",
+    "FormalAtlas.AtlasGraph.nonvacuity_atlas_graph",
+    "FormalAtlas.AtlasGraph.dedupUndirEdges_preserves_reachability",
+    "FormalAtlas.AtlasTaxonomy.statusLe_refl",
+    "FormalAtlas.AtlasTaxonomy.statusLe_trans",
+    "FormalAtlas.AtlasTaxonomy.quarantined_bottom",
+    "FormalAtlas.AtlasTaxonomy.noveltyLe_trans",
+    "FormalAtlas.AtlasTaxonomy.noveltyTier_chain",
+    "FormalAtlas.AtlasTaxonomy.retraction_propagates_transitive",
+    "FormalAtlas.AtlasTaxonomy.quarantined_node_fails_verified",
+    "FormalAtlas.AtlasTaxonomy.nonvacuity_taxonomy",
 )
 
 
@@ -211,10 +238,55 @@ def check_zero_floats() -> list[str]:
     return checked
 
 
-def check_lean_axioms() -> dict[str, object]:
+def _parse_axiom_reports(combined: str) -> dict[str, list[str]]:
+    reports: dict[str, list[str]] = {}
+    dep_marker = "' depends on axioms: ["
+    none_marker = "' does not depend on any axioms"
+    for raw in combined.splitlines():
+        line = raw.strip()
+        if not line.startswith("'"):
+            continue
+        if dep_marker in line and line.endswith("]"):
+            name = line[1 : line.index(dep_marker)]
+            body = line[line.index(dep_marker) + len(dep_marker) : -1]
+            axioms = [a.strip() for a in body.split(",") if a.strip()]
+        elif none_marker in line:
+            name = line[1 : line.index(none_marker)]
+            axioms = []
+        else:
+            continue
+        if name in reports:
+            raise RuntimeError(f"DUPLICATE_AXIOM_REPORT: {name}")
+        reports[name] = axioms
+    return reports
+
+
+def check_lean_axioms(allow_no_lean: bool = False) -> dict[str, object]:
+    """Fail-closed Lean axiom-profile check.
+
+    `lake` must be on PATH; otherwise this raises RuntimeError (nonzero exit)
+    unless `allow_no_lean` is True, in which case it returns a `static_only`
+    report that explicitly marks Lean as NOT checked. Every expected theorem
+    must print exactly one axiom report, and every axiom used must be in
+    AXIOM_ALLOWLIST (strict allowlist, not a denylist).
+    """
     lake_bin = shutil.which("lake")
     if lake_bin is None:
-        return {"lean_checked": False, "reason": "lake not in PATH"}
+        if allow_no_lean:
+            return {
+                "lean_checked": False,
+                "mode": "static_only",
+                "reason": "lake not in PATH; Lean axiom profile NOT verified",
+            }
+        raise RuntimeError("LEAN_UNAVAILABLE: lake not in PATH (fail-closed)")
+    verify_file = LEAN_DIR / "VerifyAxioms.lean"
+    declared = [
+        ln.split("#print axioms", 1)[1].strip()
+        for ln in verify_file.read_text(encoding="utf-8").splitlines()
+        if ln.strip().startswith("#print axioms")
+    ]
+    if len(declared) != len(set(declared)) or sorted(declared) != sorted(EXPECTED_THEOREMS):
+        raise RuntimeError("VERIFY_AXIOMS_THEOREM_LIST_MISMATCH")
     proc = subprocess.run(
         [lake_bin, "env", "lean", "VerifyAxioms.lean"],
         cwd=str(LEAN_DIR),
@@ -228,19 +300,35 @@ def check_lean_axioms() -> dict[str, object]:
     for forbidden in ("Classical.choice", "sorryAx", "Lean.ofReduceBool", "Lean.trustCompiler"):
         if forbidden in combined:
             raise RuntimeError(f"FORBIDDEN_AXIOM_DETECTED: {forbidden}")
-    axiom_lines = [
-        ln.strip()
-        for ln in combined.splitlines()
-        if "depends on axioms:" in ln or "does not depend on any axioms" in ln
-    ]
-    if len(axiom_lines) < 15:
-        raise RuntimeError(f"UNEXPECTED_AXIOM_LINE_COUNT: {len(axiom_lines)}")
-    return {"lean_checked": True, "theorems_checked": len(axiom_lines), "classical_choice": 0, "sorry_ax": 0}
+    reports = _parse_axiom_reports(combined)
+    missing = [t for t in EXPECTED_THEOREMS if t not in reports]
+    if missing:
+        raise RuntimeError(f"MISSING_THEOREM_AXIOM_REPORT: {', '.join(missing)}")
+    unexpected = sorted(set(reports) - set(EXPECTED_THEOREMS))
+    if unexpected:
+        raise RuntimeError(f"UNEXPECTED_THEOREM_AXIOM_REPORT: {', '.join(unexpected)}")
+    for name in EXPECTED_THEOREMS:
+        for axiom in reports[name]:
+            if axiom not in AXIOM_ALLOWLIST:
+                raise RuntimeError(f"AXIOM_NOT_IN_ALLOWLIST: {name} depends on {axiom}")
+    return {
+        "lean_checked": True,
+        "mode": "full",
+        "theorems_checked": len(EXPECTED_THEOREMS),
+        "axiom_allowlist": sorted(AXIOM_ALLOWLIST),
+        "classical_choice": 0,
+        "sorry_ax": 0,
+    }
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    allow_no_lean = "--allow-no-lean" in args
+    unknown = [a for a in args if a != "--allow-no-lean"]
+    if unknown:
+        raise SystemExit(f"UNKNOWN_ARGUMENTS: {unknown}")
     float_files = check_zero_floats()
-    lean_info = check_lean_axioms()
+    lean_info = check_lean_axioms(allow_no_lean=allow_no_lean)
     nodes = ["erdos_142", "erdos_3", "szemeredi_3ap", "sa1_dual", "biconnected_atlas"]
     raw_edges = [
         ("erdos_142", "szemeredi_3ap"),
@@ -261,16 +349,20 @@ def main() -> None:
     )
     if retr["effective_status"]["b"] != "COMPROMISED":  # type: ignore[index]
         raise RuntimeError("RETRACTION_PROPAGATION_FAILED")
+    lean_checked = bool(lean_info["lean_checked"])
     summary = {
         "study": "formal-open-problem-atlas",
-        "overall_pass": True,
+        "mode": lean_info["mode"],
+        "overall_pass": lean_checked,
+        "static_checks_pass": True,
         "zero_float_files": float_files,
         "lean": lean_info,
         "atlas_biconnected": topo["is_biconnected"],
         "retraction_fail_closed": True,
     }
     print(json.dumps(summary, indent=2, sort_keys=True))
+    return 0 if lean_checked or allow_no_lean else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

@@ -18,6 +18,9 @@ theorem canonEdge_idempotent (canon : Nat → Nat) (hid : isIdempotent canon)
     canonEdge canon (canonEdge canon e) = canonEdge canon e := by
   simp only [canonEdge, hid e.1, hid e.2]
 
+example : spec_canonEdge_idempotent :=
+  fun canon hid e => canonEdge_idempotent canon hid e
+
 theorem canonEdges_preserves_reachability (canon : Nat → Nat)
     (G : List (Nat × Nat)) (u v : Nat)
     (h : UndirReach G u v) :
@@ -143,6 +146,9 @@ theorem bridge_disconnects (G : List (Nat × Nat)) (a b : Nat)
     | inr hba => exact UndirReach.stepBwd G a b b hba (UndirReach.refl G b)
   · exact h.2
 
+example : spec_bridge_disconnects :=
+  fun G a b h => bridge_disconnects G a b h
+
 theorem undirReach_symm (G : List (Nat × Nat)) (u v : Nat)
     (h : UndirReach G u v) : UndirReach G v u := by
   induction h with
@@ -247,6 +253,9 @@ theorem chord_stability_twoEdgeConnected (G : List (Nat × Nat)) (verts : List N
         | tail _ htail =>
             exact reach_mono (removeEdge G a b) (removeEdge ((x, y) :: G) a b)
               (fun e he => mem_removeEdge_mono G x y a b e he) a b (h2ec.2 a b (Or.inr htail))
+
+example : spec_chord_stability_twoEdgeConnected :=
+  fun G verts x y hx hy h2ec => chord_stability_twoEdgeConnected G verts x y hx hy h2ec
 
 theorem nonvacuity_atlas_graph :
     (∃ f : Nat → Nat, isIdempotent f ∧ canonEdge f (canonEdge f (3, 5)) = canonEdge f (3, 5)) ∧
