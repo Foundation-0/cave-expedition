@@ -83,3 +83,29 @@ jobs:
         # The scan is keyword-based, so prose that quotes a risky command can trip it.
         continue-on-error: true
         run: python3 -I -B -m aletheia audit-check . --safety-scan
+
+  post-affine-class:
+    # Companion check in symbiosis/historical-operators: Post's affine class against the
+    # package's Bamana RM(1,4) code. Python standard library only.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the Post affine-class verifier and its R5 tests in three isolated parity modes
+        run: |
+          set -euo pipefail
+          python3 -I -B symbiosis/historical-operators/verify_post_affine_class.py --check > "${RUNNER_TEMP}/pac_mode1.txt"
+          python3 -I -O -B symbiosis/historical-operators/verify_post_affine_class.py --check > "${RUNNER_TEMP}/pac_mode2.txt"
+          python3 -I -B -W error symbiosis/historical-operators/verify_post_affine_class.py --check > "${RUNNER_TEMP}/pac_mode3.txt"
+          sha256sum "${RUNNER_TEMP}/pac_mode1.txt" "${RUNNER_TEMP}/pac_mode2.txt" "${RUNNER_TEMP}/pac_mode3.txt"
+          cmp "${RUNNER_TEMP}/pac_mode1.txt" "${RUNNER_TEMP}/pac_mode2.txt"
+          cmp "${RUNNER_TEMP}/pac_mode1.txt" "${RUNNER_TEMP}/pac_mode3.txt"
+          cat "${RUNNER_TEMP}/pac_mode1.txt"
+          python3 -I -B symbiosis/historical-operators/verify_post_affine_class.py --json > "${RUNNER_TEMP}/pac_cert.json"
+          cmp "${RUNNER_TEMP}/pac_cert.json" symbiosis/historical-operators/post_affine_class_certificate.json
+          python3 -I -B symbiosis/historical-operators/test_post_affine_class_r5.py
+          python3 -I -O -B symbiosis/historical-operators/test_post_affine_class_r5.py
+          python3 -I -B -W error symbiosis/historical-operators/test_post_affine_class_r5.py
