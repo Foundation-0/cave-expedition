@@ -16,6 +16,20 @@ In accordance with `README.md` §1 (*"What an outside check found"*), this direc
 - `historical_operators_certificate.json` — Canonical deterministic JSON certificate (`payload_sha256 = dfb35d6970f6157169919f823f16e43ed65ae1c70f9d1a342ee7be34a7d217ae`, `certificate_sha256 = af95a89d192ae20fbe239e7ac441fa8b81fd922e8cc0ae9da86e79b7bfa3b933`).
 - `HISTORICAL_OPERATORS_REPORT.md` — Detailed mathematical specification, derivations, witness tables, and provenance documentation.
 
+## Companion Check: Post's Affine Class
+
+The 32 affine Boolean functions certified above as the Bamana $\operatorname{RM}(1, 4)$ code are one of the five classes in Post's 1941 completeness test. A separate verifier recomputes the family by two routes that share no code with the package's formula, runs Post's test against brute-force closure on all 65,535 sets of two-input connectives, and records where the affine class is the only obstruction (212 sets). Known mathematics (`N0`); it adds no ethnographic claim and no ledger row.
+
+- `verify_post_affine_class.py` — Standalone pure-`int` verifier and certificate validator. Imports `verify_historical_operators.py` for the point order and the live `bamana_rm14_codewords` value.
+- `test_post_affine_class_r5.py` — Isolated `unittest` suite: known answers, guards, must-fail controls, and re-hashed certificate forgery refusal.
+- `post_affine_class_certificate.json` — Canonical deterministic JSON certificate (`certificate_sha256 = 461e6283200777fb45f75515c414708abe9fcfa8e5345356eb02727a24ef4cf7`).
+- `POST_AFFINE_CLASS_REPORT.md` — Results, evidence labels, scope and sources.
+
+```bash
+python3 -I -B symbiosis/historical-operators/verify_post_affine_class.py --check
+python3 -I -B symbiosis/historical-operators/test_post_affine_class_r5.py
+```
+
 ## CLI Usage & Verification
 
 All commands run with Python 3 standard library only under isolated interpreter flags (`-I -B`):
