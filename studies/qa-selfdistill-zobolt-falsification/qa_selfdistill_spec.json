@@ -1,0 +1,357 @@
+{
+  "arms": {
+    "adapted_families": [
+      "LF_QA_CHOICE_KL",
+      "LF_QA_CHOICE_ENT",
+      "LF_QA_CHOICE_KL_WT2",
+      "SUP_L_ANS",
+      "R5_QA_SHUF_LABELS",
+      "R5_NOISE_CHOICE",
+      "R5_K1_QA_ENT"
+    ],
+    "adapted_runs": [
+      "LF_QA_CHOICE_KL_seed101",
+      "LF_QA_CHOICE_KL_seed202",
+      "LF_QA_CHOICE_KL_seed303",
+      "LF_QA_CHOICE_ENT_seed101",
+      "LF_QA_CHOICE_ENT_seed202",
+      "LF_QA_CHOICE_ENT_seed303",
+      "LF_QA_CHOICE_KL_WT2_seed101",
+      "LF_QA_CHOICE_KL_WT2_seed202",
+      "LF_QA_CHOICE_KL_WT2_seed303",
+      "SUP_L_ANS_seed101",
+      "SUP_L_ANS_seed202",
+      "SUP_L_ANS_seed303",
+      "R5_QA_SHUF_LABELS_seed101",
+      "R5_QA_SHUF_LABELS_seed202",
+      "R5_QA_SHUF_LABELS_seed303",
+      "R5_NOISE_CHOICE_seed101",
+      "R5_NOISE_CHOICE_seed202",
+      "R5_NOISE_CHOICE_seed303",
+      "R5_K1_QA_ENT_seed101",
+      "R5_K1_QA_ENT_seed202",
+      "R5_K1_QA_ENT_seed303"
+    ],
+    "all_eval_arms": [
+      "K1_FROZEN",
+      "K2_FROZEN",
+      "K2_LQ_ONLY",
+      "LF_QA_CHOICE_KL_seed101",
+      "LF_QA_CHOICE_KL_seed202",
+      "LF_QA_CHOICE_KL_seed303",
+      "LF_QA_CHOICE_ENT_seed101",
+      "LF_QA_CHOICE_ENT_seed202",
+      "LF_QA_CHOICE_ENT_seed303",
+      "LF_QA_CHOICE_KL_WT2_seed101",
+      "LF_QA_CHOICE_KL_WT2_seed202",
+      "LF_QA_CHOICE_KL_WT2_seed303",
+      "SUP_L_ANS_seed101",
+      "SUP_L_ANS_seed202",
+      "SUP_L_ANS_seed303",
+      "R5_QA_SHUF_LABELS_seed101",
+      "R5_QA_SHUF_LABELS_seed202",
+      "R5_QA_SHUF_LABELS_seed303",
+      "R5_NOISE_CHOICE_seed101",
+      "R5_NOISE_CHOICE_seed202",
+      "R5_NOISE_CHOICE_seed303",
+      "R5_K1_QA_ENT_seed101",
+      "R5_K1_QA_ENT_seed202",
+      "R5_K1_QA_ENT_seed303"
+    ],
+    "anchors": [
+      "K1_FROZEN",
+      "K2_FROZEN",
+      "K2_LQ_ONLY"
+    ],
+    "label_free_families": [
+      "LF_QA_CHOICE_KL",
+      "LF_QA_CHOICE_ENT",
+      "LF_QA_CHOICE_KL_WT2"
+    ],
+    "positive_families": [
+      "SUP_L_ANS"
+    ],
+    "r5_control_families": [
+      "R5_QA_SHUF_LABELS",
+      "R5_NOISE_CHOICE",
+      "R5_K1_QA_ENT"
+    ]
+  },
+  "benchmarks": {
+    "arc_challenge": {
+      "cal_items": 64,
+      "cal_seed": 206003,
+      "dataset": "allenai/ai2_arc",
+      "dataset_revision": "210d026faf9955653af8916fad021475a3f00453",
+      "eval_items": 300,
+      "eval_seed": 206004,
+      "role": "secondary_ood_eval_and_sup_cal",
+      "test_parquet_bytes": 203808,
+      "test_parquet_sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+      "val_parquet_bytes": 55743,
+      "val_parquet_sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05"
+    },
+    "arc_easy": {
+      "cal_items": 128,
+      "cal_seed": 206001,
+      "dataset": "allenai/ai2_arc",
+      "dataset_revision": "210d026faf9955653af8916fad021475a3f00453",
+      "eval_items": 800,
+      "eval_seed": 206002,
+      "qa_unlabeled_fit_items": 192,
+      "qa_unlabeled_items": 256,
+      "qa_unlabeled_seed": 231001,
+      "qa_unlabeled_val_items": 64,
+      "role": "primary_eval_endpoint_unlabeled_qa_cal_and_sup_cal",
+      "test_parquet_bytes": 346257,
+      "test_parquet_sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+      "val_parquet_bytes": 86080,
+      "val_parquet_sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74"
+    },
+    "wikitext2": {
+      "cal_fit_seqs": 64,
+      "cal_seed": 227101,
+      "cal_seqs": 80,
+      "cal_val_seqs": 16,
+      "dataset": "Salesforce/wikitext",
+      "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "eval_seed": 207102,
+      "eval_seqs": 32,
+      "seq_len": 128,
+      "test_parquet_bytes": 732610,
+      "test_parquet_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "val_parquet_bytes": 657209,
+      "val_parquet_sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+    }
+  },
+  "data_isolation_contract": {
+    "eval_touched_during_training": false,
+    "label_free_arms_unlabeled_qa_cal_prompts_only": true,
+    "label_free_arms_zero_eval_access_ast_guarded": true,
+    "label_free_arms_zero_task_labels": true,
+    "loopquant_calibrated_on_wt2_cal_only": true,
+    "r5_shuf_labels_cal_split_only": true,
+    "sup_l_ans_cal_split_only": true
+  },
+  "decision_rule": {
+    "ALL_GATES_PASSED": "G1 and G2 and G3 and G4 (overall_pass = true)",
+    "FALSIFIED": "otherwise (overall_pass = false)",
+    "PARTIAL_UNLOCK": "G4 and G3 and not (G1 and G2) and at least one LF_QA_* family achieves Step-0 SNR >= 1.5, moves with best_val_step > 0 on all 3 seeds, beats K2_FROZEN (mean > 0, p < 0.05) and beats R5_NOISE_CHOICE (p < 0.01) on held-out ARC-Easy (overall_pass = false)"
+  },
+  "falsification_gates": {
+    "G1_label_free_efficacy": {
+      "description": "At least one strictly zero-label QA-prompt head_logprobs arm (LF_QA_CHOICE_KL, LF_QA_CHOICE_ENT, or LF_QA_CHOICE_KL_WT2) achieves Step-0 ZO-BOLT SNR >= 1.5, moves ||theta|| > 0 with best_val_step > 0 on all 3 seeds, beats K2_FROZEN on held-out ARC-Easy 800 by >= +0.75pp (paired p < 0.05), with WT2 delta vs K2_FROZEN <= +0.15",
+      "max_wt2_delta_vs_k2_frozen": 0.15,
+      "min_arc_easy_eval_items": 800,
+      "min_gain_vs_k2_frozen_pp": 0.75,
+      "min_step0_snr": 1.5,
+      "n_perm": 10000,
+      "p_threshold": 0.05,
+      "perm_seed_base": 231900,
+      "require_all_3_seeds_moved_and_selected": true,
+      "require_zero_task_labels": true,
+      "wt2_delta_ref": "K2_FROZEN"
+    },
+    "G2_mechanistic_capture": {
+      "description": "Mechanistic resolution of 128-item QA-format transfer vs full-eval zero-label self-distillation: quantifies exact fraction of (SUP_L_ANS - K2_FROZEN) captured by zero-label QA head_logprobs (LF_QA_*) AND by R5_QA_SHUF_LABELS on identical 800-item ARC-Easy and 300-item ARC-Challenge splits, with best LF_QA_* strictly beating genuinely-degrading R5_NOISE_CHOICE (p < 0.01)",
+      "min_r5_noise_mean_theta_norm": 0.5,
+      "min_r5_shuf_mean_theta_norm": 0.5,
+      "n_perm": 10000,
+      "p_vs_noise_threshold": 0.01,
+      "perm_seed_base": 231930,
+      "require_positive_sup_gain": true,
+      "require_r5_noise_degrades_vs_k2": true
+    },
+    "G3_zero_backprop_isolation": {
+      "description": "0 B backprop (0 calls to .backward()/autograd.grad), ZO-BOLT Step-0 variance cut >= 10x, exact-Q and live Q-RGE2 unbiasedness verified, strictly ZERO test-split or label access inside label-free arms (AST + runtime guard), non-vacuous R5_K1_QA_ENT 2x2 loop-specificity control",
+      "min_k1_qa_ent_mean_theta_norm": 0.05,
+      "min_zobolt_var_cut_ratio": 10.0,
+      "n_perm": 10000,
+      "perm_seed_base": 231960,
+      "require_exact_q_proofs": true,
+      "require_live_qrge2_lower_bias_than_qrge1": true,
+      "require_zero_backprop_calls": true,
+      "require_zero_lf_isolation_violations": true
+    },
+    "G4_hardware_telemetry_probes": {
+      "description": "Peak VRAM <= 6.5 GiB (and >= 0.1 GiB non-zero), teardown torch.cuda.memory_allocated() == 0, live NVML energy complete, >= 40 R5/closure probes blocked, R4 parity & zero hygiene defects",
+      "max_vram_gib": 6.5,
+      "min_r5_closure_probes": 40,
+      "min_vram_gib": 0.1,
+      "require_nvml_telemetry_complete": true,
+      "require_zero_hygiene_defects": true,
+      "require_zero_post_teardown_alloc": true
+    }
+  },
+  "immutable_anchors": {
+    "choice_token_ids_qwen2": [
+      362,
+      425,
+      356,
+      422
+    ],
+    "energy_power_status": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+    "explicit_bos_token_id": 151643,
+    "min_r5_closure_probes": 40,
+    "nvml_known_throttle_mask": 2047,
+    "nvml_min_hz": 50.0,
+    "nvml_min_samples": 10,
+    "post_run_smi_max_mib": 50.0,
+    "prior_k2_k1_frozen_arc_easy": 0.745,
+    "prior_k2_k1_frozen_wt2_ppl": 25.177,
+    "prior_k2_k2_frozen_arc_easy": 0.75,
+    "prior_k2_k2_frozen_wt2_ppl": 25.68,
+    "prior_k2_k2_lq_only_arc_easy": 0.74875,
+    "prior_k2_k2_lq_only_wt2_ppl": 25.605,
+    "prior_k2_lf_self_kl_step0_snr": 0.369,
+    "prior_k2_lf_wt2_nll_arc_easy": 0.7504,
+    "prior_k2_sup_l_ans_arc_easy": 0.7675,
+    "require_cache_free_looping": true,
+    "require_slqw_exact_dequant": true,
+    "require_zero_backprop": true,
+    "slqw_base_bpw": 4.7304,
+    "slqw_rot_mode": 1
+  },
+  "loop_config": {
+    "eta_bf16_cal": 0.5,
+    "eta_k2": 0.375,
+    "k_passes": 2,
+    "middle_band": [
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "loopquant_config": {
+    "cal_val_mod": 4,
+    "cldc_clamp_max": 4.0,
+    "cldc_clamp_min": 0.25,
+    "cldc_gamma_grid": [
+      0.0,
+      0.25,
+      0.5
+    ],
+    "gptq_block_size": 128,
+    "gptq_clip_grid": [
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "gptq_damp_frac": 0.01,
+    "gptq_group_size": 32,
+    "gptq_step2_weight": 1.0,
+    "lctc_gain_max": 1.35,
+    "lctc_gain_min": 0.75,
+    "lctc_rank_grid": [
+      0,
+      8,
+      16
+    ],
+    "lctc_ridge_grid": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "lctc_target_modes": [
+      "local_bf16",
+      "traj_bf16"
+    ],
+    "max_overhead_bpw": 0.01
+  },
+  "lora_config": {
+    "alpha_rel": 0.15,
+    "basis_choice_emb_weight": 32.0,
+    "basis_delta_weight": 2.0,
+    "basis_last_pos_weight": 4.0,
+    "basis_max_down_tokens": 512,
+    "basis_opt_center_weight": 1.0,
+    "basis_seed": 231011,
+    "layers": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "lm_head_alpha": 0.12,
+    "lm_head_rank": 8,
+    "projections": [
+      "o_proj",
+      "down_proj"
+    ],
+    "rank": 6,
+    "trainable_params": 856
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_snapshot": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "required_r5_controls": [
+    "R5_QA_SHUF_LABELS",
+    "R5_NOISE_CHOICE",
+    "R5_K1_QA_ENT"
+  ],
+  "safetensors_bytes": 3087467144,
+  "safetensors_header_sha256": "eac4d0168b061b8290204e7b5fffebb8a9fc122137656d41bb60d24b95706948",
+  "schema": "cave-expedition.qa-selfdistill-zobolt.spec.v1",
+  "siliqwen2_slqw_bytes": 912714688,
+  "siliqwen2_slqw_filename": "siliqwen_2.0_u1_mxfp8.slqw",
+  "siliqwen2_slqw_sha256": "b3746ebdf3a2bc6849373938b5a1e354e10d192b60a210deb95838d3ef3a0564",
+  "status": "LOCKED_SPECIFICATION",
+  "study_slug": "qa-selfdistill-zobolt-falsification",
+  "title": "Zero-Label QA 4-Choice head_logprobs Self-Distillation Falsification & ZO-BOLT / Q-RGE2 Audit on SiliQwen 2.0 K=2",
+  "zo_config": {
+    "alpha_grow": 1.15,
+    "alpha_init": 0.35,
+    "alpha_max": 1.5,
+    "alpha_min": 0.02,
+    "alpha_shrink": 0.65,
+    "beta_mom": 0.7,
+    "beta_precond": 0.85,
+    "bolt_gamma": 0.5,
+    "bolt_w_max": 2.0,
+    "bolt_w_min": 0.5,
+    "cal_val_every": 4,
+    "cal_val_mod": 4,
+    "cal_val_wt_cap_delta": 0.35,
+    "ddc_clip": 10.0,
+    "diag_k_dirs": 12,
+    "fd_mu": 0.02,
+    "k_pairs": 6,
+    "l2_weight": 0.005,
+    "lf_cal_val_wt_cap_delta": 0.15,
+    "margin_tau": 1.0,
+    "max_theta_norm": 6.0,
+    "n_steps": 16,
+    "noise_choice_perm_seed": 231999,
+    "noise_choice_perm_weight": 0.5,
+    "precond_max": 4.0,
+    "precond_min": 0.25,
+    "qa_kl_wt2_weight": 0.25,
+    "qa_zo_batch_items": 16,
+    "quzo_bits": 4,
+    "quzo_seed_offset": 1000003,
+    "r5_require_nonzero_step": true,
+    "seed_base_offset": 231000000,
+    "seed_base_stride": 5000000,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "shuffle_label_seed": 231777,
+    "sup_batch_items": 20,
+    "sup_wt_batch_seqs": 2,
+    "wt_hinge_tol": 0.004,
+    "wt_joint_batch_seqs": 2,
+    "wt_lambda": 2.0
+  }
+}
