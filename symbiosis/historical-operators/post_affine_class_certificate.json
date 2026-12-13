@@ -1,0 +1,168 @@
+{
+  "arithmetic_domain": "exact_Z_F2_stdlib_zero_floats_zero_logs",
+  "certificate_sha256": "461e6283200777fb45f75515c414708abe9fcfa8e5345356eb02727a24ef4cf7",
+  "overall_passed": true,
+  "package_binding": {
+    "count_field": "t2_parity_sona_biruni.bamana_rm14_codewords",
+    "module": "verify_historical_operators",
+    "orthogonality_field": "t2_parity_sona_biruni.bamana_rm14_orth_a16_verified"
+  },
+  "payload_sha256": "f177b7501d31530d54b98f666520aa13b665120c5c56ba38dab358a4f6b8770a",
+  "schema_version": "cave-expedition.historical-operators-post-affine-class.v1",
+  "scope_statement": "Known mathematics (N0). The 32 affine Boolean functions on GF(2)^4 that the sibling package certifies as its Bamana RM(1,4) code are Post's affine class at four inputs. The link to Bamana divination is the sibling package's encoding; no ethnographic claim is added.",
+  "theorems": {
+    "p1_bamana_code_is_post_affine_class": {
+      "affine_class_tables_hex": [
+        "0000",
+        "00ff",
+        "0f0f",
+        "0ff0",
+        "3333",
+        "33cc",
+        "3c3c",
+        "3cc3",
+        "5555",
+        "55aa",
+        "5a5a",
+        "5aa5",
+        "6666",
+        "6699",
+        "6969",
+        "6996",
+        "9669",
+        "9696",
+        "9966",
+        "9999",
+        "a55a",
+        "a5a5",
+        "aa55",
+        "aaaa",
+        "c33c",
+        "c3c3",
+        "cc33",
+        "cccc",
+        "f00f",
+        "f0f0",
+        "ff00",
+        "ffff"
+      ],
+      "closed_under_addition": true,
+      "control_one_bit_changes_checked": 512,
+      "control_one_bit_changes_still_in_family": 0,
+      "counts_by_max_degree_minus1_to_4": [
+        1,
+        2,
+        32,
+        2048,
+        32768,
+        65536
+      ],
+      "four_input_functions_checked": 65536,
+      "novelty_class": "N0_known_post_1941_classification_and_first_order_reed_muller_code",
+      "package_live_bamana_rm14_codewords": 32,
+      "package_live_bamana_rm14_orth_a16_verified": true,
+      "pairwise_distance_distribution": {
+        "16": 16,
+        "8": 480
+      },
+      "passed": true,
+      "route_a_package_formula_count": 32,
+      "route_b_moebius_degree_count": 32,
+      "route_c_xor_not_closure_count": 32,
+      "three_routes_one_set": true,
+      "weight_distribution": {
+        "0": 1,
+        "16": 1,
+        "8": 30
+      }
+    },
+    "p2_post_five_class_test_two_inputs": {
+      "class_members_among_16_connectives": {
+        "affine": 8,
+        "monotone": 6,
+        "one_preserving": 8,
+        "self_dual": 4,
+        "zero_preserving": 8
+      },
+      "complete_sets": 64800,
+      "control_sets_misjudged_when_class_left_out": {
+        "affine": 212,
+        "monotone": 12,
+        "one_preserving": 216,
+        "self_dual": 0,
+        "zero_preserving": 216
+      },
+      "distinct_closures_containing_both_inputs": 26,
+      "incomplete_sets": 735,
+      "novelty_class": "N0_known_post_1941_classification_and_first_order_reed_muller_code",
+      "passed": true,
+      "post_test_agrees_with_closure_on": 65535,
+      "self_dual_class_inside_affine_class_at_two_inputs": true,
+      "self_dual_witness_three_inputs": {
+        "all_self_dual": true,
+        "closure_size": 16,
+        "generators": [
+          "MAJORITY",
+          "NOT"
+        ],
+        "majority_escapes": {
+          "affine": true
+        },
+        "negation_escapes": {
+          "monotone": true,
+          "one_preserving": true,
+          "zero_preserving": true
+        },
+        "three_input_functions": 256
+      },
+      "sets_blocked_by_this_class_alone": {
+        "affine": 212,
+        "monotone": 12,
+        "one_preserving": 216,
+        "self_dual": 0,
+        "zero_preserving": 216
+      },
+      "sets_checked": 65535,
+      "single_connectives_complete_alone": [
+        "NOR",
+        "NAND"
+      ]
+    },
+    "p3_affine_class_as_obstruction": {
+      "affine_compositions_checked": 512,
+      "affine_compositions_staying_affine": 512,
+      "affine_connectives": [
+        "FALSE",
+        "NOT_X",
+        "NOT_Y",
+        "XOR",
+        "XNOR",
+        "Y",
+        "X",
+        "TRUE"
+      ],
+      "and_xor_closure_is_zero_preserving_class": true,
+      "and_xor_true_complete": true,
+      "embedded_affine_connectives_checked": 96,
+      "embedded_affine_connectives_in_the_32": 96,
+      "embedded_other_connectives_checked": 96,
+      "embedded_other_connectives_in_the_32": 0,
+      "non_affine_connectives_that_complete_xor_true": [
+        "NOR",
+        "NOT_X_AND_Y",
+        "X_AND_NOT_Y",
+        "NAND",
+        "AND",
+        "X_IMPLIES_Y",
+        "Y_IMPLIES_X",
+        "OR"
+      ],
+      "novelty_class": "N0_known_post_1941_classification_and_first_order_reed_muller_code",
+      "of_the_32_needing_three_or_four_inputs": 10,
+      "of_the_32_reached_by_one_connective_on_two_inputs": 22,
+      "parity_test_equals_degree_test": true,
+      "passed": true,
+      "xor_true_closure_is_affine_class": true
+    }
+  }
+}
