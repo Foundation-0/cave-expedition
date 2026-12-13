@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pinned pure-stdlib fetcher for the MIT-licensed Open Khipu Repository SQLite database.
 
-Downloads `khipu.db` directly from `khipulab/open-khipu-repository` at the immutable commit
+Downloads `data/khipu.db` directly from `khipulab/open-khipu-repository` at the immutable commit
 `4039ca51f4de661d80d0160596309c983a62a9c7` (Zenodo DOI `10.5281/zenodo.18025748`), verifies
 exact byte size (`39,170,048` B) and SHA-256 before atomic install into `data/khipu.db`.
 
@@ -24,7 +24,7 @@ from typing import Optional, Sequence
 OKR_COMMIT_SHA = "4039ca51f4de661d80d0160596309c983a62a9c7"
 OKR_RAW_URL = (
     "https://raw.githubusercontent.com/khipulab/open-khipu-repository/"
-    f"{OKR_COMMIT_SHA}/khipu.db"
+    f"{OKR_COMMIT_SHA}/data/khipu.db"
 )
 OKR_KHIPU_DB_BYTES = 39_170_048
 OKR_KHIPU_DB_SHA256 = "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db"
