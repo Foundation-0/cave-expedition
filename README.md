@@ -1,6 +1,6 @@
 # Cave Expedition — First-Principles Discovery, Cartography & Adversarial Verification Ledger
 
-**Start here:** [foundation-0.github.io/cave-expedition](https://foundation-0.github.io/cave-expedition/) · [Ledger](https://foundation-0.github.io/cave-expedition/ledger/) · [Joint map](https://foundation-0.github.io/cave-expedition/joint-map/) · [Reproduce](https://foundation-0.github.io/cave-expedition/reproduce/) · Twin site: [Aletheia](https://foundation-0.github.io/aletheia/)
+**Start here:** [cave-expedition.fdn0.org](https://cave-expedition.fdn0.org/) · [Ledger](https://cave-expedition.fdn0.org/ledger/) · [Joint map](https://cave-expedition.fdn0.org/joint-map/) · [Reproduce](https://cave-expedition.fdn0.org/reproduce/) · Twin site: [Aletheia](https://aletheia.fdn0.org/)
 
 This repo is the field record of one expedition. It holds the maps, the open questions between repos, and the independent check ledger. The method that grew out of the run lives in [Foundation-0/aletheia](https://github.com/Foundation-0/aletheia). The two sites link claim to proof in both directions. Start with the joint map on either site if you want the pair in one view.
 
@@ -43,7 +43,7 @@ The outside team's labels are its own reading and open to correction ([`verifica
 
 Every active expedition track reached `VERIFIED` status, except two early audits that did not survive their own check and have no closing row: `AUDIT-001` is `FALSIFIED` and `AUDIT-003` is `PARTIAL/FRAGILE` (see full evidence, SHA-256 digests, counterexamples, and scope notes in [`verification/AUDIT_LOG.md`](verification/AUDIT_LOG.md)):
 
-`VERIFIED` here is this repository's verdict: passed all applicable gates G1–G8 ([`verification/PROTOCOL.md`](verification/PROTOCOL.md), verdict table). Each table shows the outside ruling next to the internal label. The outside column is copied from [`verification/OUTSIDE_RULINGS_INDEX.md`](verification/OUTSIDE_RULINGS_INDEX.md), which also gives the internal label from each `AUDIT_LOG.md` row and the source line of each ruling. Cite a row by its audit id, its oracle class and its outside ruling (the citation rule on the [ledger page](https://foundation-0.github.io/cave-expedition/ledger/#outside)). Where a team summary uses a phrase that the outside check repaired, the repair follows it in italics. Rows 79, 84, 85, 89, 90 and 93 of the outside repair table ([`verification/outside/OUTSIDE_AUDIT.md`](verification/outside/OUTSIDE_AUDIT.md), lines 79 to 95) repair text in sibling drafts that this README does not restate. Row 94 is about this repository: it found `check_007` and `check_008` stale against the published heads (`check_007` pins hashes from before the probes were patched, and `check_008` carries an exploit test that the fix made obsolete) and says the verdicts they back still reproduce. The index lists which repair rows the README restates.
+`VERIFIED` here is this repository's verdict: passed all applicable gates G1–G8 ([`verification/PROTOCOL.md`](verification/PROTOCOL.md), verdict table). Each table shows the outside ruling next to the internal label. The outside column is copied from [`verification/OUTSIDE_RULINGS_INDEX.md`](verification/OUTSIDE_RULINGS_INDEX.md), which also gives the internal label from each `AUDIT_LOG.md` row and the source line of each ruling. Cite a row by its audit id, its oracle class and its outside ruling (the citation rule on the [ledger page](https://cave-expedition.fdn0.org/ledger/#outside)). Where a team summary uses a phrase that the outside check repaired, the repair follows it in italics. Rows 79, 84, 85, 89, 90 and 93 of the outside repair table ([`verification/outside/OUTSIDE_AUDIT.md`](verification/outside/OUTSIDE_AUDIT.md), lines 79 to 95) repair text in sibling drafts that this README does not restate. Row 94 is about this repository: it found `check_007` and `check_008` stale against the published heads (`check_007` pins hashes from before the probes were patched, and `check_008` carries an exploit test that the fix made obsolete) and says the verdicts they back still reproduce. The index lists which repair rows the README restates.
 
 ### Confirmed `N2` Breakthroughs (Genuine New Ground)
 
@@ -98,7 +98,7 @@ cave-expedition/
 ├── peer-web/
 │   ├── PEER_WEB.md                            # Live multi-repo frontier map across siliconcordat, Foundation-0, Proven-Commons & peers
 │   └── frontier_seams.json                    # Structured catalog of high-leverage cross-repo seams (SEAM-01..SEAM-09)
-├── docs/                                      # GitHub Pages site (foundation-0.github.io/cave-expedition), twin of aletheia site
+├── docs/                                      # GitHub Pages site (cave-expedition.fdn0.org), twin of aletheia site
 └── verification/
     ├── PROTOCOL.md                            # 9-gate, R1–R5 anti-shadow adversarial verification protocol (v2); status and successor note at the top
     ├── AUDIT_LOG.md                           # Permanent chronological ledger of all audits (AUDIT-001..AUDIT-019)
