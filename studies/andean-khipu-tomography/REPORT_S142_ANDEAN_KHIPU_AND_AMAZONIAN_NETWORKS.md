@@ -5,6 +5,8 @@
 - **Local Primary Database Anchor:** `data/khipu.db` (`39,170,048` B, SHA-256 `607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db`, **`619`** archaeological khipus, **`612`** with digitized cords, **`54,403`** cords, **`110,677`** knots, **`37,111`** positive-value cords)
 - **Execution Discipline:** CPU-only (`CUDA_VISIBLE_DEVICES=""`, `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=1`), pure Python 3 stdlib (`sqlite3` + `fractions.Fraction`, `0` external dependencies, **`0` AST float literals**, **`0` `float()` calls**, **`0` bare `assert`s**, `0` laptop energy claims)
 
+**Claim classes.** `G1` and `G2` are `sampled`: seeded within-khipu permutation nulls (seed `20261126`, `B = 1,000`). `G3` is `exact` for the stated model inputs. **Novelty `N0`.** Summation cords in khipus are long known from the literature, so `G1` is a re-measurement, not a new mechanism.
+
 ---
 
 ## 1. Executive Scorecard (`n2_claims = 0`, Law-4 Honest Calibration)
@@ -13,7 +15,7 @@
 | :--- | :--- | :---: | :--- |
 | **`G1`** | Real archaeological khipu hierarchical tree-sum checksums (`khipu.db`) | **`CONFIRMED`** | **`3/3` primary hierarchical sum invariants pass `p_Holm = 4/1001` (`0.003996 < 0.01`, `0/1,000` null exceedances)** while the standalone-cluster negative control is cleanly null (`p_Holm = 765/1001 = 0.7642`): top-cord adjacent cluster sum **`49/165` vs `2.10` null (`23.3×`)**, pendant-cluster head sum **`95/3,258` vs `20.59` null (`4.61×`, `95` head vs `15` tail)**, parent-to-subsidiary sum **`105/2,045` vs `70.04` null (`1.50×`)**. |
 | **`G2`** | Urton `S`/`Z` chirality & `R`/`V` attachment empirical null test (`khipu.db`) | **`PARTIAL`** | **Numeric value-parity (`v mod 2`) bit encoding is `FALSIFIED` across all three binary signs once knot-type (`E`/`L`/`S`) mechanical confounding is controlled** (`TWIST` `p_Holm = 477/1001 = 0.4765`, `L`-knot controlled `p_Holm = 1/1`, `R`/`V` attachment `p_Holm = 366/1001 = 0.3656`). Naive cord-level knot direction vs parity gives a **spurious `p_Holm = 5/1001`** (`+230.30` odd cords) caused by a **Simpson's paradox**: figure-eight `E` knots (value `1`, always odd) are `72.7% Z`-tied (`5,339 Z / 2,001 S`), whereas long `L` knots (units `2..9`) are `47.6% Z`-tied (`10,973 Z / 12,091 S`). Meanwhile, **within-khipu color-class clustering is `CONFIRMED` (`p_Holm <= 5/1001`) across ALL THREE features**, and `R`/`V` attachment marks summation-cord role & nonzero status (`p_Holm = 4/1001`). |
-| **`G3`** | Pure-$\mathbb{Q}$ Andean hydraulic/seismic & Amazonian LiDAR floodplain oracle | **`CONFIRMED`** | `0` AST floats: exact rational Belanger hydraulic-jump transition ($Fr_1^2 > 1 \to Fr_2^2 < 1$, exact head loss $(y_2-y_1)^3/(4 y_1 y_2)$ across `k = 2, 3, 4, 5` + critical boundary `k = 1 -> 0/1`), Housner dry-stone rocking contraction $r = (1 - \frac{3}{2}\sin^2\alpha)^2 \in (0, 1)$ (`machu_picchu_stout_2_3` dissipates `120/169` = `71.0%`/impact, **`9248/2197 = 4.21×`** faster than slender `1/4` column), and exact `Casarabe` vs `Upano` vs `Tree` vs `PureRing` cut survival (`S2`: `1/1 > 68/69 > 0/1`) + Sylvester $LDL^\top$ $\lambda_2$ separation (`11/8 > 3/5 > 29/50 > 2/5 > 19/50 > 6/25`). |
+| **`G3`** | Pure-$\mathbb{Q}$ Andean hydraulic/seismic & Amazonian floodplain stand-in oracle | **`CONFIRMED`** | `0` AST floats: exact rational Belanger hydraulic-jump transition ($Fr_1^2 > 1 \to Fr_2^2 < 1$, exact head loss $(y_2-y_1)^3/(4 y_1 y_2)$ across `k = 2, 3, 4, 5` + critical boundary `k = 1 -> 0/1`), Housner dry-stone rocking contraction $r = (1 - \frac{3}{2}\sin^2\alpha)^2 \in (0, 1)$ (`machu_picchu_stout_2_3` dissipates `120/169` = `71.0%`/impact, **`9248/2197 = 4.21×`** faster than slender `1/4` column), and exact `Casarabe` vs `Upano` vs `Tree` vs `PureRing` cut survival (`S2`: `1/1 > 68/69 > 0/1`) + Sylvester $LDL^\top$ $\lambda_2$ separation (`11/8 > 3/5 > 29/50 > 2/5 > 19/50 > 6/25`). |
 
 ---
 
@@ -69,14 +71,16 @@ For any rational conjugate depth ratio $k = y_2 / y_1 \in \mathbb{Q}_{>1}$, $Fr_
 - `strong_stilling_basin_k5` (`k=5/1`): $Fr_1^2 = 15/1 \to Fr_2^2 = 3/25$, $\Delta E = 16/25\text{ m}$ (`32/85 = 37.6%` dissipated).
 - Critical boundary (`k=1/1`): $Fr_1^2 = 1/1 \implies \Delta E = 0/1$.
 
-### 4.2 Housner (1963) Mortarless Dry-Stone Rocking Masonry (Unified with `Track S127` `Rat NCAP` & *Dougong*)
-For aspect ratio $b/h \in \mathbb{Q}$ with $0 < (b/h)^2 < 2$, $\sin^2\alpha = \frac{(b/h)^2}{1 + (b/h)^2} \in \mathbb{Q}$ yields exact kinetic-energy retention $r = (1 - \frac{3}{2}\sin^2\alpha)^2 \in (0, 1) \cap \mathbb{Q}$:
+### 4.2 Housner (1963) Mortarless Dry-Stone Rocking Masonry
+For aspect ratio $b/h \in \mathbb{Q}$ with $0 < (b/h)^2 < 2$ (the named aspect ratios are nominal, not measured from the sites), $\sin^2\alpha = \frac{(b/h)^2}{1 + (b/h)^2} \in \mathbb{Q}$ yields exact kinetic-energy retention $r = (1 - \frac{3}{2}\sin^2\alpha)^2 \in (0, 1) \cap \mathbb{Q}$:
 - `slender_column_1_4` (`b/h = 1/4`): $r = 961/1156$, per-impact dissipation $d = 195/1156$ (`16.87%`), `25` impacts to `< 1%`.
 - `ashlar_medium_1_2` (`b/h = 1/2`): $r = 49/100$, $d = 51/100$ (`51.00%`), `7` impacts to `< 1%`.
 - `machu_picchu_stout_2_3` (`b/h = 2/3`): $r = 49/169$, $d = 120/169$ (`71.01%`), `4` impacts to `< 1%` — **`9248/2197` (`4.21×`) faster passive dissipation per impact** than a `1/4` slender column.
 - `sacsayhuaman_squat_1_1` (`b/h = 1/1`): $r = 1/16$, $d = 15/16$ (`93.75%`), `2` impacts to `< 1%` (`r^2 = 1/256`).
 
-### 4.3 Amazonian LiDAR Floodplain Causeway Networks (`Casarabe` Prümers 2022 & `Upano Valley` Rostain 2024)
+### 4.3 Amazonian Floodplain Causeway Stand-In Models Named After `Casarabe` (Prümers 2022) and `Upano Valley` (Rostain 2024)
+
+The graphs below are 13- and 16-node idealized layouts (a 2-ring with 6 spokes, and a 4 by 4 grid), named after the sites; they are not networks extracted from LiDAR survey data.
 Exact rational flood-cut survival fractions ($S_1, S_2, S_3$) and pure-$\mathbb{Q}$ Sylvester $LDL^\top$ algebraic connectivity brackets ($L(G) + J_n - \mu I_n \succ 0 \iff \lambda_2(G) > \mu$):
 
 | Network Topology | `n` | `m` | $\beta_1$ | `S1` (1-Cut) | `S2` (2-Cut) | `S3` (3-Cut) | Exact $\lambda_2$ Bracket (`Q`) |
