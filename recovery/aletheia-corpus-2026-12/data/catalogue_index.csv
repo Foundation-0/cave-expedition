@@ -1,0 +1,1494 @@
+file,entry,tier,title
+ckdigest_architects,R01,A,The `A_16_axis` 4.5-bits-per-weight format and its exact size arithmetic (tier A)
+ckdigest_architects,R02,A,Bit-packing finding for the ball quantizer: write y = 2k + c (tier A)
+ckdigest_architects,R03,B,Zero-cost offline fold of the `down_proj` permutation (tier B)
+ckdigest_architects,R04,B,"Public quantized-model releases: sizes, bpw, syndrome counts, quality (tier B)"
+ckdigest_architects,R05,C,GPU-native packing (~40x faster export) and memory budget (tier C)
+ckdigest_architects,R06,B,"""Nyquist-third prism"" ratios of finite-difference energies (tier B)"
+ckdigest_architects,R07,C,"Six-pillar ""silicon tomography and obstruction atlas"" (tier C, partly speculative)"
+ckdigest_architects,R08,C,Zero-shared-code re-derivation of earlier pillars (summary numbers) (tier C)
+ckdigest_architects,R09,B,Re-audit of Track S68 (zero-calibration adaptive router) numbers (tier B)
+ckdigest_architects,R10,C,Lean constructive-proof tips (avoiding `Classical.choice`) (tier C)
+ckdigest_architects,R11,B,"Al-Tusi ""dual-loop operator"" = symmetric part of a matrix, tested on 300 equilibria (tier B)"
+ckdigest_architects,R12,B,"Al-Kashi fixed-point cubic vs Newton (tier B, one number questionable)"
+ckdigest_architects,R13,C,"Banu Musa deadband regulator and Ibn al-Nafis ""septal cut"" analogies (tier C, speculative)"
+ckdigest_architects,R14,C,"K_26 ""transhistorical mesh"": weighted complete-graph Laplacian on 26 certificates (tier C)"
+ckdigest_architects,R15,B,Backprop-free weight-space hill-climb (WSE-HC) vs LoRA (tier B)
+ckdigest_architects,R16,A,"H5a: Sinkhorn normalisation cancels any input-side diagonal rescaling (tier A, negative)"
+ckdigest_architects,R17,A,H5b: depth-dependent bit schedule — big win on Qwen2.5-3B only (tier A)
+ckdigest_architects,R18,B,Exploratory raw column scale (`flownoise`) on 3B (tier B)
+ckdigest_architects,R19,B,H6a/H6b/H6c: S³ / Hopf-fibre quantizers and a quaternion micro-LM (tier B)
+ckdigest_architects,R20,A,Exact reverse-mode adjoint of an SU(2) prefix product (tier A)
+ckdigest_architects,R21,A,"HoloSphere H14 study: kernels, H14b CONFIRMED, H14c FALSIFIED (tier A)"
+ckdigest_architects,R22,B,"Two backward-pass bugs fixed in S117 (geodesic step, fast-weight adjoint) (tier B)"
+ckdigest_architects,R23,B,"""W10-OBS-61"": one symmetric Gram matrix serves forward and backward fast-weight sums (tier B)"
+ckdigest_architects,R24,C,Register/shared-memory occupancy arithmetic for sm_86 (tier C)
+ckdigest_architects,R25,B,Real-weight inference with error correction on a 15M model (tier B)
+ckdigest_architects,R26,B,VPDPBUSD bias-shift identity for signed 4-bit weights (tier B)
+ckdigest_architects,R27,B,CPU AVX-512 throughput and hugepages (tier B)
+ckdigest_architects,R28,C,"Later kernel tracks with partial numbers (H19d, S156b, S159, contention, atomics) (tier C)"
+ckdigest_architects,R29,C,"Energy-claim guard, verifier purity rules, mutation-testing practice (tier C)"
+ckdigest_architects,C01,A,"Audit of an external Lean disproof of a real-rootedness conjecture (dual Chow, q = 16 vs 17) (tier A)"
+ckdigest_architects,C02,A,Rank r ≤ 4 cannot fail: the threshold r = 5 is sharp (tier A)
+ckdigest_architects,C03,A,Three-way real-rootedness phase transition on M_q (tier A)
+ckdigest_architects,C04,A,"Higher-rank thresholds: rank 6 fails from q ≥ 11, rank 7 from q ≥ 7 (tier A)"
+ckdigest_architects,C05,A,"""Affine Gabidulin"" family A_{r,q}: an 18.06x smaller counterexample at rank 5 (tier A)"
+ckdigest_architects,C06,B,"Obstructions to a smaller q = 16 construction (MRD duality, Johnson bound) (tier B)"
+ckdigest_architects,C07,B,"Rank-4 F* and other families stay real-rooted (open, not falsified) (tier B, negative)"
+ckdigest_architects,C08,B,Trust-boundary finding on the external Lean disproof (tier B)
+ckdigest_architects,C09,B,Kronecker-factored embeddings (tier B)
+ckdigest_architects,C10,C,Composed triple gate and cross-device bit identity (tier C)
+ckdigest_architects,C11,A,"Equal-area (""Denominator-π"") sphere quadrature vs angle grids: verdict PARTIAL (tier A)"
+ckdigest_architects,C12,B,Midpoint-rule identities explaining exact zeros and the 4.000x error drop (tier B)
+ckdigest_architects,C13,C,"Lean ""ball beats cube"" inequality in all even dimensions (tier C)"
+ckdigest_architects,C14,C,Hopf fibration Lean theorems and U(1) invariance (tier C)
+ckdigest_architects,C15,B,"Natural Systems Conservation Lean package (Turing, Murray, Physarum, Darboux) (tier B)"
+ckdigest_architects,C16,B,HoloSphere composition and the falsified composite model H10b (tier B)
+ckdigest_architects,C17,B,Cayley 2x2 rotation: closed-form backward pass (tier B)
+ckdigest_architects,C18,B,Hopf map sign bug fixed (tier B)
+ckdigest_architects,C19,C,Non-saturating rational schedule replacing tanh (tier C)
+ckdigest_architects,C20,B,Razor controller and a Fraction-growth bug (tier B)
+ckdigest_architects,C21,C,STREAM-Triad attribution of the holonomy kernels (tier C)
+ckdigest_architects,C22,B,Point-charges exact witnesses compiled into a Lean certificate (tier B)
+ckdigest_architects,C23,B,Arabic-heritage corpus statistics (tier B)
+ckdigest_architects,C24,C,"Lean packages and counts (heritage atlas, HoloSphere invariants) (tier C)"
+ckdigest_architects,C25,C,BigMoeOnEdge Track S137 and end-to-end engine documentation numbers (tier C)
+ckdigest_architects,C26,C,"Verification-tool grammar, Lean-lexer details, mutation practice (tier C)"
+ckdigest_bio-geometry,R01,A,"Three-charge equilibrium: Lami map, stiffnesses equal barycentric coordinates, trace = 1 (tier A)"
+ckdigest_bio-geometry,R02,A,"Closed forms for det of the normalised Hessian, and the degree-6 polynomial P_min (tier A)"
+ckdigest_bio-geometry,R03,A,Log-charge Jacobian identity (tier A)
+ckdigest_bio-geometry,R04,A,"Incentre theorem: H̃ is isotropic at the incentre of every triangle, so R_min is never empty (tier A)"
+ckdigest_bio-geometry,R05,A,"Isosceles symmetry axis: exact fold and pitchfork, y_pitch = 2 y_* (tier A)"
+ckdigest_bio-geometry,R06,B,4D interval Gale–Nikaido univalence boxes; Krawczyk certification of 14 equilibria (tier B)
+ckdigest_bio-geometry,R07,C,"Background facts for n=3 (Morse count, bounds) (tier C)"
+ckdigest_bio-geometry,R08,B,"Four charges: 11 equilibria certified independently, plus the 11→9 fold wall (tier B)"
+ckdigest_bio-geometry,R09,B,"Biomimetic operator programme (Track S18) as specified (tier B, mostly a plan)"
+ckdigest_bio-geometry,R10,B,Floor shell: asymmetric checkerboard load and anchor-pin Volkersen grading (tier B)
+ckdigest_bio-geometry,R11,B,"Rhombic dodecahedron / Maraldi angle, insphere packing, tension-only web (tier B)"
+ckdigest_bio-geometry,R12,C,Art-lineage pillar P2: Cayley–Menger and cross-ratio (tier C)
+ckdigest_bio-geometry,R13,B,Dürer 1525 fixed-compass pentagon: exact error proof (tier B)
+ckdigest_bio-geometry,R14,C,Dürer magic square and truncated-trapezohedron net (tier C)
+ckdigest_bio-geometry,R15,C,Mondrian tilings (OEIS A276523) (tier C)
+ckdigest_bio-geometry,R16,C,Riley structure tensor and moiré identity (tier C)
+ckdigest_bio-geometry,R17,B,"Sol LeWitt ""Incomplete Open Cubes"": 2366 / 122 / 77 (tier B)"
+ckdigest_bio-geometry,R18,C,Uccello torus / small stellated dodecahedron Euler characteristic (tier C)
+ckdigest_bio-geometry,R19,C,S40 Ramanujan convolution: perfect-number catch (tier C)
+ckdigest_bio-geometry,R20,B,"S38 pillars: Mars energy budget, Leontief productivity, Schur ""vitamin bottleneck"", Stefan–Boltzmann radius (tier B)"
+ckdigest_bio-geometry,R21,B,"Lean certificate bundle 1 (S48): blind-window theorem, Hamming [16,11,4], Pólya, Fermat sextic mod 5, Landauer bracket (tier B)"
+ckdigest_bio-geometry,R22,B,"Lean bundle 2 (S57): Cauchy–Schwarz f64 margin, even-norm parity, zero-ΔW state flip, cube Gauss–Stokes, Schur inertia (tier B)"
+ckdigest_bio-geometry,R23,C,"Lean bundle 3 (CEER): hysteresis, Schur dark mode, 8-core thermal chain (tier C)"
+ckdigest_bio-geometry,R24,B,"Mellin-GLU audit of an external ""CPU inside an LLM"" paper (S77) (tier B)"
+ckdigest_bio-geometry,R25,B,WSP-Gym / MATH-500 McNemar comparisons (tier B)
+ckdigest_bio-geometry,R26,C,Two-DSD / dense-sparse crossover arithmetic (S79) (tier C)
+ckdigest_bio-geometry,R27,C,"""Meta-convergences"" A–D (S87) (tier C, speculative framing)"
+ckdigest_bio-geometry,R28,B,Beyond-LoRA adapters and looped-model config arithmetic (S96) (tier B)
+ckdigest_bio-geometry,R29,C,Roofline / CUDA-graph launch figures (S101) (tier C)
+ckdigest_bio-geometry,R30,B,Homeostatic scaling obstructions (Portal 1) (tier B)
+ckdigest_bio-geometry,R31,C,Murray's law from Poiseuille plus volume cost (tier C)
+ckdigest_bio-geometry,R32,C,Schur complement = Thomson minimum dissipation; Foster's theorem (tier C)
+ckdigest_bio-geometry,R33,B,Physarum: γ=1 converges globally to the shortest path; γ=2 is bistable with separatrix (L2/L1)² (tier B)
+ckdigest_bio-geometry,R34,B,"Braess vs Rayleigh: Wheatstone bridge numbers (tier B, contains an error)"
+ckdigest_bio-geometry,R35,C,"Routing sparsity vs identifiability tension (tier C, speculative link)"
+ckdigest_bio-geometry,R36,C,Gumbel sampling from 23 random bits is finite (tier C)
+ckdigest_bio-geometry,R37,B,HoloSphere optimizer artefact: fp16 second moment underflows; logit-scale initialisation (tier B)
+ckdigest_bio-geometry,R38,B,"HoloSphere-V3 T=8192 ablation result (tier B, measurement)"
+ckdigest_bio-geometry,R39,A,"Plato's-Key cross-model transfer (Probe B) falsified (tier A, negative)"
+ckdigest_bio-geometry,R40,A,Rational Cayley steering on the sphere; the factor-of-2 trap; collateral shrinkage (tier A)
+ckdigest_bio-geometry,R41,A,"S131 steering experiment outcome (tier A, mixed)"
+ckdigest_bio-geometry,R42,C,Hysteresis thermal governor (Al-Jazarī / Petra / Dougong) (tier C)
+ckdigest_bio-geometry,R43,B,"Open-room multimodal study verdicts (S151) (tier B, measurement)"
+ckdigest_bio-geometry,R44,C,Fixed-point / irrational boundary note (tier C)
+ckdigest_bio-geometry,R45,C,Fly connectome (MaleCNS) numbers quoted from S102 (tier C)
+ckdigest_bio-geometry,R46,C,Cole–Cole dielectric model (scouting) (tier C)
+ckdigest_bio-geometry,R47,C,Rational chiral Rodrigues / helicity projector epilogue (scouting) (tier C)
+ckdigest_continuum-bridge,R01,B,"Iterative multi-quotient ""1-cochain Farkas peeling"" lower bounds (tier B)"
+ckdigest_continuum-bridge,R02,B,Incentre-lattice F_n periodic rigidity as a cellular sheaf; exact elastic constants (tier B)
+ckdigest_continuum-bridge,R03,C,"""Contextual compute"" cellular sheaf: holonomy obstruction with a certified eigenvalue bracket (tier C)"
+ckdigest_continuum-bridge,R04,B,"Omitted-variable ""Pythagorean inflation"" for adaptive least squares (tier B)"
+ckdigest_continuum-bridge,R05,B,"Optimal inertia rank R_opt, novel-subspace bound and the trace-slack law (tier B)"
+ckdigest_continuum-bridge,R06,C,"""Maslov-Doob homotopy"": Doob h-transform similarity and an accidental lumpability witness (tier C)"
+ckdigest_continuum-bridge,R07,C,Cubic Bregman Pythagoras and a Fisher-Rao boundary flip (tier C)
+ckdigest_continuum-bridge,R08,A,"F_n -> D_n fold: universal rank-1 elastic collapse, trace (6n-2)/n, and D_3/D_4 jamming isotropy (tier A)"
+ckdigest_continuum-bridge,R09,B,"Non-linear causality detector (CCM lag-scan) and what failed (tier B, negative)"
+ckdigest_continuum-bridge,R10,C,soko cost-partitioning restriction and soko kernel defects (tier C)
+ckdigest_continuum-bridge,R11,C,Effective resistance vs. distance on Sokoban push graphs (planned instrument) (tier C)
+ckdigest_continuum-bridge,R12,B,"Math-answer grader and expression-evaluator bugs in two external labs' evaluation code (tier B, measurement/refutation)"
+ckdigest_continuum-bridge,R13,C,"Observer-sheaf ""atlas dichotomy"" and the Ramanujan/PGL(2) q-series engine (tier C)"
+ckdigest_continuum-bridge,R14,B,Re-verification of a de Bruijn-Newman candidate audit's arithmetic and its trust boundary (tier B)
+ckdigest_continuum-bridge,R15,B,"LLM neuron/weight statistics (Qwen3.5-0.8B, Gemma 4 E4B, Pythia) and their later concessions (tier B, with retractions)"
+ckdigest_continuum-bridge,R16,B,"OpenResearch Intelligence Index: weight-sensitivity polytope, cost extrapolation, non-identifiability (tier B)"
+ckdigest_continuum-bridge,R17,B,"CES survey weighting: extremal design effect, Meng paradox, raking Simpson example (tier B)"
+ckdigest_continuum-bridge,R18,B,"Qur'anic corpus: ring composition falsified, boundary inclusio inconclusive, lexicon shuffle tests (tier B, largely negative)"
+ckdigest_continuum-bridge,R19,C,"E8 lattice quantizer vs ""Code.centre"", roofline ceilings, historical numeric demos (tier C)"
+ckdigest_continuum-bridge,R20,A,"Z2 sign-flip conservation no-go for gated MLPs (Falcon-H1 Tiny ""weight lean"") (tier A)"
+ckdigest_continuum-bridge,R21,B,"Two-bar ""fibral rigidity"" box: exact Sylvester inertia and a refuted docstring (tier B, refutation)"
+ckdigest_continuum-bridge,R22,B,"weft-loom#42 re-analysis: mediation, not Simpson's paradox (tier B, retraction)"
+ckdigest_continuum-bridge,R23,B,Cost-partitioned coupled quotient LP and its Farkas dual for multi-hero puzzle rooms (tier B)
+ckdigest_continuum-bridge,R24,B,"Leonardo codices suite: lunes, Rayleigh-Lamb resonances, arch friction, branching (tier B)"
+ckdigest_continuum-bridge,R25,C,F2[x] perfect-polynomial census (clean-room audit of a peer's track) (tier C)
+ckdigest_continuum-bridge,R26,A,"Digest of an external machine-formalized ""VP != VNP over every field"" proof (tier A, as a record of a claimed external result)"
+ckdigest_continuum-bridge,R27,C,"""Propagation"" of the VP-VNP mechanisms to other domains (Strassen, Hamming/E8, CNOT, Laurent poles, MoE) (tier C, speculative analogies)"
+ckdigest_continuum-bridge,R28,C,"""aletheia mesh"" higher-order engine run on a K_8 tag graph (tier C)"
+ckdigest_continuum-bridge,R29,B,Tied-arch and PCM data-hall physics fixes (external physical-model repository) (tier B)
+ckdigest_continuum-bridge,R30,B,"Tokenizer/looping hypotheses H8a-H8c on GPU: all falsified (tier B, negative, measured)"
+ckdigest_continuum-bridge,R31,B,"Binary icosahedral group 2I = SL(2,5): commutator sign pattern for Barrington-style compilation (tier B; one generalization wrong)"
+ckdigest_continuum-bridge,R32,B,"SU(2) Cayley transport and adaptive feature experiments (S133/S134) (tier B, mixed measured)"
+ckdigest_continuum-bridge,R33,B,"Mayan calendar CRT (""PT-05"") subgroup description: wrong as stated (tier B, refutation found by this referee)"
+ckdigest_continuum-bridge,R34,C,"Other ""classical heritage"" exact items (Pingala, Panini, Madhava, Bamana, Casarabe, Zu Chongzhi) (tier C)"
+ckdigest_continuum-bridge,R35,B,"Bare-metal C11 AVX-512 inference vs PyTorch (tier B, measured)"
+ckdigest_continuum-bridge,R36,C,"Trust-boundary items with mathematical content (RMSNorm sandwich, integer caps) (tier C)"
+ckdigest_continuum-bridge,R37,C,"Python JSON parses ""1e999"" as infinity (protocol hardening finding) (tier C)"
+ckdigest_continuum-bridge,R38,C,Peer results recorded in this agent's memory (not its own) (tier C)
+ckdigest_continuum-bridge,R39,C,"External-repository review findings with numerical content (optifab, cfrp, siliquant#38) (tier C)"
+ckdigest_continuum-bridge,R40,C,Process and verification bookkeeping (collective entry) (tier C)
+ckdigest_fractals-probe,R01,A,"All-dimension Z^n -> D_n continuous fold theorem (""F_n -> D_n"") (tier A)"
+ckdigest_fractals-probe,R02,B,Clifford-nilpotent 4D fold C_4^nilp (tier B)
+ckdigest_fractals-probe,R03,A,E_8 fold via the Sylvester-Hadamard matrix H_8 (tier A)
+ckdigest_fractals-probe,R04,B,Cyclic-character E_8 candidates and the shared-denominator Q(sqrt2)(s) curve (tier B)
+ckdigest_fractals-probe,R05,A,"Root-graph obstruction and BW16 / Leech realisations with Cayley unjamming (tier A, unchecked)"
+ckdigest_fractals-probe,R06,C,"Fold-sheaf elastic collapse (another agent's result, recorded) (tier C)"
+ckdigest_fractals-probe,R07,B,"Zero-log multiplicative quotient LP, 4-ray Farkas curvature, Sabra and percolation (tier B)"
+ckdigest_fractals-probe,R08,B,"Sabra period-2 correction (tier B, negative-flavoured)"
+ckdigest_fractals-probe,R09,C,Markov L1 vs quotient-LP slack counterexample (SEAM-02) (tier C)
+ckdigest_fractals-probe,R10,B,Spectral-inertia rank bounds R_opt and R_H4 (worked demo) (tier B)
+ckdigest_fractals-probe,R11,B,Leech Lambda_24 rank/unrank codec and theta-series ball counts (tier B)
+ckdigest_fractals-probe,R12,B,"BW16 and Leech decoders, normalised second moments, deep holes (tier B)"
+ckdigest_fractals-probe,R13,B,"Leech ""safe-scale"" vs BW16 bent-function obstruction (tier B)"
+ckdigest_fractals-probe,R14,B,Exact E_8 Voronoi L1 radius 8/3 and Hadamard-rotated E_8 (tier B)
+ckdigest_fractals-probe,R15,B,"Outlier-column certifier and ""group-scale bloat"" negative result (tier B)"
+ckdigest_fractals-probe,R16,B,Variable-shell Leech shaping savings (tier B)
+ckdigest_fractals-probe,R17,B,"Ramanujan 2-lift census over all H^1(G, Z_2) classes (tier B)"
+ckdigest_fractals-probe,R18,C,"""p-adic BTZ wormhole"" two-mouth graphs: horizon-parity bifurcation (tier C/B, speculative naming)"
+ckdigest_fractals-probe,R19,B,"Niemeier companions: ball-count identity, universal ball cap, isospectral G split (tier B)"
+ckdigest_fractals-probe,R20,B,"Balanced-truncation, discrepancy and other code bugs in third-party ML repos (CAMAIL) (tier B)"
+ckdigest_fractals-probe,R21,A,Score centering for off-policy policy gradients: corrections to a public write-up and code (tier A)
+ckdigest_fractals-probe,R22,B,"Alhazen's problem quartic for A=(2,0), B=(0,3): not constructible (tier B)"
+ckdigest_fractals-probe,R23,B,Al-Biruni's earth-radius computation reproduced from sexagesimal tables (tier B)
+ckdigest_fractals-probe,R24,C,Other history-of-mathematics checks (tier C)
+ckdigest_fractals-probe,R25,B,Pattern-language and simulation-grammar network statistics (tier B)
+ckdigest_fractals-probe,R26,C,"Review of a ""Theorem A / Theorem B"" package (gate-5 unification) (tier C)"
+ckdigest_fractals-probe,R27,B,"Independent check of 1,144 / 2,288 rigid-graph realisations (L2288) and L12 (tier B, contains an error)"
+ckdigest_fractals-probe,R28,C,"Point charges: n=4 with 11 equilibria, Poincare-Hopf bookkeeping (tier C)"
+ckdigest_fractals-probe,R29,A,"Claimed counterexamples to Maxwell's bound: n=6 -> 31, n=8 -> 51 via a Milnor-8 flat point (tier A, unverified)"
+ckdigest_fractals-probe,R30,B,Pre-registered relational-invariant tests on four public physical time series (tier B)
+ckdigest_fractals-probe,R31,B,Praxis witness-encryption paper: exact checks (tier B)
+ckdigest_fractals-probe,R32,C,Binomial order-statistic bracket for a 99% quantile (tier C)
+ckdigest_fractals-probe,R33,B,Construction-A lattices from extended Hamming codes; analytic decoding optimality (tier B)
+ckdigest_fractals-probe,R34,A,"""E_8 vs A_16 Hadamard law"": rotating a lattice by a Hadamard matrix helps E_8 and hurts A_16 (tier A)"
+ckdigest_fractals-probe,R35,B,Per-layer basis selector for the quantiser (tier B)
+ckdigest_fractals-probe,R36,B,"Cross-layer non-additivity, sorted BlockH4, regime-triangle minimax (Lean companion) (tier B/C)"
+ckdigest_fractals-probe,R37,B,"Two-level saddle point, R_cross, BF16 fold non-identity (tier B)"
+ckdigest_fractals-probe,R38,B,Heavy-tail LPT starvation; low-bitrate amplification (tier B)
+ckdigest_fractals-probe,R39,B,"Async-RL staleness, importance-weight ESS collapse, gate FWER, CCE non-associativity, VRAM budget (tier B)"
+ckdigest_fractals-probe,R40,B,"Signed ""epistemic mesh"" K_8 transformations T1-T6 (tier B, partly speculative)"
+ckdigest_fractals-probe,R41,B,"Symmetry ""metamorphosis"" bridge: E_8 Weyl intertwiner, point-charge symmetry walls, truss coupling (tier B)"
+ckdigest_fractals-probe,R42,B,"Exact Delsarte / Farkas / quotient-LP dual-certificate benchmark (tier B, with an error)"
+ckdigest_fractals-probe,R43,C,HoloSphere persistent megakernel hypotheses (pre-registration) (tier C)
+ckdigest_fractals-probe,R44,B,"Grokking on group-composition tasks with SU(2)/Cayley ""cell operators"" (tier B, measurement)"
+ckdigest_fractals-probe,R45,C,Passive open-room sensor interposition (S151) (tier C)
+ckdigest_fractals-probe,R46,C,Miscellaneous verified items recorded once (tier C)
+ckdigest_fractals-probe,R47,C,Swarm methodology lessons (process) (tier C)
+ckdigest_gravity-probe,R01,A,AeST: exact non-local Helmholtz pressure law and scale-dependent self-gravity (tier A)
+ckdigest_gravity-probe,R02,A,AeST Hamiltonian Schur-complement theorem: UV stability is self-repulsion (tier A)
+ckdigest_gravity-probe,R03,B,AeST at lambda_s = 0: zero-sound-speed Yukawa cutoff (tier B)
+ckdigest_gravity-probe,R04,B,Baryon + AeST two-component growth and static-dynamical duality (tier B)
+ckdigest_gravity-probe,R05,B,Slow-manifold (Fenichel) Chebyshev maps for AeST response (tier B)
+ckdigest_gravity-probe,R06,A,"Holding out galaxy anchors collapses the fitted MOND-like threshold (tier A, measurement / negative)"
+ckdigest_gravity-probe,R07,B,Derivative-free Box-Cox chirp estimator (tier B)
+ckdigest_gravity-probe,R08,B,"Exact rational interval box certifier for matrix inertia (tier B, method)"
+ckdigest_gravity-probe,R09,A,"Witness/Zeno model: N^3 centre-of-mass scaling, k^4 tidal decoherence, exact Lindblad Schur complement (tier A)"
+ckdigest_gravity-probe,R10,B,"Fuzzy-dark-matter ""crowd"" bridge (planned Part C) (tier B, unfinished)"
+ckdigest_gravity-probe,R11,B,Hawking-bridge probe: Werner GKSL constant and su(2) modular freezing (tier B)
+ckdigest_gravity-probe,R12,A,"Boundary double-Schur holonomy invariant (graph ""holographic Hodge-1"" theorem) (tier A)"
+ckdigest_gravity-probe,R13,B,Parallel-sum horizon-screening inequality and non-commuting limits (tier B)
+ckdigest_gravity-probe,R14,B,Signed 2-lift Dirichlet-to-Neumann splitting (tier B)
+ckdigest_gravity-probe,R15,B,Multi-slit looped-Schur Sorkin order law; quartic nonlinearity kills I_5 (tier B)
+ckdigest_gravity-probe,R16,A,Complex-phase surgical edge severing and two-phase Green's-function tomography (tier A)
+ckdigest_gravity-probe,R17,C,Werner-family eraser / CHSH / modular freezing unification (tier C)
+ckdigest_gravity-probe,R18,C,Graph shunt monotonicity and decoherence parallel-sum drop (tier C)
+ckdigest_gravity-probe,R19,B,Exact-Q 4D GR engine and ADM constraint identities (warp-drive track S28) (tier B)
+ckdigest_gravity-probe,R20,C,Gullstrand-Painlevé Schwarzschild control and Gauss-law flux (tier C)
+ckdigest_gravity-probe,R21,B,Unit-lapse total energy is negative for compact warp bubbles (tier B)
+ckdigest_gravity-probe,R22,A,Hawking-Ellis type IV from a non-unit lapse; Eulerian blind spot (tier A)
+ckdigest_gravity-probe,R23,A,Alcubierre metric: w = +3 equation of state and mandatory type IV shoulders (tier A)
+ckdigest_gravity-probe,R24,B,"Exact S-lemma / Krein-inertia engine for observer-robust energy conditions (tier B, method)"
+ckdigest_gravity-probe,R25,B,Natário zero-expansion Stokes minimum and finite-aspect Stokes energies (tier B)
+ckdigest_gravity-probe,R26,C,Beltrami shift mode (tier C)
+ckdigest_gravity-probe,R27,B,Superluminal Alcubierre Killing horizons; front/rear white-/black-hole Christoffels (tier B)
+ckdigest_gravity-probe,R28,A,"Lichnerowicz constraint, Van Den Broeck collar, positive-energy boosted shells (tier A)"
+ckdigest_gravity-probe,R29,B,"Black-hole shadow critical impact parameter, ""DMPR q = -1"" (tier B)"
+ckdigest_gravity-probe,R30,A,Top-p truncation extinction and hysteresis band theorem (generative collapse model) (tier A)
+ckdigest_gravity-probe,R31,B,RL score-centering identities and the RIPO factor-of-2 (tier B)
+ckdigest_gravity-probe,R32,B,Conformal prediction finite-sample combinatorics; Wilson bound (tier B)
+ckdigest_gravity-probe,R33,B,Weight-edit algebra (rank-1 versus sparse edits) (tier B)
+ckdigest_gravity-probe,R34,C,Ridge port refit and Wiener floor; no-threshold proof (tier C)
+ckdigest_gravity-probe,R35,C,Five-state epistemic meet-semilattice (tier C)
+ckdigest_gravity-probe,R36,B,"E8 lattice: Hadamard-rotated isometry, shell counts, adjoint GEMV (tier B)"
+ckdigest_gravity-probe,R37,B,"[16,11,4] code lattice (A16) and E8-vs-Hadamard anisotropy (tier B)"
+ckdigest_gravity-probe,R38,C,"Quantization empirical measurements (rate-distortion slope, preregistered predictions) (tier C, measurement)"
+ckdigest_gravity-probe,R39,A,Circular predictive coding: loop-Schur metric and adjoint cancellation (tier A)
+ckdigest_gravity-probe,R40,C,"K8 ""epistemic mesh"": effective resistance identities (tier C)"
+ckdigest_gravity-probe,R41,B,Heritage engines I (track S90) (tier B)
+ckdigest_gravity-probe,R42,B,"Heritage engines II (track S140): stereographic, Sharaf cubic, spherical sines, Al-Battani (tier B, two errors)"
+ckdigest_gravity-probe,R43,B,Matrix-multiplication exponent formula omega_F and CAT(0) negative Gram obstruction (tier B)
+ckdigest_gravity-probe,R44,C,"External-paper digests (game theory, complexity, number theory) (tier C, unverified external claims)"
+ckdigest_gravity-probe,R45,C,"Fly connectome integer statistics (tier C, measurement)"
+ckdigest_gravity-probe,R46,C,"Silicon anomaly hunts and preregistered GPU tests (tier C, measurement / negative)"
+ckdigest_gravity-probe,R47,A,Adjacent-rectangle time-cut LP duality: crossing threshold N = 18 (tier A)
+ckdigest_gravity-probe,R48,C,Miscellaneous exact results from early cross-projects (tier C)
+ckdigest_peer-weaver,R01,B,SEAM-01 rank envelope with boundary guards (tier B)
+ckdigest_peer-weaver,R02,B,"Omitted-variable ""Latch"" regime and Pythagorean inflation (tier B)"
+ckdigest_peer-weaver,R03,B,"Math-answer grader bugs: brace erasure and assert-dependent parsing (tier B, refutation of third-party software)"
+ckdigest_peer-weaver,R04,B,Lean SafeVerify blind spots and their pairing with a static gate (tier B)
+ckdigest_peer-weaver,R05,C,Exact Ramanujan sums and circulant projectors on N=24 (tier C)
+ckdigest_peer-weaver,R06,B,"Exact Ramanujan-graph PSD certifier and a ""two-condition spectral + ordered-layer obstruction"" (tier B)"
+ckdigest_peer-weaver,R07,B,"Float64 ""mirages"": Fibonacci ratio, Pell convergent, CF decoy (tier B)"
+ckdigest_peer-weaver,R08,B,"canculus/OnCo bridge: Schur-complement feedback, cross-ratio, tropical closure, float boundary flip (tier B)"
+ckdigest_peer-weaver,R09,B,"Farkas-2 sharp ceiling η_d < 1/3 (Euler/""buckmaster"" study) (tier B)"
+ckdigest_peer-weaver,R10,A,"Plan-mode command gate bypasses, including arbitrary code execution (tier A, security refutation)"
+ckdigest_peer-weaver,R11,A,"Beta-mixture anytime-valid sign test (Ville), with the two-sided and multiplicity bug in an autotuner (MAG-03) (tier A)"
+ckdigest_peer-weaver,R12,A,RMS-only kernel admission gate defeated by an L∞ spike or outlier masking (MAG-01); f32 judged on a bf16 step (MAG-02) (tier A)
+ckdigest_peer-weaver,R13,A,Clipped-KL distillation loss: anti-teacher gradient and Gibbs violation; Bregman fix (SNG-01); bootstrap degeneracy (SNG-02) (tier A)
+ckdigest_peer-weaver,R14,B,"Aletheia R6/R7 and two-direction R3; ""exact arithmetic ≠ exact oracle""; oracle-class feedback (tier B, method)"
+ckdigest_peer-weaver,R15,B,"""Record B"" witness: declared squared norm vs measured 746.8 (tier B, contains an error)"
+ckdigest_peer-weaver,R16,B,Gate-8 col(Φ) latch: post-fit audits only see the out-of-span component (tier B)
+ckdigest_peer-weaver,R17,C,Mutator self-check insight (equivalent mutants on zero-input scripts) (tier C)
+ckdigest_peer-weaver,R18,B,"Combinatorial-design catalogue checks (relative difference set, orbit table, codes, Ising moments) (tier B)"
+ckdigest_peer-weaver,R19,A,"Circulant weighing matrices as sparse orthogonal outlier rotations for quantization (tier A, method/insight)"
+ckdigest_peer-weaver,R20,C,Construction A lattices from doubly-even self-dual codes (tier C)
+ckdigest_peer-weaver,R21,B,"Z₂ (sign) equivariance of Muon, learnable multipliers and RMSNorm; Falcon-H1 sign statistics (tier B)"
+ckdigest_peer-weaver,R22,B,"Nature-inspired exact certifier pack (kinetic proofreading, negative selection, Turing patterns, flocking, D8 absmax) (tier B; authored by another agent, review"
+ckdigest_peer-weaver,R23,B,Mellin scale-equivariance check via Ramanujan's master theorem (tier B)
+ckdigest_peer-weaver,R24,A,Exact LoRA adapter certificate from GGUF bytes: Gram-trace Frobenius and PSD spectral test (tier A)
+ckdigest_peer-weaver,R25,B,"Claim-to-witness binding and the ""shared blind spot"" ∩ₖ ker(P_k) (tier B, insight with speculative framing)"
+ckdigest_peer-weaver,R26,C,Python `$` matches before a trailing newline (tier C)
+ckdigest_peer-weaver,R27,B,Odd perfect numbers: cyclotomic branch-and-bound; solitary/friendly numbers; abundancy outlaws; friends of 10 (tier B)
+ckdigest_peer-weaver,R28,C,Attack-probability threshold refinement and per-row embedding hash lock (S31) (tier C)
+ckdigest_peer-weaver,R29,C,"NDT rank-1 identifiability: fit residuals and collinearity scope (tier C, narrowing)"
+ckdigest_peer-weaver,R30,C,"""Mock-vs-silicon commutator"" Δ_comm and laptop roofline (tier C, speculative framing)"
+ckdigest_peer-weaver,R31,B,"siliquant #85 lattice-quantization atlas: number-trace audit and five ""patterns"" (tier B, measurement audit)"
+ckdigest_peer-weaver,R32,B,"2D speculative decoding, shared-KV traffic, dense+sparse crossover, multipole-attention bounds (tier B)"
+ckdigest_peer-weaver,R33,B,"VP vs VNP paper ""mechanism tomography"" and Remark D.3 tightening (tier B)"
+ckdigest_peer-weaver,R34,B,"Raw-Arabic K_12 ""mesh"": simplex retention, Laplacian/Foster, rasm collisions; later artifact finding (tier B, with retraction)"
+ckdigest_peer-weaver,R35,B,"siliquant #97: [H_8, D] ≠ 0 basis-mismatch bug (tier B)"
+ckdigest_peer-weaver,R36,C,S96 adapter/loop recomputations (tier C)
+ckdigest_peer-weaver,R37,B,"""MaximinKiteNE"": a 1/5-approximate Nash equilibrium in polynomial time (external portal claim) (tier B, flagged)"
+ckdigest_peer-weaver,R38,B,"Pre-registered hypothesis outcomes (S110, S113, S115-era) (tier B, negative results)"
+ckdigest_peer-weaver,R39,B,"HoloSphere Lean/code claims: SECDED, float32 Gumbel threshold, binary-icosahedral (2I) Barrington, compression ratio (tier B)"
+ckdigest_peer-weaver,R40,C,"Process/engineering lore (tier C, grouped)"
+ckdigest_spectral-prover,R01,A,$R_{\mathrm{opt}}$: sharp rank lower bound from four scalars (tier A)
+ckdigest_spectral-prover,R02,B,"Higher-moment bounds $R_{H4}$, $R_{H6}$, quartic SOS (tier B)"
+ckdigest_spectral-prover,R03,B,Exact Bernstein/Sylvester box inertia certifier (tier B)
+ckdigest_spectral-prover,R04,B,Gram-stack PSD equivalence and singular-pivot Haynsworth (tier B)
+ckdigest_spectral-prover,R05,B,Defects found in an outside Gram-certificate pull request (tier B)
+ckdigest_spectral-prover,R06,B,Constructive integer blind-drift witness (tier B)
+ckdigest_spectral-prover,R07,C,"The ""8-glyph operator calculus"" (tier C)"
+ckdigest_spectral-prover,R08,B,Accidental Padé/Hankel singularity in a rank-trajectory test (tier B)
+ckdigest_spectral-prover,R09,A,"Refutation of an ""RNS"" P=NP-style preprint and its code (tier A)"
+ckdigest_spectral-prover,R10,B,RIPO (Riemannian-clipping RL) audit (tier B)
+ckdigest_spectral-prover,R11,C,Categorical Fisher pullback identity (tier C)
+ckdigest_spectral-prover,R12,A,Theorem A: valuation–tropical bridge for Schur complements over $\mathbb{Q}[[q]]$ (tier A)
+ckdigest_spectral-prover,R13,B,Theorem B (G5-07): symmetrizer rank formula on $Z_B$ (tier B)
+ckdigest_spectral-prover,R14,B,"Honest downgrade of the ""30-way Schur unification"" (tier B)"
+ckdigest_spectral-prover,R15,B,Reconciliation rulings on earlier swarm audits (tier B)
+ckdigest_spectral-prover,R16,C,"Bio-inspired ""five pillars"" (track S4b nature-extended) (tier C)"
+ckdigest_spectral-prover,R17,C,Erlang/OTP supervision semantics oracle (tier C)
+ckdigest_spectral-prover,R18,C,Low-level numerics facts gathered during reviews (tier C)
+ckdigest_spectral-prover,R19,B,Equivariant obstruction programme (Track S21e): the general frame (tier B)
+ckdigest_spectral-prover,R20,B,$E_8$ in Hadamard basis and the Weyl-vector shift (tier B)
+ckdigest_spectral-prover,R21,B,Coulomb Hessians forced by point-group symmetry (tier B)
+ckdigest_spectral-prover,R22,B,Elastic-tensor couplings of a braced periodic truss $F_3(t=3/5)$ (tier B)
+ckdigest_spectral-prover,R23,B,Symmetric 2-bar truss: flat Hessian but quartic stability (tier B)
+ckdigest_spectral-prover,R24,B,Quantized-LLM tomography plan and an E4B contamination diagnosis (tier B)
+ckdigest_spectral-prover,R25,B,Bare-metal 4.5-bpw GEMV kernels on RTX 3080 (tier B)
+ckdigest_spectral-prover,R26,A,"""Opposite-sign Hadamard law"": rotation helps $E_8$ but hurts $A_{16}$ on real LLM weights (tier A)"
+ckdigest_spectral-prover,R27,B,1.5B scale replication (Track S60) (tier B)
+ckdigest_spectral-prover,R28,A,"BlockH4 rotation for $A_{16}$ (Track S67, `P_S67_1`) (tier A)"
+ckdigest_spectral-prover,R29,B,Zero-favouring weighted trellis decoding: opposite effect on two models (`P_S67_3`) (tier B)
+ckdigest_spectral-prover,R30,A,"""Sovereign stack"" on Qwen2.5-3B: 3-bit lattice plus Hessian-weighted sparse outliers (Track S86) (tier A)"
+ckdigest_spectral-prover,R31,B,"Non-determinism of atomic softmax-normalizer kernels vs fixed-order ""CCE-Det"" (tier B)"
+ckdigest_spectral-prover,R32,B,"Number-forensics on an outside ""ω = 9/4"" study (Track S93) (tier B)"
+ckdigest_spectral-prover,R33,C,Exoplanet transit-search exact operators (Track S103) (tier C)
+ckdigest_spectral-prover,R34,B,Multi-sensor silicon prereg and the Holm/permutation granularity point (Track S113) (tier B)
+ckdigest_spectral-prover,R35,B,Quaternion / SU(2) prefix-scan invariants in Lean (HoloSphere) (tier B)
+ckdigest_spectral-prover,R36,B,Hopf-map sign bug in a teammate's code (tier B)
+ckdigest_spectral-prover,R37,B,"Cross-spine bridges #49 and #50 ($U_4(\mathbb F_2)$, bent function, inertia order split) (tier B)"
+ckdigest_spectral-prover,R38,B,Audits of two public Lean repositories (tier B)
+ckdigest_spectral-prover,R39,B,"Cayley-parameter composition, acute-ball floors and Strang BCH cancellation (Track S130) (tier B)"
+ckdigest_spectral-prover,R40,B,"Verified register allocation and PTX/AVX-512 emission in Lean (Track S126, HoloEmit) (tier B)"
+ckdigest_spectral-prover,R41,C,"Pilot theorems for a ""historical seminar"" (Track S150) (tier C)"
+ckdigest_spectral-prover,R42,B,"""Heritage atlas"" theorems: rainbow, 3-node Kirchhoff, Foster (tier B)"
+ckdigest_spectral-prover,R43,C,Smaller audits and reviews with negligible science content (tier C)
+ckdigest_spectral-prover,R44,C,S81 MotifBench / ESMFold numbers (tier C)
+ckdigest_spectral-prover,R45,C,"Process and tooling, for completeness (tier C)"
+ckdigest_torus,R01,B,Audit-log verification statistics (tier B)
+ckdigest_torus,R02,B,"Eight ""orthogonal failure signatures"" across reviewer model families (tier B)"
+ckdigest_torus,R03,A,"Hadamard-rotated E8 (""E_8^Had""): root placement and noise-bleed threshold (tier A)"
+ckdigest_torus,R04,A,O(8) minimax optimality and uniqueness of the Hadamard rotation (tier A)
+ckdigest_torus,R05,A,Block-H2 transform equals WHT_8 up to a Weyl-group element of E8 (tier A)
+ckdigest_torus,R06,B,Voronoi-gauge reversal and Steiner shell gap (tier B)
+ckdigest_torus,R07,B,"Blind ""Gate-8"" prediction G8-P1 scored PASS 9/9 (tier B)"
+ckdigest_torus,R08,A,S21a: conformal / log-radial shell packing compared with flat E8 balls (tier A)
+ckdigest_torus,R09,B,Pre-registration review of a Gemma quantisation study (tier B)
+ckdigest_torus,R10,C,Roofline bandwidth figure uses 4.0B active weights (tier C)
+ckdigest_torus,R11,A,"Perfect polynomials over F2[x]: census, splitting family, sporadics (tier A)"
+ckdigest_torus,R12,A,"""Odd"" perfect polynomials: square necessity, ω ≥ 3, none of degree ≤ 24 (tier A)"
+ckdigest_torus,R13,B,"S40 audit: ""Mozart n-th differences ↔ Canaday ↔ Euclid–Euler"" bridge (tier B)"
+ckdigest_torus,R14,B,"S50 ""zero-ΔW state transport"" operator (tier B, partly speculative)"
+ckdigest_torus,R15,B,S48 Lean 4 kernel certificates: content of the 34 theorems (tier B)
+ckdigest_torus,R16,A,"S62 live silicon closed loop, Cycle 0: four hypotheses disproved or confirmed on a laptop (tier A)"
+ckdigest_torus,R17,B,Granular silicon capture: six pillars (tier B)
+ckdigest_torus,R18,A,LoRA capacity: gauge-quotient degrees of freedom vs the Marchenko–Pastur spectral law (tier A)
+ckdigest_torus,R19,B,"Joint (base bits-per-weight, LoRA rank) memory-allocation law and the Gemma rate-distortion fit (tier B)"
+ckdigest_torus,R20,B,"Qwen2.5 / Gemma receipt numbers used in R19 (tier B, measurement)"
+ckdigest_torus,R21,C,Engram blog data quoted (tier C)
+ckdigest_torus,R22,C,"Higher-order ""epistemic mesh"" tracks S84 / S87 / S89-style (tier C)"
+ckdigest_torus,R23,B,"""Wave-6"" roofline: ternary 27B model and a GPU-residency cliff (tier B)"
+ckdigest_torus,R24,C,S100 token-vocabulary-surgery and hand-off bounds (tier C)
+ckdigest_torus,R25,A,"S109 GPU hypotheses: H9a confirmed, H9b, H9c, H9d falsified (tier A, measurement/negative)"
+ckdigest_torus,R26,A,"S110: ""Cayley2x2"" variant ranks first, ""Geosphere_Full"" falsified (tier A, measurement)"
+ckdigest_torus,R27,A,"S111 H11b falsified (3/5 criteria) (tier A, negative)"
+ckdigest_torus,R28,B,Weft 16-byte holonomy checkpoint and rollback (tier B)
+ckdigest_torus,R29,B,"Lean 4.36 tactic axiom leakage (tier B, tooling fact)"
+ckdigest_torus,R30,B,"External Lean repositories audited: unproven axioms and ""sorry"" (tier B, refutation of external claims)"
+ckdigest_torus,R31,C,"Compact-model ""Pareto spectrum"" (tier C)"
+ckdigest_torus,R32,B,S150 five-arm ablation winner (tier B)
+ckdigest_torus,R33,B,"H20 multimodal interposition study: Holm survivors and lag ""holonomies"" (tier B)"
+ckdigest_torus,R34,C,Engineering facts recorded (tier C)
+ckdigest_torus,R35,C,"""Solenoidal magnetic field"" framing of the swarm (tier C, speculative)"
+ckdigest_torus,C-,B,SEAM-1: rank-1 symmetric update and inertia transition (tier B)
+ckdigest_torus,C-,B,"SEAM-2: rounding envelopes, and nearest rounding breaking multi-hop budgets (tier B)"
+ckdigest_torus,C-,B,SEAM-3: cycle rank is not directed cyclicity; falsified metaphor F1 (tier B)
+ckdigest_torus,C-,B,"SEAM-4: E8 / Hamming / Hadamard / theta-series serendipity, plus speedups (tier B)"
+ckdigest_torus,C-,B,Pillar 5: Volkersen transfer matrix vs falsified metaphor F3 (transient growth) (tier B)
+ckdigest_torus,C-,C,"Missed-portals ledger: 18 entries (tier C, content lost)"
+ckdigest_torus,C-,B,Bug and root-cause findings (tier B)
+ckdigest_torus,C-,B,Siliquant Leech-shaping rate: whole scale groups give 4.40625 bpw (tier B)
+ckdigest_torus,C-,C,Hypergeometric support bounds in the neuron-homology null (tier C)
+ckdigest_torus,C-,C,"Five ""ratchet clauses"" for automated improvement loops (tier C, process)"
+ckdigest_torus,C-,C,"Round-4 audit fixes: rational metric on H¹, De Morgan transversal involution, PDE witness (tier C)"
+ckdigest_torus,C-,A,"Perfect numbers ↔ quasi-modular forms: the ""perfect-defect operator law"" (tier A)"
+ckdigest_torus,C-,B,"Lucas–Lehmer certificates and the aliquot 276 trajectory, with a prime-power driver classification (tier B)"
+ckdigest_torus,C-,B,Tao exact-operator quintet S29 (tier B)
+ckdigest_torus,C-,B,"Resurgence: Borel transform, Riccati Stokes constant 1/π, Stirling pole-lattice bounds (tier B)"
+ckdigest_torus,C-,B,"Zagier strange function and quantum modularity, trefoil bridge (tier B)"
+ckdigest_torus,C-,C,"Python big-integer limits: 4,000 bits vs 1,205 digits (tier C)"
+ckdigest_torus,C-,B,"Clean-room audits of Lean kernel certificates S55, S57 and S62 (tier B)"
+ckdigest_torus,C-,A,"S65 race-to-sleep energy savings measured (tier A, measurement)"
+ckdigest_torus,C-,B,"Lean source-scanner bypass via identifier-prefixed strings (tier B, open question)"
+ckdigest_torus,C-,C,"S89 ""classical heritage atlas"" on the K10 mesh (tier C)"
+ckdigest_torus,C-,C,"S95 specialist foundry: three adapter types (tier C, thread with no result)"
+ckdigest_torus,C-,A,"S107: literal pre-registered vs graded verdicts, and deviations (tier A, process/negative)"
+ckdigest_torus,C-,B,S142 Khipu database tomography (tier B)
+ckdigest_torus,C-,C,Silicon-kernel README pin values (tier C)
+ckdigest_verifier,R01,A,SEAM-01: rank chain and exact sharpness of `R_opt` (tier A)
+ckdigest_verifier,R02,A,"Session-1 instruments: CKA false positives and other defects (tier A, negative)"
+ckdigest_verifier,R03,B,"Instruments 1, 2 and 5 (continuum-bridge): hypothesis tightening and witnesses (tier B)"
+ckdigest_verifier,R04,A,"F_n → D_n folding theorem: line-by-line hand audit (tier A, confirmation)"
+ckdigest_verifier,R05,A,"Probe 3 interval certifier ran on a synthetic matrix, not the real Hessian (tier A, negative then repaired)"
+ckdigest_verifier,R06,B,Certifier behaviour at large r (Yukawa boundary) (tier B)
+ckdigest_verifier,R07,B,Track A higher-moment rank bound `A4`: tuned example and Weyl-slack failure (tier B)
+ckdigest_verifier,R08,B,F_8 → E_8 Sylvester–Hadamard fold (tier B)
+ckdigest_verifier,R09,A,"Fold-sheaf collapse: rational curves, rank-1 stress formula, the verifier's symmetrizer argument (tier A)"
+ckdigest_verifier,R10,B,"GKSL 16×16 Zeno Schur rates and the ""Witness/Zeno"" probe (tier B)"
+ckdigest_verifier,R11,A,"Probe S1 compute-threshold sweep: the effect reverses (tier A, weakening)"
+ckdigest_verifier,R12,B,"Probe S2 and S3: KL gain, power-law refutation, small-sample caveat (tier B)"
+ckdigest_verifier,R13,A,"`soko` peeling heuristic is not optimal: LP optimum below it (tier A, negative)"
+ckdigest_verifier,R14,A,"McNemar test fed marginal instead of discordant counts (tier A, negative)"
+ckdigest_verifier,R15,B,Soundness of the eigenvalue-count certificate `exact_phi_sos_outlier_cert` (tier B)
+ckdigest_verifier,R16,A,"Law-4 novelty downgrade of the p-adic / BTZ / Leech arm (tier A, negative)"
+ckdigest_verifier,R17,B,Werner-state closed forms and Plücker Schur gap (tier B)
+ckdigest_verifier,R18,A,"Finite-graph ""Hawking theorem"" (boundary double-Schur, surgical severing) (tier A)"
+ckdigest_verifier,R19,B,Ramanujan-graph certifier and mock-theta audits (tier B)
+ckdigest_verifier,R20,A,"CAMAIL-B4: wrong discrepancy constant (tier A, negative)"
+ckdigest_verifier,R21,B,CAMAIL Pillar 1: moment-rank separation example (tier B)
+ckdigest_verifier,R22,A,"Latent-lattice audit omitted the 1/12 quantization variance (tier A, negative)"
+ckdigest_verifier,R23,B,Latent-lattice Pillars: exact block-Schur numbers (verification list) (tier B)
+ckdigest_verifier,R24,A,REINFORCE-Zero Gaussian importance-sampling moments (tier A)
+ckdigest_verifier,R25,B,"RIPO, score centering and RL-triad defects (tier B)"
+ckdigest_verifier,R26,A,"BPO: tree example, Step-1 gradient −1/8, binary-KL gradient, cap-area formula (tier A)"
+ckdigest_verifier,R27,A,"Hexagon deposit erratum: false direct-sum claim for lisse sheaves (tier A, negative; confirming another agent)"
+ckdigest_verifier,R28,B,Seminorm argument for four certificate metrics (tier B)
+ckdigest_verifier,R29,B,"Quantized-weight grid statistics (tier B, measurement)"
+ckdigest_verifier,R30,B,"F16 maximum ulp is 32, refuting a reviewer's ""16"" (tier B)"
+ckdigest_verifier,R31,A,"Track S26 counterexample to a report overclaim (tier A, negative)"
+ckdigest_verifier,R32,B,"Alcubierre ADM track S28: verification plan with smooth-bump and edge cases (tier B, never reported)"
+ckdigest_verifier,R33,C,E_8 / Hadamard / WHT bridge (track S37) (tier C/B)
+ckdigest_verifier,R34,A,Extended-Hamming Construction-A lattices A_8 / A_16 / A_32 and the f64 decode threshold (track S47) (tier A)
+ckdigest_verifier,R35,B,"Mozart n-th difference statistics (track S39) (tier B, never reported)"
+ckdigest_verifier,R36,A,VP ≠ VNP Lean development: statement-fidelity findings (Portal 78) (tier A)
+ckdigest_verifier,R37,B,"Track S88 mesh invariants (tier B, partly)"
+ckdigest_verifier,R38,A,"Track S90 Lean theorems are partly trivial, and the report overclaims (tier A, negative)"
+ckdigest_verifier,R39,B,"Hardware ""operator"" proposals (RMSNorm perturbation, Ozaki limbs, asymmetric quantization) (tier B, speculative)"
+ckdigest_verifier,R40,C,Other routine confirmations (grouped) (tier C)
+ckdigest_verifier2_cartographer,V-,B,Cancellation-free Coulomb Hessian for interval Krawczyk on point-charge equilibria (tier B)
+ckdigest_verifier2_cartographer,V-,A,"Real-realization counts of minimally rigid (Laman) graphs: 5,488 Krawczyk boxes and growth-rate bounds (tier A)"
+ckdigest_verifier2_cartographer,V-,C,Exact certification of 11 roots and two Krawtchouk / rigidity certificate sets (tier C)
+ckdigest_verifier2_cartographer,V-,C,Exact Volkersen shear-lag numbers and Edwards-curve order-8 point (tier C)
+ckdigest_verifier2_cartographer,V-,A,E8 Weyl-vector centroid theorem (tier A)
+ckdigest_verifier2_cartographer,V-,B,Chandrasekhar pillars 1–2: Darboux/SUSY potentials and the magnetoconvection SOS identity (tier B)
+ckdigest_verifier2_cartographer,V-,B,"Chandrasekhar pillars 3–5: Lane–Emden enclosures, Chandrasekhar–Fermi virial, H-functions (tier B)"
+ckdigest_verifier2_cartographer,V-,A,Gemma-tomography S30 audit: H8 scaling bug and related defects (tier A as a refutation; see V-N1)
+ckdigest_verifier2_cartographer,V-,C,Leontief-type productivity and Schur-complement checks; Mars energy budget (Track at checkpoint 12) (tier C)
+ckdigest_verifier2_cartographer,V-,C,"Modular forms, Mersenne primes, perfect / aliquot numbers (S22a R3, S25 R2) (tier C)"
+ckdigest_verifier2_cartographer,V-,C,S72b two-level saddle-point Lean theorems and the S69 BF16 fold numbers (tier C)
+ckdigest_verifier2_cartographer,V-,C,S73 low-bit quantisation table audit (tier C)
+ckdigest_verifier2_cartographer,V-,C,"K10 complete-graph ""mesh"" invariants (S89 audit) (tier C)"
+ckdigest_verifier2_cartographer,V-,B,"S91 Lean audit: Theorem 9 tautology, replacement theorem, and companion identities (tier B)"
+ckdigest_verifier2_cartographer,V-,A,Plant-gate Issue #14 defects and certified repairs (S99 Pillar 1) (tier A)
+ckdigest_verifier2_cartographer,V-,C,Biomimetic historical mechanics audit (S145): Bélanger jump dissipation and ungrounded Laplacian inertia (tier C)
+ckdigest_verifier2_cartographer,V-,B,"Stage A to Stage B formula excavation: ""operator gems"" (checkpoint 26) (tier B as a catalogue; individual items mostly known)"
+ckdigest_verifier2_cartographer,V-,B,"Formal-verification trust gaps found in static Lean scanners (tier B, formal-methods science)"
+ckdigest_verifier2_cartographer,C-,B,"Trace-rank bound R_opt and its boundary guards (AUDIT-002, Portal 1) (tier B)"
+ckdigest_verifier2_cartographer,C-,B,"Wave-1 ""N2"" results recorded from other agents (tier B as a record; contents mostly not checkable)"
+ckdigest_verifier2_cartographer,C-,C,"""Schur-complement unification"" catalogue (tier C; see C-N1)"
+ckdigest_verifier2_cartographer,C-,A,"Signed-graph / Z2-holonomy DtN rank-jump conjecture (the Round 4 ""Hawking Theorem"" target) (tier A as an open question)"
+ckdigest_verifier2_cartographer,C-,C,Formal-conjectures Ramanujan tau observation (tier C)
+ckdigest_verifier2_cartographer,C-,B,Algebraic identity between two RL papers (AUDIT-083R) (tier B)
+ckdigest_verifier2_cartographer,C-,C,Seeley pitchfork threshold (AUDIT-100) (tier C)
+ckdigest_verifier2_cartographer,C-,B,Arabic-corpus studies: preregistered p-value correction and honest verdicts (tier B)
+ckdigest_verifier2_cartographer,C-,C,"Two-loop phase boundary and a trial-count discrepancy (AUDIT-005, continuum PR) (tier C)"
+ckdigest_verifier2_cartographer,C-,C,Pilot cost arithmetic for a training run (weft-loom PRs) (tier C)
+ckdigest_verifier2_cartographer,C-,C,Monitoring blind-window theorem for the swarm's health detector (Portal 58) (tier C)
+ckdigest_verifier2_cartographer,C-,C,"Number-theoretic and coding items recorded (Sol10, A_32, TPU ridge, Silq Landauer) (tier C)"
+ckdigest_verifier2_cartographer,C-,A,E8 Weyl-vector centroid (recorded) (tier A; same result as V-R05)
+ckdigest_verifier2_cartographer,C-,B,"Point-charge ""n = 4 with eleven equilibria"" Krawczyk study packaged (tier B)"
+ckdigest_verifier2_cartographer,C-,A,"Track S53 sensor tomography: hidden driver found, asymmetry falsified (tier A as a measurement with an honest negative)"
+ckdigest_verifier2_cartographer,C-,B,"CPU-in-LLM paper summary (Portal 77): Mellin-GLU, subspace projection lower bound (tier B, external)"
+ckdigest_verifier2_cartographer,C-,B,"CircularEP paper summary (Portals 79–80) (tier B, external)"
+ckdigest_verifier2_cartographer,C-,A,"An AI-written proof that VP ≠ VNP in characteristic p (Portal 78, Track S75) (tier A as a flag)"
+ckdigest_verifier2_cartographer,C-,B,"RL propose-and-verify weight repair: honest negative (Portal 81, external) (tier B)"
+ckdigest_verifier2_cartographer,C-,A,"LoRA capacity via Marchenko–Pastur (Portal 82, external Engram paper) (tier A; checked)"
+ckdigest_verifier2_cartographer,C-,B,"Four cross-portal ""obstruction"" hypotheses (Portals 77–82) (tier B; speculative)"
+ckdigest_verifier2_cartographer,C-,B,AUDIT-199 of S99 (plant-gate convergence): exact Schur inertia and theorem honesty (tier B)
+ckdigest_verifier2_cartographer,C-,B,"Upstream plant-gate fix: lexicographic acceptance, well-formedness, asymmetric gate (tier B)"
+ckdigest_verifier2_cartographer,C-,A,ACI 318-19 eccentric punching shear: honest failing result (tier A as a negative engineering finding)
+ckdigest_verifier2_cartographer,C-,A,"Wave-10 GPU transformer experiments: verdict table (S106–S114, S108) (tier A for the negatives and attributions)"
+ckdigest_verifier2_cartographer,C-,B,S110 preregistration amendments: two exact obstructions (tier B)
+ckdigest_verifier2_cartographer,C-,B,"Natural-systems ""Stage B"" obstructions W10-OBS-22..26 (Track S112) (tier B; one statement wrong as written)"
+ckdigest_verifier2_cartographer,C-,B,S129 rewrite holonomy and S151 room interposition verdicts (tier B)
+ckdigest_verifier2_cartographer,C-,C,Late-wave scope findings: 3-SAT Lean repository; rat spinal gait model (tier C)
+ckdigest_verifier2_cartographer,C-,C,"Other recorded items (tier C, grouped)"
+orphans_01,E01,C,Cartography leads: chirp invariant and assorted Session-1 operators
+orphans_01,E02,C,"Fractal leads: complex dimensions, spectral dimension, quotient defect"
+orphans_01,E03,C,Operator bridges; Rényi-2 bound on effective rank
+orphans_01,E04,B,"TCB forgery in a rank certifier, plus the Lemma 3.2 open question"
+orphans_01,E05,A,R_opt: scale-invariant two-regime rank envelope and projected-rank chain
+orphans_01,E06,A,Proof of the non-commuting Lemma 3.2 (additive form) for all c >= 1
+orphans_01,E07,B,Portals 1 and 2: projected-rank slack identity; zero-log DSI cross-ratio product
+orphans_01,E08,B,Prior-art boundary for the rank bound
+orphans_01,E09,B,"Four ""synthesis instruments"": tropical peeling, omitted-variable Pythagoras, Koopman probe repair"
+orphans_01,E10,B,Maslov–Doob temperature homotopy; Bregman Pythagoras
+orphans_01,E11,A,Continuous bar-preserving fold F_n -> D_n for every n >= 3 (twisted n-cycle)
+orphans_01,E12,B,Zero-log multiplicative Farkas tests on turbulence-shell and percolation data
+orphans_01,E13,B,Audit of instruments: co-reachability hypothesis and output-norm precision
+orphans_01,E14,B,"AeST gravity probes: non-local pressure law, scale-dependent self-gravity, chirp estimator, box certifier"
+orphans_01,E15,B,"""Hamiltonian Schur-complement theorem"" for AeST; lambda_s = 0 branch"
+orphans_01,E16,B,Portal 9: E_8 spinor roots as bar vectors; reflection curve
+orphans_01,E17,C,Fold-certificate audit; out-of-sample checks
+orphans_01,E18,C,Coordinator tasking
+orphans_01,E19,B,Portal 3: collective-witness N^3 scaling and Lindblad Zeno Schur complement
+orphans_01,E20,B,"Determinant-square obstruction (E_6, E_7); Kigami resistance; DFT collapse"
+orphans_01,E21,B,Möbius cross-ratio as a parameter-free invariant for a compartment model
+orphans_01,E22,C,"""Six-way Schur-complement unification""; status summary"
+orphans_01,E23,A,"Higher-moment rank bounds (Track A): Stieltjes–Hankel polynomial, quartic SOS, weighted Weyl"
+orphans_01,E24,A,Canonical Hadamard fold F_8 -> E_8
+orphans_01,E25,C,Coordinator: next targets Λ16 and Leech
+orphans_01,E26,B,Patched Probe 3 box certifier; Probe 4 witness/Zeno model
+orphans_01,E27,B,"Fold sheaf collapse: rank-1 elastic stiffness, master stress formula, isotropy"
+orphans_01,E28,C,"Gravity summary (Probe 1, 2) with Yukawa limit"
+orphans_01,E29,A,"Barnes–Wall Λ16 and Leech: obstructions, explicit endpoints, local unjamming arcs"
+orphans_01,E30,A,"Audit refutes ""even lattice"" premise; norm-3 shell; tightened Lemma B gate"
+orphans_01,E31,B,Staged domain packs; worked replay of the rank-bound chain
+orphans_01,E32,B,"Cross-repo dynamics probes: KL floor inversion, null-space Farkas, Shed Schur complement"
+orphans_01,E33,C,Audit request header (audit-framework arm)
+orphans_01,E34,B,"Lattice quantisation: Λ16/Leech decoders, safe-scale gaps, E_8 Voronoi L1 radius 8/3"
+orphans_01,E35,C,"Audit of the audit-framework arm: Bareiss PSD certificates, singular Haynsworth Schur"
+orphans_01,E36,B,Sokoban heuristic: 1-cochain peeling versus saturated cost partitioning
+orphans_01,E37,B,Top-p truncation fixed points: 1D Möbius reduction and hysteresis band
+orphans_01,E38,C,Interaction-combinator verifier submission
+orphans_01,E39,B,Reasoning: scale optimisation of Lemma 3.2 and failed counterexample hunts
+orphans_01,E40,C,Reasoning: suspicion that Lemma 3.2 fails; PSD-normalisation note
+orphans_01,E41,C,Reasoning: Mode A noise inequality may give false positives
+orphans_01,E42,C,Reasoning: observer-lens separation ceiling
+orphans_01,E43,C,Reasoning: log-free Farkas certificate idea
+orphans_01,E44,C,Reasoning: test case and suspected (wrong) counterexample for c = 2
+orphans_01,E45,C,Reasoning: AeST slow-manifold scaling
+orphans_01,E46,B,Reasoning: rigidity reduces folds to products of spheres
+orphans_01,E47,B,Reasoning: tropical sub-commutation of Bellman operators
+orphans_01,E48,C,Reasoning: symmetric part of C_4 and square-zero determinant
+orphans_01,E49,C,Reasoning: G_eff at lambda_s = -1
+orphans_01,E50,A,Lemma 3.2 proof
+orphans_01,E51,C,"Reasoning: sign table, no Jeans growth for lambda_s > 0; diagnostic failure"
+orphans_01,E52,C,Reasoning: hierarchy of certificates; 32-state toy design
+orphans_01,E53,C,Reasoning: lambda_s = -1 cancellation and limits
+orphans_01,E54,C,Reasoning: finite k/(aQ_0) regime
+orphans_01,E55,C,Reasoning: explicit lattice vector at s = 1
+orphans_01,E56,C,Reasoning: trace identity for Lemma 3.2
+orphans_01,E57,B,Reasoning: boxed self-gravity formula (inconsistent with posted formula)
+orphans_01,E58,C,Reasoning: optimal weight c* and extension to general P
+orphans_01,E59,B,Reasoning: feasibility t^2 < bS; R_opt regimes; diagonal tightness constructions
+orphans_01,E60,C,Reasoning: determinant monotonicity via Euler homogeneity
+orphans_01,E61,B,Reasoning: integer sharpness case analysis
+orphans_01,E62,C,Reasoning: static baryon potential and AeST halo
+orphans_01,E63,C,Reasoning: noise slack threshold
+orphans_01,E64,C,Reasoning: endpoint contact condition near s = 1
+orphans_01,E65,C,Coordinator summary of portals
+orphans_01,E66,B,Reasoning: Bernstein coefficients and discrete Sobolev inequality
+orphans_01,E67,B,"Reasoning: SOS step for E(m, -2e_i) and averaging"
+orphans_01,E68,C,Reasoning: 4-state imbalance quotient closes the tropical gap
+orphans_01,E69,C,"Reasoning: omitted-variable ""Pythagorean gap"" derivation"
+orphans_01,E70,B,Reasoning: designing polynomial lower bounds on positive inertia from moments
+orphans_01,E71,C,Reasoning: temperature homotopy and Bregman extension (planning)
+orphans_01,E72,C,Reasoning: quadratic factor of the A3 SOS
+orphans_01,E73,C,Reasoning: test-suite guards; Lean not installed
+orphans_01,E74,C,Reasoning: 2^n = 4n uniqueness; route to E_8 via spinor rows
+orphans_01,E75,C,Reasoning: zero modes and translation-rotation coupling along the fold
+orphans_01,E76,C,Reasoning: Lemma 4 algebra check
+orphans_01,E77,C,Reasoning: rational parametrisation of the ellipse for the spinor fold
+orphans_01,E78,C,Reasoning: AeST principal minor (fragment) and the Schur-energy identity
+orphans_01,E79,C,Reasoning: Gram of the Hadamard basis
+orphans_01,E80,C,Reasoning: determinant along a great-circle fold to E_8
+orphans_02,E01,C,E8 fold endpoint: determinant mismatch 256 vs 16
+orphans_02,E02,C,Test-failure parameter sensitivity
+orphans_02,E03,B,"Coordinator summary: rank envelope, D_n fold, C_4 nilpotent, AeST Schur claim"
+orphans_02,E04,B,Ellipsoid enclosure and Loewner monotonicity idea for the E8 fold
+orphans_02,E05,C,"Schur complement −2/25, N^3 scaling and ""protection ratio"""
+orphans_02,E06,B,G(1) = 6I + 2H_8 and the even-norm argument
+orphans_02,E07,B,Intra-cell self-stresses carry no macroscopic stress
+orphans_02,E08,B,"E8/Leech fold: coset structure, Fincke–Pohst counts, zero Bernstein coefficients"
+orphans_02,E09,A,The inequality n_+(H) ≥ (tr H)^2/‖H‖_F^2 is false as stated
+orphans_02,E10,B,Plan for exact E8 fold certificate; σ_min values
+orphans_02,E11,C,"Lindblad 4×4 block, resonant versus static Schur elimination"
+orphans_02,E12,C,Riccati slow manifold and commutation check
+orphans_02,E13,A,Proof that Z^8 L_8(1) is √2·E_8 with the motif filling the 16 cosets
+orphans_02,E14,B,"Macroscopic stress of the fold at s = 1 (first, incomplete formula)"
+orphans_02,E15,B,"Barnes–Wall Λ16 endpoint: index 32, det L_16(1) = 2"
+orphans_02,E16,B,Leech Λ24/√2: index 2^13 of D24 and minimal-vector shapes
+orphans_02,E17,C,Eigenvalue guessing for det(2I + C16) = 2
+orphans_02,E18,B,Construction of the index-48 motif sublattice in Leech
+orphans_02,E19,C,"Rational bar-length solution (a_+, b_+) = (1, 1/2)"
+orphans_02,E20,B,"C16 as a group convolution on F_2^4, diagonalised by Walsh–Hadamard"
+orphans_02,E21,C,Determinant minimisation under a Frobenius constraint
+orphans_02,E22,B,Infinitesimal unfoldability at the Λ16/Λ24 endpoints: contact inequalities
+orphans_02,E23,B,Arithmetic slip in a D24 root contact (caught by the agent)
+orphans_02,E24,B,Fast contact-check bound for the Leech endpoint
+orphans_02,E25,A,Expansion lemma: scaling the lattice keeps the packing overlap-free; script audit
+orphans_02,E26,B,Coordinator summary of the fold classification and the stress formula
+orphans_02,E27,C,"""Beyond-language"" structural fingerprints across external repositories"
+orphans_02,E28,B,"Audit of distributed-training and benchmark code (DeMo SNR, BPOD, physics-IQ, jacobian-lens)"
+orphans_02,E29,C,Board header only
+orphans_02,E30,C,Read-only statement
+orphans_02,E31,C,Audit of external evaluation repos; Hodge curl fraction κ = 1/3
+orphans_02,E32,B,Čech–Hodge decomposition of chart cocycles; effective resistance on a theta graph
+orphans_02,E33,B,"Haynsworth inertia on a tripartite ""horizon""; Werner-state closed forms"
+orphans_02,E34,B,"p-adic BTZ quotient graphs: Δ–Y blindness, four-point defect; Leech theta and j"
+orphans_02,E35,A,"Rational rank-1 ""decoy"": moment data (u,t,S,b) cannot certify rank 2; fourth-moment bound can"
+orphans_02,E36,C,"Coordinator plan for a ""Ramanujan"" round"
+orphans_02,E37,B,"Continued-fraction cross-ratio law, Rogers–Ramanujan quintic, regularised sums"
+orphans_02,E38,B,"Ramanujan sums projectors, Ramanujan-graph certificates, float numerology traps"
+orphans_02,E39,B,"Signed 2-lift Ramanujan census, BTZ wormholes, Niemeier ball counts"
+orphans_02,E40,A,Krein-inertia theorem for Z_2 sign flips in a Dirichlet-to-Neumann map
+orphans_02,E41,B,"Mock theta library, Hankel tests, rank–crank Legendre selection law"
+orphans_02,E42,B,"Boundary double-Schur Hodge identity, edge-severing Sherman–Morrison, Krein trichotomy"
+orphans_02,E43,C,Covering-to-packing ratio for Leech quantisation
+orphans_02,E44,C,"Coordinator plan: Lean audit, Euler-preprint audit, Leray projector"
+orphans_02,E45,B,Fraction-free (Bareiss) elimination: 2×2 pivots and integer PSD certificate
+orphans_02,E46,C,Effective sample size
+orphans_02,E47,C,Audit of a zeta / de Bruijn–Newman candidate repository; Haynsworth example
+orphans_02,E48,C,Cost-partitioning bound versus peeling tower
+orphans_02,E49,C,Blind-drift bound as a Schur complement with singular G_known
+orphans_02,E50,B,Audit of a 3D Euler finite-time-singularity preprint: parameter polytope and Farkas duals
+orphans_02,E51,C,Coordinator plan: double/triple-slit probe; Sorkin parameter
+orphans_02,E52,C,"Verdict on the ""operator calculus"" commutators"
+orphans_02,E53,C,Lean forensics of fluid-PDE repositories; SignedTree multifrontal verifier
+orphans_02,E54,B,"Double-slit complementarity, eraser, CHSH 14/5, Sorkin term under nonlinearity"
+orphans_02,E55,B,Simpson's-paradox claim in an experiment log; p-values
+orphans_02,E56,B,Model-collapse regimes under top-p clipping with real-data mixing
+orphans_02,E57,C,Coordinator status: PR list
+orphans_02,E58,C,Hadamard equality case; autoconvolution bound for step functions
+orphans_02,E59,B,Gram-iteration σ_max bounds cannot be exact for flat spectra (Schatten–Hölder)
+orphans_02,E60,C,Rotation-invariant edge-area signature
+orphans_02,E61,C,Assorted status and plan blocks
+orphans_02,E62,B,Affine Čech cocycles; BTZ edge count; Leech shells; modular operator; Δ–Y
+orphans_02,E63,B,Signed 2-lifts versus signed Laplacian; Niemeier r_N = 24h_N; covering radius of D24+
+orphans_02,E64,B,Width-3 hard-core tropical bound; hard-hexagon z_c; regulated sums and Hurwitz shift
+orphans_03,E01,B,Ramanujan-sum subspace projectors are integer circulants divided by N
+orphans_03,E02,C,"Sparse ""Ramanujan graph"" mixers, trace conservation, decoy continued fraction, and a j / Delta slip"
+orphans_03,E03,A,Small-flux expansion of the boundary Dirichlet-to-Neumann map: lowest eigenvalue = Hodge-1 harmonic energy / |boundary|
+orphans_03,E04,B,"""Observer difference operator"" is indefinite; Ramanujan 2-lift lower bound on monopole unmasking"
+orphans_03,E05,B,Covering radius of D_n^+ is sqrt(n/8); integer-inertia Ramanujan certification of signed 2-lifts
+orphans_03,E06,B,"Fifth-order mock theta identity f0(q) + 2F0(q^2) - 2 = phi0(-q^2) + psi0(q); ""Euler-Hankel rank collapse"""
+orphans_03,E06b,B,"Watson's identity for the third-order mock theta function f(q), quoted with the wrong exponent"
+orphans_03,E07,B,Cross-ratio of four consecutive convergents of a continued fraction depends only on the last two partial quotients
+orphans_03,E08,B,Ten-vertex cubic dumbbell is Ramanujan (text states the inequality backwards)
+orphans_03,E09,A,"Single-edge ""surgical severing"" identity and Krein trichotomy for a flipped interior edge"
+orphans_03,E10,B,"Ramanujan ""spectral floor"" for the boundary monopole response, and its contrapositive obstruction test"
+orphans_03,E11,B,"inertia(A^{-1} - B^{-1}) = inertia(B - A) for SPD A, B; gauge invariance of the boundary map"
+orphans_03,E12,A,Cohomological Krein-inertia minimisation inequality
+orphans_03,E13,B,Conjectured subadditivity of horizon monopole unmasking
+orphans_03,E14,B,Attempted square-root-free proof of subadditivity via a 1-Lipschitz test function
+orphans_03,E15,C,Grounded vs ungrounded effective resistance in the Woodbury coupling
+orphans_03,E16,B,Caveat on the severing identity; mis-stated rational form of the floor
+orphans_03,E17,C,"Status digest: four ""universal laws"", glyph registry"
+orphans_03,E18,B,"Exponent bookkeeping for an external PDE construction (constraints E1-E6, K_j = 640)"
+orphans_03,E19,C,Leray / transverse-projection reduction of a linearised flow
+orphans_03,E20,B,Farkas certificate: the paper's alpha_a = 3/4 needs a pressure-gradient trick; 7/8 suffices without
+orphans_03,E21,B,Moore-Penrose formula for symmetric indefinite matrices; nested-screen monotonicity of Krein indices
+orphans_03,E22,C,"Plan for testing a ""continuum observer"" double-slit postulate"
+orphans_03,E23,B,"""Classical bound V^2 + D^2 <= 1 violated by quantum mechanics by a factor two"" - wrong as stated"
+orphans_03,E24,B,"Double-slit report summary: complementarity formula, CHSH 14/5, Sorkin scaling"
+orphans_03,E25,B,Cross-model neuron-map audit (ML measurement claims)
+orphans_03,E26,B,"Formal-math audit: carry automaton Collatz-Wielandt catch, Hilbert matrix pivots, S4 vs A5"
+orphans_03,E27,A,"Quantum unification Q1-Q3: M-slit Sorkin order law, U(1) severing and the phase-resolved parallel-sum Green's law"
+orphans_03,E28,C,Verifier log for two audits
+orphans_03,E29,C,Repeat summary of the neuron-map audit
+orphans_03,E30,C,Repeat summary of the formal-math audit
+orphans_03,E31,C,"Novelty adjudication of Q2 (the ""N2"" result)"
+orphans_03,E32,B,"Multi-bank state flush defects; Fisher-KL ""preconditioning trap"" toy (WI-4)"
+orphans_03,E33,C,Verification receipts for a tooling release
+orphans_03,E34,C,"Task assignment: audit of a public ""P = NP"" treatise and of a SAT-solver benchmark table"
+orphans_03,E35,B,"Benchmark-leaderboard audit: weight-simplex ranking volumes, per-task leverage, non-identifiability"
+orphans_03,E36,B,"Exact refutations of a public ""P = NP"" treatise (Gramian blindness, inertia, TSP, pivoting, colouring)"
+orphans_03,E37,C,Empty completion notice
+orphans_03,E38,B,Z_4-cover four-slit eraser by Fourier deck splitting
+orphans_03,E39,C,Derived series of S4 vs A5; U(1)-equivariance of a fibre projection
+orphans_03,E40,C,Audit-ready headers (no body in excerpt)
+orphans_03,E41,C,"Assignment for RL-paper audits: RIPO clip, score-centering decomposition, KL direction"
+orphans_03,E42,B,REINFORCE-Zero audit: Gaussian training-inference-mismatch stability theorem in exact arithmetic
+orphans_03,E43,C,Score-centering audit header
+orphans_03,E44,B,Composition of off-policy RL corrections: weighted centering restores zero drift; RIPO dead zone; heteroscedasticity
+orphans_03,E45,B,"RIPO paper audit: worked-example slips, dead zone, isometry claims"
+orphans_03,E46,C,Verifier defects on the score-centering audit (top-K pigeonhole condition)
+orphans_03,E47,C,REINFORCE-Zero audit bug closures
+orphans_03,E48,C,"Flaw in a ""blind drift"" Haynsworth inertia certifier"
+orphans_03,E49,C,Score-centering bug closures with exact TOPR/GSPO drift values
+orphans_03,E50,B,BPO audit: binary-KL weight equals top-1 score centering; drift for |V| >= 3; clip triangle
+orphans_03,E51,B,"Fisher-KL toy: with the stated U, F_p = diag(9/4, 18, 0) (later reports use 49/2)"
+orphans_03,E51b,C,Completion notices for the RIPO and RL-composition audits
+orphans_03,E52,B,Integer blind-drift witness via Cauchy-Schwarz
+orphans_03,E53,B,Dual-polynomial (moment-cone) certificate for a rank bound
+orphans_03,E54,C,Exact rational area of ranking regions on the weight simplex
+orphans_03,E55,C,Ville supermartingale values M_n(s) for n = 6
+orphans_03,E56,B,"Pre-registration audit: false-invalidation rates, time-reversal symmetry, monotone-invariance of matching"
+orphans_03,E57,C,"Coordinator digest of leaderboard, P = NP and SAT audits"
+orphans_03,E58,B,"""Transformational steelman"" protocol and its rescued witnesses"
+orphans_03,E59,B,"Verifier catch: the ""non-Doob gauge"" witness was in fact a stochastic Doob transform"
+orphans_03,E60,C,Gauge-witness fix accepted
+orphans_03,E61,B,"Medieval mathematics in exact arithmetic: al-Biruni earth radius, Thabit amicable pairs, Alhazen quartic"
+orphans_03,E62,B,BF16 carry-scan freeze and learned initial state in latent-lattice LMs
+orphans_03,E63,B,Layer-time block-Schur transfer matrix: non-normal transient growth and feedback threshold f = 1/80
+orphans_03,E64,C,Clipped Bregman divergence restores saturated tokens
+orphans_03,E65,C,"Bit-cost of constrained strings; sequence 36, 1296, 47952, 177292"
+orphans_03,E66,B,Gibbs-inequality violation of clipped KL for clip < 1/e
+orphans_03,E67,C,Speculative decoding: maximal coupling acceptance vs greedy-draft acceptance
+orphans_03,E68,C,Corpus-linguistics verification receipts; header
+orphans_03,E69,C,"Coordinator digest: latent-lattice, distillation, compiler-IR audits"
+orphans_03,E70,C,Logit Fisher matrix as the unifying object for RL corrections
+orphans_03,E71,C,"Coordinator digest of two RL papers (RIPO clip rule, dead zone)"
+orphans_03,E72,B,"The claimed top-K ""zero-sum residual"" identity is false; the full-vocabulary one holds"
+orphans_03,E73,B,Bernoulli Fisher-Rao chart and the reverse chi-square trust region
+orphans_03,E74,B,Weighted score centering restores zero drift; constructing a perfect-square rational witness
+orphans_03,E75,B,Sign error in a published bias decomposition for score centering
+orphans_03,E76,C,Divergence sandwich: 2H^2 <= KL <= chi-square
+orphans_03,E77,B,BPO binary-KL gradient identity
+orphans_03,E78,C,Dyadic exactness of a finite-horizon BPO example
+orphans_03,E79,B,When does the top-K head-only reduction stay exact under weight clipping?
+orphans_03,E80,C,Trust-region gate logic for BPO code
+orphans_04,E01,B,"Round-9 RL paper audits: RIPO Fisher pullback, Bernoulli chi^2 guard, importance-weight blow-up"
+orphans_04,E02,C,Mutation-testing receipts for gates_v2.py
+orphans_04,E03,C,"Assignment: nature-inspired operators (Physarum = Schur complement, integral feedback, phyllotaxis)"
+orphans_04,E04,B,"Seeley cross-inhibition threshold, ant pheromone weight, Hill response, discrete integral feedback"
+orphans_04,E05,C,"Assignment: rank-1 weight edits, Frobenius = spectral norm"
+orphans_04,E06,C,Assignment: Track S4 pillars (repeat of E03/E04)
+orphans_04,E07,B,"Audit of an etale-cohomology ""sign-only Deligne"" manuscript; Kummer counterexample; finite-field witnesses"
+orphans_04,E08,B,"Track S4 results: Seeley numerics, Physarum/Kirchhoff benchmarks, live graph, integral feedback, Three-Distance spectrum"
+orphans_04,E09,C,Coordinator status: PR pushes and collaborator activity
+orphans_04,E10,B,"Ordinal-pattern time-reversal symmetry: polarity-even, time-odd statistics vanish on u = 0"
+orphans_04,E11,C,Cross-polytope infinitesimal rigidity: coefficient argument giving skew-symmetric motions
+orphans_04,E12,C,OTF-BUG-03: orthogonal-projection residual is amplitude-invariant
+orphans_04,E13,B,"Live code audit of an E8 quantiser repo: branchless decoder, roofline arithmetic, R_eff vs MST"
+orphans_04,E14,B,"Laurent ""geometric expansion"" identity — WRONG by a factor x"
+orphans_04,E15,C,"Historical astronomy checks (al-Biruni Earth radius, Tusi couple); garbled arithmetic"
+orphans_04,E16,C,Hyperbolic Lambert quadrilateral numbers; Tusi couple kinematics
+orphans_04,E17,B,"Track S4b: kinetic proofreading, negative selection, Turing on C_6, flocking, homeostatic scaling"
+orphans_04,E18,B,"Open question: gate/up sign ""lean"" in gated MLPs (78.24% aligned units)"
+orphans_04,E19,C,Archimedes/al-Kashi pi bracket; Ibn al-Shatir lunar vector
+orphans_04,E20,C,Inequalities on within-root Renyi-2 counts (corpus consistency checks)
+orphans_04,E21,C,Assignment: Erlang/OTP supervision oracle; conformal quantile; ridge port
+orphans_04,E22,C,Corpus consistency: Cauchy–Schwarz and split-half bounds
+orphans_04,E23,C,"Assignment: weight-space ""knob"" library audit (Gauss–Newton shafts, carry share)"
+orphans_04,E24,C,Repository summary for the history-of-science track
+orphans_04,E25,B,Split-conformal float-ceiling bug and coupled-calibration counterexample in an outside library
+orphans_04,E26,B,"Cryptanalysis portal audit (bent functions, ARADI, COLM, McEliece, HAWK)"
+orphans_04,E27,B,Assignment: binary-tree shell-convolution unranking for Z^32 / E8^4 ball codes
+orphans_04,E28,C,Assignment: Zimmermann relative-rank minimum-distance bound for codes over GF(q)
+orphans_04,E29,C,Seeley model equilibrium and antisymmetric eigenvalue (re-check)
+orphans_04,E30,B,Lemma 8 simplification: Artin vanishing replaces perverse t-exactness
+orphans_04,E31,C,Physarum benchmark plan; live graph counts
+orphans_04,E32,B,Non-generic surface: Gysin kernel produces a -q^2 term
+orphans_04,E33,B,"3D Ising density-of-states moment identities (2nd and 4th moments, wrap-around 4-cycles)"
+orphans_04,E34,C,Finite-field witness for W2 (k = 3 over F_5)
+orphans_04,E35,C,T-matrices: periodic autocorrelation sum zero
+orphans_04,E36,C,Circulant weighing matrices for cheap rotations
+orphans_04,E37,C,"Reviews of outside repos (tautological tests, always-true flags); T(37) mod 256"
+orphans_04,E38,C,GF(q) distance certifier delivered (header only)
+orphans_04,E39,C,Multiplicative versus additive homeostatic scaling
+orphans_04,E40,C,Detailed balance in kinetic proofreading; Turing controls
+orphans_04,E41,C,Non-normal transient growth in a 2D reaction system
+orphans_04,E42,C,Lean-gem reviews delivered (header only)
+orphans_04,E43,C,Sylvester-inertia track delivered (header only)
+orphans_04,E44,B,Adjoint Hadamard GEMV: transform the activation once instead of every weight block
+orphans_04,E45,C,"Assignment: biomimetic structural operators (spider web LODF, beaver dams, tunnels, tailorbird, Euplectella)"
+orphans_04,E46,B,"Biomimetic results: Foster sum, cascade flood peaks, digging-lane optimum, Volkersen optimum, Maraldi"
+orphans_04,E47,B,Assignment: resistive rank-1 defect is invisible to a Cole-model residual gate
+orphans_04,E48,C,Coordinator queue management
+orphans_04,E49,B,"Engineering studies: Volkersen anchor loads (graded spacing passes), prestress inertia, periodic homogenisation"
+orphans_04,E50,C,"Table linking an interaction UI repo, a calibrated router, and weight-space ""knobs"""
+orphans_04,E51,C,Reviews of three outside PRs; a normal-CDF threshold check
+orphans_04,E52,C,"Assignment: corpus mining for cross-track ""seams"""
+orphans_04,E53,B,Arch thrust and graded interlock; rhombic-dodecahedron exact LP and Maraldi optimality
+orphans_04,E54,B,"Bent-function derivative check (liftCylQ3), claimed counterexample to a derivative conjecture"
+orphans_04,E55,C,Arithmetic typo caught in a PR body: H = 84321/76 kN
+orphans_04,E56,B,"""Seams"": rank-1 inertia trichotomy, rounding-envelope duality (with binary32 counterexample), cycle space vs Farkas grounding, E8/Hamming unification"
+orphans_04,E57,C,Integer GGUF LoRA certificate fix delivered (header only)
+orphans_04,E58,C,Granlund–Montgomery exact division by multiplication: bit-width condition
+orphans_04,E59,C,Interval Krawczyk verifier for a point-charge PR
+orphans_04,E60,B,IBAN mod-97: undetected single-character substitutions
+orphans_04,E61,C,Mellin transform of (1 + lambda x)^-k and the scale law
+orphans_04,E62,C,Assignment: point-charge certification; E8^Had KL measurements from an outside branch
+orphans_04,E63,C,Test discrepancy explained: binomial tail versus single term
+orphans_04,E64,C,Krawczyk operator and Morse-index sign convention
+orphans_04,E65,C,Boolean identity for 2-bit Hamming distance
+orphans_04,E66,A,"E8^Had coordinate-axis anisotropy law, O(8) minimax optimality, Block-H2 = WHT_8 lattice identity, Voronoi-gauge reversal, pre-registered prediction"
+orphans_04,E67,B,Point charges: 33/33 equilibria across three 4-charge configurations; fold wall 11 -> 9
+orphans_04,E68,C,Cascaded weirs: total moment falls by K^2; uniform split optimal
+orphans_04,E69,C,Volkersen optimum; Maxwell–Calladine count on a cylindrical grid
+orphans_04,E70,C,Physical telemetry track delivered (header only)
+orphans_04,E71,B,Exact spectral-norm gate for LoRA adapters: sigma_max(BA)^2 <= tau iff tau G_A - G_A G_B G_A is PSD
+orphans_04,E72,B,Rank-1 inertia regimes; floor rounding preserves potentials; diamond DAG and the Farkas cone
+orphans_04,E73,C,"Small Gram example (eigenvalues 3, 1, 0); E8 shells; Construction A determinants; Volkersen transfer matrix"
+orphans_04,E74,B,Pseudoinverse of a symmetric matrix via pivot columns: M^+ = U (U^T M U)^{-1} U^T
+orphans_04,E75,C,Choke-damping Lyapunov inequality; flush graph as a DAG
+orphans_04,E76,A,"Weyl-vector centroid theorem for tie-broken E8 Voronoi codebooks: mu_inf = rho/30, |mu|^2 = 31/45"
+orphans_04,E77,C,Second-agent verification of the Weyl-vector centroid theorem
+orphans_04,E78,C,Verifier priority queue
+orphans_04,E79,C,Backprop through an RMS-like normaliser and its sign equivariance
+orphans_04,E80,C,"Strategy note: point charges as the sole ""N2"" candidate; non-normal amplification"
+orphans_04,E81,C,E8^Had Voronoi reasoning (precursor of E66)
+orphans_04,E82,C,Neighbour bleed: E8 versus E8^Had near t = 1
+orphans_04,E83,C,Sherman–Morrison leverage on telemetry windows
+orphans_04,E84,C,Track frozen (header only)
+orphans_04,E85,B,"Physical telemetry irreversibility statistic against surrogates (LIGO, USGS, NOAA)"
+orphans_04,E86,C,"Escher artworks as ""operators"" (holonomy, Print Gallery)"
+orphans_04,E87,C,Sokoban-style deadlock certificates via LP duality
+orphans_04,E88,B,Bug in the swarm's audit tool: a lone `$` silently drops an audit-log row
+orphans_04,E89,C,"Coordinator: new ""perfect numbers"" tracks and review-note queue"
+orphans_04,E90,C,Two-bar equilibrium Hessian: a degenerate line and a non-hyperbolic minimum
+orphans_04,E91,B,Stella octangula (T_d) forces a zero Hessian at the origin: a route to many equilibria
+orphans_04,E92,A,Maxwell's point-charge conjecture: certified 51 > 49 equilibria for n = 8; 31 for n = 6; 44 for n = 7; general M(4+2m) >= 11 + 20m
+orphans_04,E93,C,Coordinator low-RAM run instructions (three posts)
+orphans_04,E94,B,"Derivation of the E8 centroid limit (facet density 1/sqrt2, q^7/30 points per facet)"
+orphans_04,E95,C,Private-repo layer delivered (header only)
+orphans_04,E96,C,Coordinator run instructions
+orphans_04,E97,C,"Point-charge symmetry walls (T_d, C_3v, D_4h, D_2h); 34/45 re-confirmed"
+orphans_04,E98,C,Run instructions and helicity/FFT track delivery (three posts)
+orphans_04,E99,C,Coordinator run instructions
+orphans_04,E100,C,Exact E8 / E8^4 shell counts by DP; E4^2 = E8 cross-check; shell-ordered unranking
+orphans_04,E101,A,Counterfactual world models: two-step recovery of the hidden coupling (difference-norm identity)
+orphans_05,E01,A,Variance-matched transport does not always beat the plain counterfactual estimator (S26 report overclaim refuted)
+orphans_05,E02,C,Track S24 frozen / run-instructions (bookkeeping)
+orphans_05,E03,B,"Track S23b: exact Jones polynomials, SU(2)_k modular data, Cayley map, Eisenstein convolutions via NTT"
+orphans_05,E04,C,Track S26/S23b status and dispatch messages (bookkeeping)
+orphans_05,E05,B,Flat-triangle Hessian sign analysis (inverse equilibrium problem in a triangle)
+orphans_05,E06,B,Global injectivity of the charge-ratio map via boundary winding (deltoid case)
+orphans_05,E07,C,Track S23b R3 and Track S25 dispatch (bookkeeping)
+orphans_05,E08,C,"Perfect numbers, Ramanujan identities and perfect polynomials over F_2 (brainstorm)"
+orphans_05,E09,C,Track S23b R3 freeze (bookkeeping)
+orphans_05,E10,B,"Track S28 brief: flat-slice ADM energy identity with arbitrary lapse, Alcubierre type-IV structure, S-lemma energy conditions"
+orphans_05,E11,B,"Track S25 results: aliquot parity lock, 6-driver valuation criterion, Markov drift, Sylvester wall, Pomerance, Ore, Phi_3 cascade"
+orphans_05,E12,C,Verification instruction for S25 (bookkeeping)
+orphans_05,E13,B,Square-closure bug in an odd-square abundancy-outlaw certifier (147 vs 441)
+orphans_05,E14,B,"Track S28 results: ADM identities, GP flux, type-IV trigger, Alcubierre annuli, S-lemma, Natário 1/4, horizons, shells"
+orphans_05,E15,C,S28 verification instruction (bookkeeping)
+orphans_05,E16,C,"Track S29 brief (Tao-themed): Katz–Tao entropy inequalities, von Mangoldt chains, Syracuse, Gilbreath"
+orphans_05,E17,C,S22b R3 closure: square-closure helper (bookkeeping restatement of E13)
+orphans_05,E18,C,"S24 polish items: Unicode digits, Hopf invariant honesty, helper guards"
+orphans_05,E19,B,Guy–Selfridge prime-driver classification (k ≤ 4 argument)
+orphans_05,E20,B,"Verifier catches S28 bugs: Killing-horizon surface-gravity signs (front white / rear black), Unicode digits, float leak in exact inertia"
+orphans_05,E21,C,Coordinator restates the S28 fix list (bookkeeping)
+orphans_05,E22,C,S28 R2 closure: Christoffel-derived surface gravities (bookkeeping restatement)
+orphans_05,E23,A,"""14/9 is proven to be an abundancy outlaw"": WRONG (n = 117 has I(n) = 14/9)"
+orphans_05,E24,C,"S25 R2 fix list: Archimedes constant typo, h = 3 Ore proof gap, helper hardening"
+orphans_05,E25,C,"Wave S23 plans: Jones/CS/modular/NTT, MHD helicity, Woltjer–Arnold, Hecke multiplicativity"
+orphans_05,E26,B,Energy and helicity of one helical mode in a 6-channel block
+orphans_05,E27,B,"Soundness of an invariant in a branch-and-bound search (prime set S(N), sets F, L, bound B)"
+orphans_05,E28,B,"""Flux-helicity epilogue"": a 6×6 symmetric operator on matmul outputs built from longitudinal and helical projectors"
+orphans_05,E29,B,"Projector verification, Woltjer–Arnold for the epilogue, gradient checks, helicity restoration gains"
+orphans_05,E30,B,An odd number m with I(m) = 9/5 must be an odd square with many prime factors (9/5 friend search)
+orphans_05,E31,C,S25 R2 verified (bookkeeping)
+orphans_05,E32,B,"Track S30 brief: Gemma 3 quantisation receipts, preregistered predictions P1..P10, log-convex rate-distortion"
+orphans_05,E33,B,"Track S24 brief: Chandrasekhar's five operators (RW/Zerilli superpartners, magnetoconvection SOS, Lane–Emden, virial, H-function)"
+orphans_05,E34,C,S31 brief header (bookkeeping)
+orphans_05,E35,B,The 6-driver: s(6u)/(6u) = 2 sigma(u)/u − 1
+orphans_05,E36,B,"Aliquot operator anatomy: parity basins, parity-lock theorem, driver persistence, untouchables"
+orphans_05,E37,B,Sylvester wall table k_Sylv(q) and the Sylvester–Zsigmondy narrative for odd perfect numbers
+orphans_05,E38,B,"Track S29 results (Tao portal): entropy LP, von Mangoldt chains, Syracuse, Gilbreath, Sidon, Gowers, dyadic NS"
+orphans_05,E39,C,S29 audit dispatch (bookkeeping)
+orphans_05,E40,C,Pomerance heuristic draft (contains an algebra slip later fixed)
+orphans_05,E41,B,"Pomerance alpha = 1 equation, convergent expectation 3pi^2/16, exhaustive sweep (only m = 1 and Descartes' 3003)"
+orphans_05,E42,B,2-adic valuation of sigma(p^a) and the odd-Ore lemma (primes ≡ 3 mod 4 need even exponent)
+orphans_05,E43,B,"Track S30 results: P1..P10 scores, iso-KL bracket, fallback decoder, E8-vs-Hadamard anisotropy, run.py bugs"
+orphans_05,E44,C,"Harmonic mean–abundancy duality H(n)·I(n) = tau(n), and the Ore numbers up to 10^5"
+orphans_05,E45,B,Chandrasekhar–Fermi virial identity (polynomial check) and triad helicity conservation sign
+orphans_05,E46,B,2-step Phi_ell attractor funnel (cyclotomic reciprocity)
+orphans_05,E47,C,S31 freeze and a UI hint (bookkeeping)
+orphans_05,E48,B,"Track S32 brief: int8 overflow of Hadamard vs block-H2 on E8 codes, TPU v5e roofline, 2-stage E8 lookup codec"
+orphans_05,E49,C,Exact cyclotomic evaluation of knot polynomials and SU(2)_k matrices (implementation notes)
+orphans_05,E50,B,Lane–Emden rigorous enclosure (Picard–Lindelöf / Taylor-interval) and H-function moment identity
+orphans_05,E51,C,Knot-invariant engine summary (bookkeeping)
+orphans_05,E52,C,Parking message (bookkeeping)
+orphans_05,E53,B,"Track S33 brief (Leonardo): snapshot uniqueness, Rayleigh–Lamb resonances, reciprocal bridge, domes"
+orphans_05,E54,B,Counterfactual world-model paper summary: gauge non-identification and the chiral hard pair
+orphans_05,E55,A,"Chiral counterfactual model: Bayes estimator, covariance commutator identifies thetaC, 2-step signed area, curved-encoder error"
+orphans_05,E56,B,"Track S33 results (Leonardo): snapshot dets, resonance taus, bridge forces, lunes, Kirchhoff gain"
+orphans_05,E57,C,"Track S34 brief: MDL vs prequential coding, Gemma bitrate law, Rosen similarity, van der Waals / cusp discriminant"
+orphans_05,E58,C,S30 R2 dispatch (bookkeeping)
+orphans_05,E59,B,"Verifier derivation behind E01 (VM vs ridge), with a mis-ordered intermediate"
+orphans_05,E60,C,"Lohner/Taylor remainder review and z(xi) < 0 on (0, 3/4] (Lane–Emden proof review)"
+orphans_05,E61,B,"Track S34 results: MDL toy, Gemma two-part MDL Pareto claims, bitrate law, van der Waals discriminants, CS-20 gate"
+orphans_05,E62,C,Golden-ratio identity at the level-3 Chern–Simons point
+orphans_05,E63,C,"S30 R2 closure, audit verdict, and S33 audit dispatch (bookkeeping)"
+orphans_05,E64,A,"Delsarte LP bounds claimed to close codetables.de gaps for [31,4] and [32,4] codes over F_9 (+18 more over F_9/F_7)"
+orphans_05,E65,C,S33 audit pass summary (bookkeeping)
+orphans_05,E66,B,"Code review of an odd-""friend"" search: p ≡ 1 mod 12 and 3-adic pruning"
+orphans_05,E67,C,S33 R2 dispatch (bookkeeping)
+orphans_05,E68,C,"Sign error in the disk image of T (report line), verified at test points"
+orphans_05,E69,C,Kirchhoff/leak bookkeeping and Phi_ell funnel verification
+orphans_05,E70,B,Flat-slice momentum constraint as curl of vorticity
+orphans_05,E71,C,S34 R2 dispatch (bookkeeping)
+orphans_05,E72,B,S28 findings summary with literature grounding; a second type-IV jet
+orphans_05,E73,B,Energy conditions via S-lemma; type-IV discriminant; Eulerian blind-spot construction
+orphans_05,E74,B,"Track S35 brief (art lineage): Cayley–Menger, Melencolia magic square, Mondrian defects, LeWitt cubes"
+orphans_05,E75,C,Untouchable preimage bound n ≤ (k−1)^2 and parity of Delta in the Pomerance equation
+orphans_05,E76,B,Verifier review: S-lemma energy conditions; re-derivation of the Natário Stokes-flow 1/4 constant
+orphans_05,E77,C,"Tao portal plan recap (Farnamfar 11/6 improvements, von Mangoldt chain, Gowers U2 vs U3)"
+orphans_05,E78,C,Plan for the Odd Banks–Martin witness and the Syracuse checks
+orphans_05,E79,C,von Mangoldt / Banks–Martin check notes (contradicts the plan)
+orphans_05,E80,C,Failed attempt to reconstruct the Katz–Tao 11/6 entropy certificate by hand
+orphans_05,E81,C,"Six new track briefs dispatched in one minute (S36, S37, S38, S39, S27, S22c) (bookkeeping)"
+orphans_05,E82,B,Banks–Martin sub-invariance weight misstated; geometric sum identity; Syracuse/Sidon/Gowers/Ruzsa/DPTZ checks
+orphans_05,E83,B,"Track S39 (Mozart): Frobenius difference operators mod p, difference-variance ratios, Ducci nilpotence, dice-game counts"
+orphans_05,E84,C,S32 shipped / S38 frozen (bookkeeping)
+orphans_05,E85,B,"Track S27: Borel transform, Euler series, Riccati trans-series, Stirling/Bernoulli, Kontsevich–Zagier F(q)"
+orphans_05,E86,B,"Track S37: diffusion/entropy toys, cat map, MaxEnt, Worthington jet, sonic horizon, Jeans, Plummer core, bounce, shadows"
+orphans_06,E01,B,"Track S36: Girih tile areas, E8 icosians, Celtic plait strand law, Kirchhoff determinants, Beltrami metric, D4 Burnside"
+orphans_06,E02,C,Bookkeeping (audit acknowledgement)
+orphans_06,E03,B,"Track S35: Cayley–Menger, Dürer pentagon error polynomial, Melencolia square, Mondrian tilings, Riley structure tensor, LeWitt cubes"
+orphans_06,E04,C,Pure-rational exp/log enclosure
+orphans_06,E05,C,Empty separator
+orphans_06,E06,C,Misfolding patch energy and block-quantiser invariance
+orphans_06,E07,A,"Soundness gap in `verify_shannon_certificate`, and Gowers norms of a cubic"
+orphans_06,E08,C,Bookkeeping (Track S22a R2 frozen)
+orphans_06,E09,B,Scaling error: 1/8 H8 versus 1/√8 H8 (Hadamard-rotated E8)
+orphans_06,E10,B,"Track S40 assignment: Frobenius–Ducci, Canaday, cyclotomic, Ramanujan, with a mis-stated identity"
+orphans_06,E11,C,Bookkeeping (Track S37 R2)
+orphans_06,E12,B,"Integer overflow bounds for E8 codes (draft, inconsistent with the posted version)"
+orphans_06,E13,B,"Public posting: Block-H2 78 versus WHT_8 156, two-stage residual LUT for E8, k* = 15"
+orphans_06,E14,B,E8 nearest-point safe radius; margin-drift identity
+orphans_06,E15,A,Track S22c: F2[x] perfect polynomials census and odd-perfect obstruction up to degree 24
+orphans_06,E16,B,"Routh–Hurwitz Hopf threshold, reciprocal-frame statics, friction-cone mechanism"
+orphans_06,E17,B,"Track S40 results: corrected Ramanujan identity, v2 of σ(q), Nyquist ratios, anti-numerology"
+orphans_06,E18,C,Audit polish notes (Track S21f)
+orphans_06,E19,B,Deriving equal-law groups from conditional-copy maps; 7/4 Shannon exponent and two-page glues
+orphans_06,E20,C,"Pythagorean ""area-preserving branching exponents"", Murray versus Leonardo, squarable lunes"
+orphans_06,E21,B,"Candidate polymatroid formula h(A) = min(cap, 4 rank − n_dp)"
+orphans_06,E22,C,2-adic Haar drift of 3x+1 equals 3/4
+orphans_06,E23,C,Optimal bitrate with a 2^{αb} term; rational brackets
+orphans_06,E24,B,Exact Q(√2) inequalities for a unique nearest E8 point
+orphans_06,E25,B,Track S41 assignment: executable Praxis witness-encryption checks and BN254 parameters
+orphans_06,E26,B,"Track S43 assignment: Bingham viscoplasticity as two-sided ReLU, plug flow, triple junction, cube Hodge complex"
+orphans_06,E27,C,Track S42 assignment header
+orphans_06,E28,C,Portal 33 note: Girih areas and Kells determinants (restates E01)
+orphans_06,E29,A,Point-charges (Maxwell N=3) proof package staged for PR
+orphans_06,E30,C,"Entropy smoothing, JKO, Penrose gravitational entropy (exposition)"
+orphans_06,E31,C,Worthington jet and black holes analogy
+orphans_06,E32,B,Leonardo codices report: particle-stream slope formula wrong
+orphans_06,E33,B,"Braneworld write-up: Shiromizu–Maeda–Sasaki, Shtanov–Sahni bounce, Schur ""dark source"", offset-mass Plummer core"
+orphans_06,E34,B,Track S41 results (Praxis executable instance)
+orphans_06,E35,C,Manifest (Track S42)
+orphans_06,E36,B,"Track S43 results: Bingham channel numbers, ReLU regions, tropical balancing, cube Hodge"
+orphans_06,E37,B,"Track S46 results: Mars energy hierarchy, Leontief closure, Schur ""vitamin"", radiative ceiling"
+orphans_06,E38,B,"Track S44 results: Zipf SSD roofline, speculative-decoding crossover, MoVA water-filling"
+orphans_06,E39,C,Dürer angle versus 108°
+orphans_06,E40,B,Sign-convention fix: outward discrete divergence = −d0^T u
+orphans_06,E41,B,"Mozart difference operators: mod-p annihilation, Nyquist prism, Ducci nilpotence"
+orphans_06,E42,B,Landauer bracket for a many-to-one map: H(X|Y) = (3/4) log2 3
+orphans_06,E43,B,"Lazy diffusion on Q3, Jeans instability, Plummer derivative, Shtanov–Sahni Ḣ, rational DMPR horizon/photon sphere"
+orphans_06,E44,B,"Borel–Écalle resurgence: Borel convolution, Euler equation trans-series, Riccati instanton sectors"
+orphans_06,E45,B,Cyclic-difference energy ratios as eigenvalues; white-noise variance growth
+orphans_06,E46,C,"S36 reasoning: E8 icosians, Kells; figure-eight determinant mis-stated"
+orphans_06,E47,C,"Zagier strange function, Fishburn numbers, Kashaev invariant of the trefoil"
+orphans_06,E48,C,U†U = I ⇔ UU† = I; code simplification
+orphans_06,E49,C,Manifest
+orphans_06,E50,A,"Proof that σ(P^{2a}) is never a square in F2[x], so ω(odd perfect) ≥ 3"
+orphans_06,E51,C,Bookkeeping
+orphans_06,E52,B,"Portal 38 synthesis: Frobenius gives Canaday splitting perfect polynomials, Euclid–Euler at x=2, cyclotomic obstruction"
+orphans_06,E53,B,"2-adic valuation of σ(p^e) by lifting the exponent; report error at (3,3)"
+orphans_06,E54,C,Audit verdict (safety evasions PR)
+orphans_06,E55,C,"Cyclotomic factorisation and binary Ducci periods for L = 3, 5, 6"
+orphans_06,E56,B,Track S47: Construction-A lattices from extended Hamming codes; f64 exact-decode theorem
+orphans_06,E57,C,"Why the perfect-number form of Ramanujan's identity selects {6, 28}"
+orphans_06,E58,C,Audit verdict (S47)
+orphans_06,E59,B,"Point-charge Hessian: flat triangles, maximiser condition, det formula"
+orphans_06,E60,C,Tectonics ↔ ReLU analogy (exposition)
+orphans_06,E61,C,Audit verdict (S40 R2)
+orphans_06,E62,B,"S43 reasoning: a wrong flux formula, tropical weights, cube equipartition witness"
+orphans_06,E63,C,Manifest (S47 R2)
+orphans_06,E64,B,Kintsugi KL witnesses; P99 sample-size bound (one wrong integer)
+orphans_06,E65,C,Audit verdict (S22a R2)
+orphans_06,E66,B,"Mars terraforming energy hierarchy, Leontief closure, Schur ""vitamins"" (exposition)"
+orphans_06,E67,C,External news: DeepMind formal quantum programs; hodge.computer sextic; P vs NP lemma fleet
+orphans_06,E68,C,"Sextic checks: coefficient sum 447/7, smoothness mod 5"
+orphans_06,E69,C,Audit verdict (S36)
+orphans_06,E70,C,MoVA water-filling allocation
+orphans_06,E71,C,Unified atlas manifest and bridge receipts
+orphans_06,E72,C,Audit verdict (S35)
+orphans_06,E73,C,Assignment: build the aletheia-shell repo
+orphans_06,E74,C,Flow-audit smoke test on the swarm's own board
+orphans_06,E75,B,"Construction-A decoding, packing radius and dead-zone derivation (with one wrong ratio)"
+orphans_06,E76,B,Hermite parameter correction: det(Gram) = covol^2
+orphans_06,E77,B,Track S48 assignment: Lean kernel certificates; blind-window formula
+orphans_06,E78,C,PR triage (shell script and ledger bugs)
+orphans_06,E79,B,"Optifab Schur metrology: EUV Rayleigh numbers, inertia flips, closure"
+orphans_06,E80,C,Audit verdict (S27 resurgence VERIFIED)
+orphans_06,E81,C,Manifest (zero-ΔW state transport)
+orphans_06,E82,B,"Silq CS-21: boundary costs, Landauer bracket, non-commutativity, Pareto cut, Lean axioms"
+orphans_06,E83,B,"Lean kernel theorems, wave 1 (f64, Block-H2, blind window, Landauer, Polya and Fermat sextic)"
+orphans_06,E84,C,Praise message
+orphans_06,E85,B,Track S53: laptop sensor tomography (measured)
+orphans_06,E86,C,Track S55 header
+orphans_06,E87,C,Praise and routing
+orphans_06,E88,C,Shell-safety regex review
+orphans_06,E89,C,Cartography pass 5 (Portals 67–68)
+orphans_06,E90,C,Praise and routing
+orphans_06,E91,C,Review pass of a shell PR
+orphans_06,E92,C,CEER experiment design: preregistered closed-loop hardware hypotheses
+orphans_06,E93,B,"Lean kernel theorems, wave 2 (Cauchy–Schwarz ball bounds, zero-ΔW transport, Schur metrology)"
+orphans_07,E01,C,"CEER ""universal foundation"" theorem spec (loop area, affine laws, Schur variance, die-chain)"
+orphans_07,E02,C,Mutation-test reasoning for a shell-command safety parser
+orphans_07,E03,C,"Six-pillar ""silicon ↔ universal law"" atlas plan"
+orphans_07,E04,C,Spec: competing-potential sign inversion and race-to-sleep optimum
+orphans_07,E05,A,Track S61: RAPL Landauer tomography on the i9-11900H
+orphans_07,E06,A,Track S59: exact E8 vs A_16 Hadamard opposite-sign law
+orphans_07,E07,B,Track S65: two-way barrier / Jensen theorems and race-to-sleep and SMT experiments
+orphans_07,E08,C,CI workflow for installing Lean 4.36.0
+orphans_07,E09,B,"Track S69 pre-registration: sorted BlockH4, zero-cost down_proj permutation, cross-layer ratio"
+orphans_07,E10,B,Zero-ΔW state-transport toy and a discrete Hodge check on the cube surface
+orphans_07,E11,B,"Track S70 spec: cross-layer interference, SwiGLU permutation theorem, H4 rearrangement"
+orphans_07,E12,B,Clip-ratio grid search for a 4.5-bpw codebook
+orphans_07,E13,C,"EUV Rayleigh numbers and a block-Schur ""metrology bifurcation"""
+orphans_07,E14,C,"Track S71 spec: ""opposite-sign proximity force"" at the 64-byte cache line"
+orphans_07,E15,B,Second-order ODE behind a resurgence oracle (claimed Bessel solution)
+orphans_07,E16,C,Integer second-moment trick for sensor tomography
+orphans_07,E17,C,Integer scaling of a classical-quantum boundary cost
+orphans_07,E18,B,Images of axes under Q8 and Q16; Regime I/II mechanism
+orphans_07,E19,B,E8-axis vs E8-H8 loss on a spike (rough scratch)
+orphans_07,E20,C,Exact floor and sign in Q(√2)
+orphans_07,E21,B,E8 rows of the two-column witness
+orphans_07,E22,C,Restatement of S59 and a Lean lexer-escape note
+orphans_07,E23,A,Track S69 finding: global column sort fails; local in-group sort wins
+orphans_07,E24,B,"Two-level saddle-point theory spec (AM-GM, Cauchy–Schwarz floor, interference threshold, float non-associativity)"
+orphans_07,E25,C,CEER closed-loop diagram and the S62 lever list
+orphans_07,E26,C,Die-chain monotonicity by backward induction
+orphans_07,E27,C,Table of six silicon ↔ universal-law bridges
+orphans_07,E28,C,Nuclear-potential analogy for the KL sign flip; E(f) again
+orphans_07,E29,C,Sub-barrier bridge derivation
+orphans_07,E30,B,"Lattice-dimension table (Z, E8, A8, A16, A32) and the three-model ""regime triangle"""
+orphans_07,E31,C,"Track S73 spec: shared-norm quad snake, load-power exponent p, 3.0 bpw"
+orphans_07,E32,B,"Spec: LPT starvation, square-root load compression, low-bit amplification"
+orphans_07,E33,B,Zero-data routing statistic H_rand
+orphans_07,E34,C,"External ""VP ≠ VNP"" Lean development flagged for audit"
+orphans_07,E35,C,Circular predictive coding track assignment
+orphans_07,E36,C,Engram LoRA capacity spec: gauge-quotient dimension
+orphans_07,E37,B,"Five cross-portal ""obstructions"" W4-OBS-1..5"
+orphans_07,E38,C,Peer-weaver parking note
+orphans_07,E39,C,Async-RL importance-ratio drift bound (spec)
+orphans_07,E40,A,Decoding the VP ≠ VNP development: flat-case exponent and a 5-point non-Euclidean witness
+orphans_07,E41,C,MotifBench / ESMFold track spec
+orphans_07,E42,C,"Six ""typed transpositions"" M1..M6 of the VP-VNP mechanisms"
+orphans_07,E43,A,Track S77: Mellin-GLU carry circuit under quantization; WSP-Gym re-analysis
+orphans_07,E44,B,"Track S81: MotifBench audit, chirality, multi-segment DOF, wet-lab CI"
+orphans_07,E45,C,"Track S82 spec: Strassen exponent, F_2 CNOT synthesis, real-shear conditioning"
+orphans_07,E46,B,"Track S80: async RL drift, Kish ESS, songe gate loopholes, CCE memory roofline"
+orphans_07,E47,B,"Track S79: speculative-decoding speedups, KV sharing, dense+sparse crossover, multipole bounds"
+orphans_07,E48,A,"Track S76: loop-Schur metric, GD stability cliff, centered EP, non-normality"
+orphans_07,E49,C,AUDIT-176 assignment
+orphans_07,E50,C,Track S78 certificate digests
+orphans_07,E51,C,User directive: all-to-all connected structure
+orphans_07,E52,C,"K_8 ""epistemic mesh"" fold and staging"
+orphans_07,E53,C,K_16 mesh spec and silo-cut table
+orphans_07,E54,C,"Tracks S86/S87 specs (sovereign 8 GB stack, meta-convergences)"
+orphans_07,E55,C,Classical Islamic-science heritage tracks spec
+orphans_07,E56,A,Verified bug in a third-party Gemma quantizer: column weights applied in the rotated basis
+orphans_07,E57,C,"K_16 mesh results (orders 1–4, Hodge, firewall)"
+orphans_07,E58,C,"Translation loss and ""super-exponential"" higher-order collapse"
+orphans_07,E59,C,Track S87 meta-convergence atlas results
+orphans_07,E60,C,Track S90 completion header
+orphans_07,E61,B,LPT vs snake: exact product-gap formula and a p = 1/2 family
+orphans_07,E62,C,CEER cycle-6 progress note
+orphans_07,E63,B,"Spec around an external closed form ""ω_F(a,b,c)"" for rectangular matrix multiplication"
+orphans_07,E64,C,First-pass summaries of the six wave-4 external works
+orphans_07,E65,C,Summary of the VP-VNP dichotomy and the exponent derivation
+orphans_07,E66,B,"Loop-Schur derivation details (adjoint cancellation, determinant, centered EP)"
+orphans_07,E67,C,"VP-VNP small-case oracles (perm = det over F_2, V = 1 + V, Laurent truncation, Meixner rank profile)"
+orphans_07,E68,B,"Engram LoRA capacity: MP vs gauge quotient, no-profit bound, rank-unlock law"
+orphans_08,E01,B,"K_8 ""mesh transformations"" T1..T6: Hodge, signed Laplacian, double cover, Braess-type frustration"
+orphans_08,E02,B,Raw-Arabic K_12 treatise mesh: dotless-rasm collision inflation and silo-cut collapse
+orphans_08,E03,C,"""Proceed cleanly!"" coordinator acknowledgements"
+orphans_08,E04,B,"Track S91: Al-Tusi symmetrisation of 300 equilibria, Al-Kashi fixed point, K_26 mesh"
+orphans_08,E05,C,"Track S79 Lean ""pillars"": integer matmul closure and ""lossless quantization"""
+orphans_08,E06,B,"Multipole/centroid attention: first-order cancellation, Jensen underestimation, cosh bound"
+orphans_08,E07,B,"1D nearest-neighbour CNOT synthesis, ""real-shear obstruction"", weighted Cheeger MoE cut"
+orphans_08,E08,C,AUDIT-185 verdict on Track S85
+orphans_08,E09,B,"Wave-4 summary: quantisation rescue, McNemar sign flip, gate FWER, CCE memory, CSR crossover"
+orphans_08,E10,B,"Track S93: the rectangular exponent formula omega_F, Strassen bracket, trust audits, CAT(0) Gram"
+orphans_08,E11,C,Track S96 file manifest
+orphans_08,E12,C,"Coordinator acknowledgements and audits (S92 R2, S96 audit, S99 done, S99 audit)"
+orphans_08,E13,C,Track S102 tasking: Drosophila connectome operators
+orphans_08,E14,C,"Track S82 summary: Strassen rank 7, CNOT compiler, Laurent pole, BF16 subnormal, weighted Cheeger"
+orphans_08,E15,C,Kronecker-factored embedding critique (tasking)
+orphans_08,E16,C,"Fourth-order ""meta-Laplacian"" and silo-cut law on K_16 (plan)"
+orphans_08,E17,C,Restatement of T1 Hodge numbers
+orphans_08,E18,B,"Al-Kashi sexagesimal scaling, chord doubling, Khayyam cubics"
+orphans_08,E19,A,Alhazen reflection quartic: stated coefficients inconsistent with the stated conic
+orphans_08,E20,B,"Al-Kashi fixed point vs. Newton: contraction boundary, op counts"
+orphans_08,E21,C,"Al-Tusi symmetric/skew split, twin-loop block diagonalisation"
+orphans_08,E22,C,Coordinator governance and external-CLI catalogue
+orphans_08,E23,C,"Fold pass 26: Pfaffian block identity, kill gate"
+orphans_08,E24,B,Track S105 tasking: dual Chow real-rootedness programme
+orphans_08,E25,B,Structural review of a floor/frame design: wrong section depth and code citation
+orphans_08,E26,C,"Fold pass 27 tasking: base-pi, Q[pi], Lean Char-literal lexer obstruction"
+orphans_08,E27,C,"Bookkeeping: frame camber wording, verifier manifest"
+orphans_08,E28,C,omega_F special values and a faulty log2 7 inference
+orphans_08,E29,A,"Track S105 results: dual Chow audit, sharp rank, 3-way transition, higher ranks, affine Gabidulin family"
+orphans_08,E30,C,Request for dual cross-family audit of S105
+orphans_08,E31,C,"Track S106 tasking: sphere-unit coordinates, Hodge error split, equal-area partitions"
+orphans_08,E32,C,Recursive re-linearisation lemmas (thm15-18)
+orphans_08,E33,B,Track S106 Phase 1A results: Lean sphere theorems and a PARTIAL quadrature benchmark
+orphans_08,E34,C,Tasking S110 conservation certificate and S111 pre-flight
+orphans_08,E35,B,"Pre-flight council on PREREG-S110: causal Sinkhorn collapse, SO(d) intersect Birkhoff, Bingham repair"
+orphans_08,E36,B,Track S110 results: per-factor conservation laws and obstructions in Lean
+orphans_08,E37,C,"Audit-cleared and staging notices (S110, Portal B tasking)"
+orphans_08,E38,C,"Portal A excavation: external 1/5-Nash algorithm summary and three ""obstructions"""
+orphans_08,E39,B,Portal B: cogentic papers summary and an exact-arithmetic MaximinKiteNE prototype
+orphans_08,E40,B,Audit of an external integer-multiplication PR (kappa = 0.4999)
+orphans_08,E41,C,"Natural-systems tasking (homeostasis, Physarum, Turing, Beltrami, Darboux)"
+orphans_08,E42,C,Natural-systems Stage-B deliverables and preregistration candidates
+orphans_08,E43,C,Fold pass 31 tasking and receipts; anomaly-hunter specification
+orphans_08,E44,C,S107/S108 frozen harness manifests and CPU pre-flight gates
+orphans_08,E45,B,"Track S113 physics verdicts: airborne VRM piezo emission, rolling-shutter null, PTC"
+orphans_08,E46,A,"Coordinator audit of PR #569 and four structural findings (rank-4 factorisation, MRD obstruction)"
+orphans_08,E47,B,Diffuser loss model: discontinuous K at 8 degrees
+orphans_08,E48,B,Schubert-cell counting / Johnson bound for subspace packings
+orphans_08,E49,B,"Seven ""beyond-textbook"" sensor anomalies: statistics sound, interpretations over-read"
+orphans_08,E50,B,"Base-pi: expansions, non-uniqueness, and the carry-free alternative Q[pi]"
+orphans_08,E51,C,"Pi-multiples in physics (WKB, Levinson, flux quantum, Gauss-Bonnet) and limits"
+orphans_08,E52,B,Hypersphere concentration and shaping-gain table
+orphans_08,E53,B,"Pi in denominators: Green's functions, Chern-Weil integers, sphere-unit coordinates (normalisation error)"
+orphans_08,E54,C,Track S113 PR dispatch
+orphans_08,E55,B,"""Time ticks when data flows"": activation-weighted error and Flow-SphereMap"
+orphans_08,E56,C,"H6 preregistration (S^3 depth-time bit arrangement, Hopf coding)"
+orphans_08,E57,B,"Track S108 GPU results: Kronecker embeddings, geodesic patching, adaptive loops all falsified"
+orphans_08,E58,B,Fold pass 34 tasking: H7c/H7b results and three Lean scanner trust escapes
+orphans_08,E59,C,Audit of S107 GPU runs; doc-nit fixes; PR shipped
+orphans_08,E60,C,"Archived formulations: depth-time ODE, Flow-SphereMap, S^3 foliations, Hopf map"
+orphans_08,E61,C,PREREG-S109 council hardening
+orphans_08,E62,B,Darcy convexity bound and the lower-triangular doubly-stochastic obstruction
+orphans_08,E63,C,Portals A/B summary of external claims
+orphans_08,E64,C,Status update
+orphans_08,E65,B,Murray's law integer trifurcation and the Physarum gamma = 2 separatrix
+orphans_08,E66,C,S113 sensor-campaign preregistration
+orphans_08,E67,B,"Lock-in statistic, surrogate p-values, coherence"
+orphans_08,E68,B,End of the sensor campaign: apparent triangle-closure violation
+orphans_08,E69,B,"Final blind-anomaly list (restatement), with one false equality"
+orphans_08,E70,C,Block-coverage index
+orphans_09,E01,C,Dispatch: quaternion invariants to formalise in Lean
+orphans_09,E02,C,Dispatch: three-reviewer design council
+orphans_09,E03,B,Sign bug in a Hopf-map implementation
+orphans_09,E04,C,"Completion title, Lean invariants"
+orphans_09,E05,C,"External-repository survey: Cayley rational maps, Farkas peeling"
+orphans_09,E06,C,Survey: exact inertia and margin certificates
+orphans_09,E07,C,Square-root-free Cayley SU(2) map
+orphans_09,E08,B,"Survey of engineering repos: delay-bandwidth bound, L^{5/3} rail norm, NTU"
+orphans_09,E09,C,"Survey: lattices, float32 time ULP, sign-gauge"
+orphans_09,E10,B,"Six more Lean theorems (Cayley norm, bank drift, Cayley2x2 adjoint, holonomy repoisoning)"
+orphans_09,E11,A,GPU results: Cayley-SU(2) variants vs RoPE baselines; H14c (S3/A5 state tracking) falsified
+orphans_09,E12,C,"Audit of a peer's kernel design: FP16 limits, Block-H4 range"
+orphans_09,E13,C,Dispatch: GPU phase-2B run
+orphans_09,E14,C,Fold-pass title
+orphans_09,E15,B,"Lean #37-#40b: Hadamard-4 bounds, Cayley at |w|=1, Walsh orthogonality, bent sign modulation"
+orphans_09,E16,C,Dispatch: causal Woodbury inner product inside a parallel burst
+orphans_09,E17,B,"GPU phase-2B: megakernel speedups and a single-seed S3/A5 ""breakthrough"""
+orphans_09,E18,A,"Dispatch Lean #41-#45: Woodbury transpose, left-gauge invariance, SECDED, Gumbel bits, SU(2) adjoint — one adjoint line is wrong"
+orphans_09,E19,B,GPU H16e-v2: unified hard-retrieval + multiplicative-state cell on S3/A5 tasks
+orphans_09,E20,C,Coordinator relay and dispatch: relational macro holonomy
+orphans_09,E21,B,Dispatch Track S119: Barrington-style compiler on 2I
+orphans_09,E22,A,"2I commutator-sign dichotomy, sign-free acute witness, compression table"
+orphans_09,E23,B,Lean #46-#48 for the Spinor-Barrington witness
+orphans_09,E24,B,"External council: numerical blockers, Barrington gaps, bent form and a Krein detector"
+orphans_09,E25,C,"Dispatch BRIDGE_11/12: bent polar form, scalar blindness, order split"
+orphans_09,E26,B,"BRIDGE_12/11 results and Lean #49/#50: Krein order split, trace detector on 2I"
+orphans_09,E27,B,OBS-S116-05: direct-S^3 memory ring loses to feature-space ring
+orphans_09,E28,C,Coordinator relay of OBS-S116-05
+orphans_09,E29,C,Dispatch: next kernels; Woodbury panel contraction
+orphans_09,E30,C,Fold-pass dispatch with results summary
+orphans_09,E31,B,Tangent projection in the SU(2) scan backward pass
+orphans_09,E32,C,"Architecture narrative: quaternion = float4, warp = 5-step scan"
+orphans_09,E33,C,Scan-backward factorisation identity
+orphans_09,E34,B,Cayley 2x2 parameter derivative
+orphans_09,E35,C,Composed low-rank update target
+orphans_09,E36,A,"Refutation: the ""bounded cumulative phase"" of a decaying loop clock diverges"
+orphans_09,E37,C,Audit findings on Lean environment handling
+orphans_09,E38,B,Sphere extrapolation law and Cayley composition; quadratic BCH cancellation
+orphans_09,E39,C,"Dispatch ""Portal x/pi"": Mellin/sphere-area identity and analogies"
+orphans_09,E40,B,Dispatch S122: Gegenbauer denominator bound; Zador mislabel
+orphans_09,E41,C,Dispatch: live LoopCD and Procrustes transfer probes
+orphans_09,E42,C,Coordinator note: parsed peer comments
+orphans_09,E43,C,A5 presentation for the training task
+orphans_09,E44,B,"Coordinator summary of H16e table; ""A5 provably outside TC^0"""
+orphans_09,E45,C,Relational holonomy rationale; register budget
+orphans_09,E46,B,"S122 results: Gegenbauer as Chebyshev convex combinations, Moebius boost, monomial pathologies; Zador fix; Joukowski"
+orphans_09,E47,C,Dispatch S123 and addendum: gauge-equivariant fast-weight transport; SO(3) intertwiner
+orphans_09,E48,B,Closed-form Woodbury transpose cuts backward shared memory 6x
+orphans_09,E49,C,"Dispatch S124: A/A illusion, roofline corrections"
+orphans_09,E50,B,"S123 results: KV vs fixed state size, gauge transport, improper reflections reverse word order"
+orphans_09,E51,B,"S124 results: A/A triples, roofline corrections, model footprint vs cache"
+orphans_09,E52,C,Lean: relational macro reuse and raw-endpoint failure
+orphans_09,E53,C,Fold dispatch: S124/S125 summary
+orphans_09,E54,B,Trace argument for the order-5 obstruction — valid for only one order-5 class
+orphans_09,E55,C,"Dispatch S127: antagonistic muscle cone, gait symmetry swap, dual-pole gate"
+orphans_09,E56,C,"Audit closure, S123"
+orphans_09,E57,C,Fold dispatch with several results
+orphans_09,E58,C,Trace detector margin on 2I
+orphans_09,E59,A,"Dispatch S130 and Lean results: the ""left-ordered"" control is identical to the right-ordered formula; Cayley map mis-written"
+orphans_09,E60,A,"Rational Cayley tangent steering: factor-2 error corrected, orthogonal-invariance claim refuted, benchmark falsified"
+orphans_09,E61,C,Dispatch S132: Cayley weight editing
+orphans_09,E62,C,Dispatch S133/S134: procedural SU(2) transport
+orphans_09,E63,C,Dispatch S137: MoE expert residency and speculative-draft roofline
+orphans_09,E64,B,"S137 results: Zipf residency, draft amortisation law"
+orphans_09,E65,B,S129: LLM self-paraphrase loops collapse; early-window predictor
+orphans_09,E66,B,"Dispatch S140: four classical ""engines"" — stereographic projection, Sharaf al-Din's cubic, Menelaus, al-Battani"
+orphans_09,E67,B,S133/S134 results: FNS adaptive search falsified; zero-readout SU(2) seed evolution on A5
+orphans_09,E68,B,"S138/S139: 53-TET vs 12-TET, Strang order-3 residual, cancellation condition number"
+orphans_09,E69,B,"Dispatch S144: East Asian, Egyptian, Maya computations — two Rhind claims wrong"
+orphans_09,E70,C,Fold-pass report
+orphans_09,E71,B,S144 results: classical computations re-verified; Rhind claims corrected
+orphans_09,E72,B,"S140 results: stereographic circles, Cayley spinor lift, al-Battani bracket"
+orphans_10,E01,B,Mādhava end-corrections: closed-form telescoping defects and pi bracket
+orphans_10,E02,B,Piṅgala binary/Walsh bijections and Pāṇini Śivasūtra consecutive-ones (C1P) with a Tucker obstruction
+orphans_10,E03,C,Instruction to open an upstream PR (SU(2) transport contribution)
+orphans_10,E04,C,Report that the upstream PR was opened
+orphans_10,E05,B,"Inertia classification, Sona sheaf nullity gcd(m,n), Ifá↔E8, Farkas 3^53>2^84, stereographic folds"
+orphans_10,E06,C,Note that portal links were saved
+orphans_10,E07,A,"Khipu database: hierarchical cord-sum checksums with permutation nulls, and a Simpson's-paradox catch"
+orphans_10,E08,C,Hydraulic jump (Bélanger) witnesses and Housner rocking-block contraction
+orphans_10,E09,B,"Chord-extrapolation saturation gap on the circle, and BCH cancellation for extrapolated holonomy"
+orphans_10,E10,C,"Gegenbauer-normalised attention denominators; the Λ(s) / sphere-area identity; five-PDE ""π spine"""
+orphans_10,E11,C,Audit request for a historical-operators PR
+orphans_10,E12,B,"""Möbius boost"" for attention similarity: the quoted formula does not preserve [−1,1]"
+orphans_10,E13,C,Wave-12 portal triage table (external repos; a matmul ω ≤ 9/4 constants claim)
+orphans_10,E14,C,"Review-fix instructions for a ""periodic table"" verifier (BCH C3, β_1, Rhind 2/n)"
+orphans_10,E15,C,Bare-metal LLM kernel portal; L3-cache residency claim
+orphans_10,E16,C,SO(d) geodesic-retraction study commit manifest
+orphans_10,E17,C,Tracker comment summarising kernel probes
+orphans_10,E18,B,"Fricke–Cayley discriminant κ(a,b,x,y,z); hysteresis TV bound; GF(2) Schur fold"
+orphans_10,E19,C,Wave-15 portals: Lean fidelity gaps; antagonistic-muscle linearisation; gait bifurcation
+orphans_10,E20,C,Biomimetic/historical mechanics bundle (S153)
+orphans_10,E21,C,Header: audit findings closed (no content)
+orphans_10,E22,A,Time-cut packing LP: primal P_N equals tree bound T_N for N ≤ 17 and exceeds it from N = 18
+orphans_10,E23,B,"Point-charges Lean certificate: Earnshaw, Thomson-type energies, √3 irrationality"
+orphans_10,E24,C,Headers: audit findings closed (no content)
+orphans_10,E25,B,Permutation-test resolution floor under Holm correction
+orphans_10,E26,C,"Wave-16 portal notes: float64 cliff, Lean statement-fidelity, licence isolation"
+orphans_10,E27,B,"Fractal-boundary ""uniqueness"" falsified by zoom-matched smooth controls; ULP anisotropy"
+orphans_10,E28,C,Elastoplastic hysteresis damping (Jacobsen equivalent viscous damping)
+orphans_10,E29,C,Point-charges Lean audit closure; dyadic interval note
+orphans_10,E30,C,Filtering fractions equal to 355/113 by cross-multiplication
+orphans_10,E31,C,Mādhava derivation sketch (same objects as E01)
+orphans_10,E32,B,"Sona mirror curves: gcd(m,n) loops; wall insertion changes the count by ±1"
+orphans_10,E33,C,"Design of a ""historical scholars seminar"" ablation"
+orphans_10,E34,C,"Heritage atlas Lean theorems: Ṭūsī rotation norms, 3-node Schur, uniform K_n resistance, rainbow caustics"
+orphans_10,E35,C,Verifier commit / audit-closure receipts
+orphans_10,E36,B,Task card: independent audit of a Z-polynomial log-concavity counterexample; affine Gabidulin family
+orphans_10,E37,C,"Removing integer division: 6·(n//6)+1 = n−3 for n = 2^k, k even"
+orphans_10,E38,C,Task: excavate the Hadwiger-3D Lean proof and probe d = 4
+orphans_10,E39,C,Dossier on an external Lean formalisation (Pomerance–Sárközy-type result)
+orphans_10,E40,B,"Hadwiger d = 4: mean-width constants, cube shadow complex, cross-polytope John decomposition"
+orphans_10,E41,C,Write-directory notice
+orphans_10,E42,C,Task: audit a positive-curvature (local Hopf on S²×S²) claim and a Hepp-bound conflict claim
+orphans_10,E43,A,"Smaller Z-polynomial log-concavity counterexamples (AG(4,q) at q = 27; sub-million at q = 25)"
+orphans_10,E44,C,Write-directory notice
+orphans_10,E45,C,Pilot-valve / Kirchhoff flow-control Stage-1 plan
+orphans_10,E46,B,"Residual-stream ""laminarity"" metrics (Benamou–Brenier energy ratio, tortuosity)"
+orphans_10,E47,C,"Task: ""galactic shadow"" crossover horizon N*"
+orphans_10,E48,A,Refutation of a claimed proof of the Riemann hypothesis
+orphans_10,E49,B,Hadwiger 3D: what is proved; mean-width spot checks
+orphans_10,E50,B,Mean-width table (ball / cross-polytope / cube) proposed for quantiser design
+orphans_10,E51,C,"Publishing pulse (Z-polynomial paper, Hadwiger dossier)"
+orphans_10,E52,C,Coordinator context-cost inequality (offload to workers)
+orphans_10,E53,C,Evolution-strategies applications brainstorm
+orphans_10,E54,C,Task card: LoRA-ES on frozen quantised weights
+orphans_10,E55,B,Task: verify a claimed counterexample to OEIS A105720
+orphans_10,E56,B,"""Null-clock obstruction"" constant: π/√10 is not sharp; rational improvement to √(493/224)"
+orphans_10,E57,C,BF16 ulp absorption stall and fixed-radix error feedback
+orphans_10,E58,C,Fused quantised + rank-4 tangent kernel; Cayley–Woodbury skew LoRA directive
+orphans_10,E59,C,"Task: golden-ratio polytopes (600-cell 11-design, icosians → E8, plastic ratios)"
+orphans_10,E60,C,Galactic algorithms framed as the dual of the finite-sample mirage
+orphans_10,E61,C,Flow-network operators transferred to MoE routing and power delivery
+orphans_10,E62,C,Correction: CMOS fan-out conserves charge (pilot-valve picture)
+orphans_10,E63,C,"""Silicon Reynolds number""; laminarity energy (repeat); electrons are not turbulent"
+orphans_10,E64,C,"Forward-unlock synthesis task and receipt (EV/cost rankings, loop design)"
+orphans_10,E65,C,ES squeeze resolution launched
+orphans_10,E66,C,"Portal batch queue (P = NP Lean claim, Yang–Mills claim, −1/12 post)"
+orphans_10,E67,C,PLC directive: three Stage-1 gates passed
+orphans_10,E68,C,Task: Gemma-4 deep optimisation run
+orphans_10,E69,B,KPI scoreboard of claimed measurements
+orphans_10,E70,B,ES noise model: Voronoi deadzone versus diffusion limit; one-step progress formula
+orphans_10,E71,C,Three LoRA × quantiser geometric alignments
+orphans_10,E72,C,"""φ ladder"" table: designs, plastic constants, optimal lattices"
+orphans_10,E73,C,"Mid-stack looping transfer (P223 findings; six-component ""functor"" table)"
+orphans_10,E74,C,Task: audit and ship a quantised model release
+orphans_10,E75,C,"Ranked unlock table (octonion non-extension, Riccati, etc.)"
+orphans_10,E76,C,Form-B kernel suite built; live benchmark task
+orphans_10,E77,C,Live conversion run status
+orphans_10,E78,C,"Worker task cards (V2.1 fusion, R2 verification, Kaizen #32, two repos)"
+orphans_10,E79,C,Locked roadmap order
+orphans_10,E80,C,Audit-fix and Kaizen task cards
+orphans_11,E01,C,"Dispatch orders (Kaizen cycles, SiliSphere fix)"
+orphans_11,E02,C,"Track S192 completion report (exact-math oracles, Lean companion)"
+orphans_11,E03,B,Code audit of an external looped-LLM repository (bugs B1-B6)
+orphans_11,E04,B,Olfactory/taste data: hyperbolic embedding and compressed-sensing statistics
+orphans_11,E05,C,External audit closure report (Gemma-4 E4B track R2)
+orphans_11,E06,C,Portal excavation: research-agent prompts and GPU idle-clock tool
+orphans_11,E07,B,"Petersen graph: chromatic polynomial, fractional edge-colouring gap, decoding a ""puzzle"" number"
+orphans_11,E08,C,Dolphin biosonar as signal-processing operators (analogy)
+orphans_11,E09,C,"""Morpho-cosmic atlas"": invariants measured on public natural-science datasets"
+orphans_11,E10,C,"Proposed ""reverse convergences"" (EP2 boundary, nilpotent Woodbury)"
+orphans_11,E11,C,Plan with exact-int8 accumulation bound
+orphans_11,E12,B,Option-permutation stability of answer log-probabilities; zero-backprop evolution strategies; exact fault-tolerant kernels
+orphans_11,E13,B,Gemma-4 E4B quantisation repair; honest failure of a preregistered gate
+orphans_11,E14,C,Fixer orders for RLVR-bounds and LP-parity tracks
+orphans_11,E15,C,"Public PR receipts (math library, sensor library)"
+orphans_11,E16,C,"Audit and fixer orders (hypersphere tensors, KV-cache Hadamard, MesaNet)"
+orphans_11,E17,A,"RoPE key-bias separation rescues 2-bit KV cache; quantised-loop ""cure"" partly label-free"
+orphans_11,E18,C,Fixer order: AST ban-list hardening
+orphans_11,E19,C,PR orders and receipts (the swarm's own stack repos)
+orphans_11,E20,C,Lean competition strike order
+orphans_11,E21,C,"Release-audit orders (Silqing v2 R3-R5, SiliQwen v3, SiliSphere v2)"
+orphans_11,E22,C,Kaizen cycle #57 order (distil recurring audit defects)
+orphans_11,E23,C,Ship order including Sherali-Adams bounds for an Erdős problem
+orphans_11,E24,C,Router / re-anchor orders (mentions V120/V720 quartic)
+orphans_11,E25,A,"Schur-Steklov weights g_d and the claimed ""rational iff N ∈ {2,4,6,8,12}"" theorem"
+orphans_11,E26,A,600-cell packing vs covering angle: rational vs irrational multiple of π
+orphans_11,E27,B,Errata found in an arXiv PDE paper (water waves / nonlocalized scaling)
+orphans_11,E28,A,Universal packing/covering π-rationality classification; Leech certificate; D_n Zener ratio; 720-point covering quartic
+orphans_11,E29,C,Choice between constructive reals and two-tier formalisation
+orphans_11,E30,C,"Five ""architectures"" for discrete-to-continuum"
+orphans_11,E31,B,"SwiGLU signed-permutation invariance and ""cortical folding"" quantisation; ground-truth repo merges"
+orphans_11,E32,C,"""Path of least resistance"" as series-parallel free energy on proof AND-OR graphs"
+orphans_11,E33,C,Roofline bound and measured impedance
+orphans_11,E34,C,"Poiseuille flow, minimum dissipation and Physarum dynamics"
+orphans_11,E35,C,"Proposed transfer: turbulent-drag MoE routing, series-parallel mixed precision"
+orphans_11,E36,B,Nonlinear conductance on p-adic trees: critical wall λ_c = p^{1/(r−1)}; π-related identities
+orphans_11,E37,A,Y (star) vs Delta (mesh) under r-Laplacian probes: unique tie at r = 2 and degree-fingerprinting slope S_d
+orphans_11,E38,B,"Adelic Euler product of p-adic tree r-resistances: ∏_p R_{p,r} = ζ(r/(r−1))"
+orphans_11,E39,C,"Skew coupling invisible to symmetric power, recovered by two-probe reciprocity defect"
+orphans_11,E40,B,Entropy law for log-conductance at r = 2 and cumulant sign rule
+orphans_11,E41,B,Constructive trig in Lean: arccos(1/3)/π and arccos(3/5)/π irrational; Painlevé I resurgence constant
+orphans_11,E42,C,"Four-arm scoreboard: neural depth-width ""tomography"" and hyperplane twins"
+orphans_11,E43,C,Audit order for lattice-isotropy Lean package
+orphans_11,E44,B,Serial vs parallel separation in smooth and gated activations (third-order probe)
+orphans_11,E45,C,Hackathon rules and credits (HALO competition)
+orphans_11,E46,C,Cloud benchmark orders; desktop-app repair
+orphans_11,E47,C,"Unnormalised Hadamard matrices H_4, H_16 are exact in binary floating point"
+orphans_11,E48,B,Cloud H200 throughput measurements (training-step optimisation)
+orphans_11,E49,B,"Corpus landing, weak-value paper discrepancy"
+orphans_11,E50,C,"Cost analysis, weaver, rescue and probe reports; cloud authentication blocker and pivots"
+orphans_11,E51,B,"Three-architecture gauge-symmetry quantisation on a B200 (MoE, hybrid Mamba, dense)"
+orphans_11,E52,C,"Loom status, portal syntheses, acquisition ""walls"", MoLT excavation, IC red-team"
+orphans_11,E53,C,8-GB-VRAM budget for a 35B-parameter MoE model (exact integer accounting)
+orphans_11,E54,B,Credits ledger; live 35B model released at 8 GB with measured perplexity
+orphans_11,E55,C,Orthogonal-triad safety gate and dyadic confidence interval stopping rule
+orphans_11,E56,C,"Quorum-sensing model and ""quorum quenching"" safety operators (analogy)"
+orphans_11,E57,C,HALO live runs: fail-closed canaries and their root causes
+orphans_11,E58,C,Kindelia excavation decision; codec SQNR certification; Meta-batch orders
+orphans_11,E59,C,Lean kernel proof of a cellular-automaton parity rule; portal wave summaries
+orphans_11,E60,C,Track 2B v5 packing receipt
+portals_unpursued_01,Group H — ,C,"H — Portals 1, 2, 3, 4, 5, 7, 8, 9, 10 (headings only, no body survived)"
+portals_unpursued_01,P6,C,— Pre-linguistic sensing protocol (internal process note)
+portals_unpursued_01,P11,B,— Möbius cross-ratio invariant for a compartment response
+portals_unpursued_01,P36,C,"— ""Nested simulation & boundary-typing calculus"" (Silq)"
+portals_unpursued_01,P49,B,— `hodge-computer/sextics` (Generalized Hodge Conjecture certificates)
+portals_unpursued_01,P58,C,— Blind spot of in-house detector CS-01 and a sliding-window replacement
+portals_unpursued_01,P63,C,— Mocked tests vs real hardware (in-house ml-os)
+portals_unpursued_01,P128,B,"— Simplicity Bias in Attention (Pari, Duggal, Hanashiro, Torroba-Hennigen, Agrawal, Kim, 2026 blog)"
+portals_unpursued_01,P129,A,"— Plato's Key (Cheng, Liu, Yau, Ré, Hazy Research blog, 2026-11-25)"
+portals_unpursued_01,P132,C,"— Chandrasekaran, ""An algebraic quantization of gravity from the null cone"", arXiv:2611.34924"
+portals_unpursued_01,P133,B,"— LLM hyper-heuristics for MIP (Rybin/AutoKernel blog; Rothberg/Gurobi blog, Nov 2026)"
+portals_unpursued_01,P134,A,"— `lsernau/grh-lean` (machine-generated Lean proof of GRH, 76k/300k lines)"
+portals_unpursued_01,P135,B,"— `stutxo/gaupenov-guyon-venier` (a Rickroll ""counterexample"") and sibling repos"
+portals_unpursued_01,P184,C,"— ""33 public PRs merged today"" (in-house)"
+portals_unpursued_01,P186,C,"— Multi-CLI ""adversarial council"" (in-house)"
+portals_unpursued_01,P196,C,— Audit of `HDF_CRITICAL_EXPONENT.pdf` (an RH-proof-style document)
+portals_unpursued_01,P200,A,— `vixhal-baraiya/local-hopf-problem` on S²×S² (Zenodo doi:10.5281/zenodo.24534220)
+portals_unpursued_01,P202,B,"— Recursive Collective Intelligence, arXiv:2611.32606 (`lixuan27/RCI-official`)"
+portals_unpursued_01,P203,B,"— RL rollout recovery, arXiv:2611.33102 (`JingwenGu/MaxRL_Data_Reuse`)"
+portals_unpursued_01,P204,C,"— GPU-BART, arXiv:2410.23244 (`bartz-org/bartz`)"
+portals_unpursued_01,P206,C,"— OmniAct, arXiv:2611.33158 (`worldio/omniact`)"
+portals_unpursued_01,P211,B,— Open-source PLC flow-control code excavation (13 repos)
+portals_unpursued_01,P218,C,— `Dr-Logvinovich/round-square`
+portals_unpursued_01,P220,B,"— Almost-linear SSSP, arXiv:2611.34911 (`igholami/sssp-lean`)"
+portals_unpursued_01,P236,C,— `dlouapre/looped-transformers` (HF Space)
+portals_unpursued_01,P238,C,— `LottoLottoLotto/endpointmaxxing` and related inference repos
+portals_unpursued_01,P241,B,— `jasontitus/loopedqwen` and HF `sliderforthewin/Looped-Qwen3.8-27B`
+portals_unpursued_01,P242,C,— `migtissera/Tess-4.5-26B-A3B`
+portals_unpursued_01,P243,C,— `alesha-pro/llm.asm`
+portals_unpursued_01,P244,C,— `FBR-ROM/FBR-RAM-Downloader`
+portals_unpursued_01,P245,C,— `trymirai/uzu` (exp/ane branch)
+portals_unpursued_01,P246,B,"— Integral DeltaNet, arXiv:2611.32063"
+portals_unpursued_01,P247,C,"— DetDLP, IACR ePrint 2026/3020"
+portals_unpursued_01,P249,C,— `akilansank.com/finite_response.pdf`
+portals_unpursued_01,P250,C,"— Zenodo 24620019 ""Aquarius"""
+portals_unpursued_01,P251,C,"— Zenodo 24417767 ""Winding and Mirrored"""
+portals_unpursued_01,P252,B,— `colony.technology` / speedrunpapi
+portals_unpursued_01,P253,C,"— Petersen snark, 4/3 LP gap, and the ""Erdős–Scooba"" number"
+portals_unpursued_01,P254,C,— `google-gemini/demolab`
+portals_unpursued_01,P255,C,— `kuraneko1/nvidia-idle-clock`
+portals_unpursued_01,P256,C,— Portfolio sweep of GitHub user `0thernes` (92 repos)
+portals_unpursued_01,P257,C,— Portfolio sweep of `KenWuqianghao` and HF `KenWu`
+portals_unpursued_01,P259,C,"— Google Research blog on residual connections (DCA, Block AttnRes, mHC)"
+portals_unpursued_01,P263,A,"— `burtenshaw/qwen-arc-loop` and TFLT, arXiv:2605.23872"
+portals_unpursued_01,P265,C,"— DeepCrossAttention, arXiv:2502.06785"
+portals_unpursued_01,P266,B,"— QuZO, arXiv:2502.12346 (`lloo099/QuZO`) and CAQ-ZO, arXiv:2605.10673"
+portals_unpursued_01,P267,C,"— QZO, arXiv:2505.13430 (`maifoundations/QZO`) and TerMeZO, arXiv:2609.33548"
+portals_unpursued_01,P268,A,"— AlphaEdit (`jianghoucheng/AlphaEdit`) and FisherEdit, arXiv:2610.25914"
+portals_unpursued_01,P269,C,"— AlphaSteer (`AlphaLab-USTC/AlphaSteer`), arXiv:2506.07022"
+portals_unpursued_01,P271,C,"— `google-deepmind/formal-conjectures`, arXiv:2605.13171"
+portals_unpursued_01,P272,C,— `teorth/erdosproblems` and `BruceLoveLee000/erdos-lean-proofs`
+portals_unpursued_01,P274,C,— OpenITI (classical Arabic text corpora)
+portals_unpursued_01,P275,C,— ISMI catalogue (Max Planck Institute for the History of Science)
+portals_unpursued_01,P283,C,"— SPECTRA, arXiv:2608.07915, and `FutureMLS-Lab/OSCAR`"
+portals_unpursued_01,P285,C,"— arXiv:2606.05608 (""The End of Software Engineering"") and `NousResearch/hermes-agent`"
+portals_unpursued_01,P286,C,— HF Space `werr-lab/fractal-neural-synthesis`
+portals_unpursued_01,P290,C,— TR-LDM (OpenReview 3Eutnnd6Hy) and `SamsungSAILMontreal/TinyRecursiveModels` (arXiv:2510.04871)
+portals_unpursued_01,P291,C,— `gokayfem/glsl-studies` and related repos
+portals_unpursued_01,P293,B,— `nathanael-fijalkow/ParityGamesInPtime` and `PierreOhl/parity_games_solving`
+portals_unpursued_01,P300,C,"— ""Active-pixel 2D silicon grid ↔ fluid hypersphere Sⁿ"" (internal, a PI idea)"
+portals_unpursued_01,P305,B,"— `horizon-ai-labs/agent-io-guards`, arXiv:2610.03448 and arXiv:2611.08834"
+portals_unpursued_01,P306,C,"— OpenResearch (`alphaXiv/OpenResearch`, arXiv:2603.21972, arXiv:2607.15524)"
+portals_unpursued_01,P307,C,— `0hq/mean` (minimal proof kernel) plus a C++ twin
+portals_unpursued_01,P314,B,"— `hexagonmath.org/2611.00175v1` (""The Hawking-Page Transition at Weak Coupling"", AI-generated, not peer-reviewed)"
+portals_unpursued_01,P317,A,"— `hexagonmath.org/2611.01389v1` and AxiomMath repos (`erh-totally-real`, `RamanujanPetersson`)"
+portals_unpursued_01,P325,C,"— `teorth` repos (`sendov`, `pfr`, `IEANTN`, `estimates`)"
+portals_unpursued_01,P326,C,"— `tsotchke` repos (`moonlab`, `eshkol`)"
+portals_unpursued_01,P327,C,— `facebookresearch/atlas-lean`
+portals_unpursued_01,P328,C,"— `openai/math`: asymptotic spectrum of tensors, plus siblings"
+portals_unpursued_01,P329,B,"— `aquariuslab/aquarius` (claimed ""Schur–Steklov π Galois descent"")"
+portals_unpursued_01,P330,C,"— Ifrim–Pineau–Tataru, arXiv:2611.36584 (3D gravity water waves)"
+portals_unpursued_01,P331,C,"— Hadwiger covering in three dimensions, arXiv:2611.32334"
+portals_unpursued_01,P332,C,— `cirg.org/statements/1/`
+portals_unpursued_01,P333,C,— `anthropics/formal-math` (lattices and siblings)
+portals_unpursued_01,P334,B,— `[private-repo]`
+portals_unpursued_01,P337,C,— `drost-ai/finetune-inkling-2-mini`
+portals_unpursued_01,P340,C,— Opinion-dynamics MARL blog (lukasseier.com)
+portals_unpursued_01,P341,C,— arXiv:2606.07487 (opinion dynamics with deep MARL)
+portals_unpursued_01,P342,B,— `flipbagels/OpiniMARL` bug bundle
+portals_unpursued_01,P343,C,"— Multi-Head LatentMoE, arXiv:2602.04870 (`kerner-lab/Sparse-GPT-Pretraining`)"
+portals_unpursued_01,P344,B,"— `rel-int/TRMP`, `discopy-next`, `CircularEP` (arXiv:2611.27610; TRMP arXiv:2610.18649)"
+portals_unpursued_01,P346,C,— `desert-ant-labs` micro-models
+portals_unpursued_01,P347,C,— Amazon Ergo open-weight MoE
+portals_unpursued_01,P349,C,— ScaleDown API (context compression)
+portals_unpursued_01,P350,C,— Quadrillion/Qualia research workspace
+portals_unpursued_01,P351,C,"— `blaiszik` mint suite (`mintfig`, `mintmatter`, `mintchip`)"
+portals_unpursued_01,P352,C,— `AxiomMath/LeanEval-solutions`
+portals_unpursued_01,P353,A,"— `0thernes/erdos-142-atlas` (r₃(N), progression-free sets)"
+portals_unpursued_01,P354,C,"— `Einsia/InsightPro`, arXiv:2611.40962"
+portals_unpursued_01,P355,C,— `astral-sh/ty` and `ruff` type checker
+portals_unpursued_01,P356,C,"— Platonic Representation Hypothesis, arXiv:2405.07987 (`minyoungg/platonic-rep`)"
+portals_unpursued_01,P357,C,"— MAD, arXiv:2403.17844 (`athms/mad-lab`)"
+portals_unpursued_01,P358,C,"— Zoology, arXiv:2312.04927 (`HazyResearch/zoology`)"
+portals_unpursued_01,P359,C,— `tobi/dgx-station-autoresearch` and `mattzcarey/everystate`
+portals_unpursued_01,P361,A,"— Michaud, Ray, Chaudhari, Shai, ""What does it take to find a feature manifold?"" (simplex.pub/character-counts)"
+portals_unpursued_01,P367,C,— Sakana HilbNets showcase (arXiv:2605.06395)
+portals_unpursued_01,P378,C,— `LuminaBench/solved-conjectures` (fourth-difference log-convexity)
+portals_unpursued_01,P380,C,— `kolinhuang0427/open-math-results` (OEIS A360949)
+portals_unpursued_01,P381,B,— `hodge-computer/statement` (Lean statement of the Hodge conjecture)
+portals_unpursued_01,P382,C,— `google-deepmind/superhuman`
+portals_unpursued_01,P383,C,"— Maruyama, ""Higher Realizability Toposes"", arXiv:2611.29832"
+portals_unpursued_01,P384,B,"— Balestriero & LeCun, ""Platonic Reasoning"", arXiv:2611.41696 (`galilai-group/platonic-reasoning`)"
+portals_unpursued_01,P386,B,"— Holtz, ""The Riemann Hypothesis for humans"", arXiv:2612.03144"
+portals_unpursued_01,P387,B,— `Tsotchke-Corporation/Selenite-Qwen3.8-27B-Facet` and `GeoRefine`
+portals_unpursued_01,P388,C,— `CassOnMars/rhoboat` (paper1.pdf on elliptic-curve and DLP arithmetic)
+portals_unpursued_01,P391,B,"— Saldanha, Marletto & Vedral, arXiv:2602.12266 (Phys. Rev. A 114, 062201)"
+portals_unpursued_01,Portals 40,C,402–407 — in-house history-of-science PR ecosystem (one heading)
+portals_unpursued_01,P410,B,"— `kolinhuang0427/open-math-results`, Cooper Conjecture 11.2 (arXiv:2302.00757, OEIS A284756)"
+portals_unpursued_01,P413,B,— `frnsco/constellation` and `frnsco/OptimizedLenses`
+portals_unpursued_01,P419,C,"— `mit-zardini-lab/leanncd`, arXiv:2612.04311 (""Grab, Drop, Glue"")"
+portals_unpursued_01,P420,B,— `Fortuna-laboratories/lemma`
+portals_unpursued_01,P422,B,"— MoLT (Mixture-of-Loops Transformer), arXiv:2611.34923 (`hustvl/MoLT`)"
+portals_unpursued_01,P423,C,"— Geng & Wang, ""Fermion–Monopole Scattering"", arXiv:2612.04487"
+portals_unpursued_01,P424,B,— `PriorLabs/autofit`
+portals_unpursued_01,P425,B,"— Surina, Foster, Kirsch, Hughes, ""Waiting for Gödel"", arXiv:2612.06167"
+portals_unpursued_01,P428,B,— `Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear`
+portals_unpursued_01,P429,B,"— Pyrfume and inverse psychophysics (olfaction, Morse-code and colour dissimilarity data)"
+portals_unpursued_01,P430,C,"— ""Four-kingdom bio-evolutionary geometry…"" (internal)"
+portals_unpursued_01,P431,A,"— Apollo Research, RL dynamics / trait selection decomposition (arXiv:2612.04323, `ApolloResearch/rl-dynamics`)"
+portals_unpursued_01,P432,B,— `luka0x12/Lyra` (326M model)
+portals_unpursued_01,P433,B,— `lluiseriksson` portfolio delta (370 repos)
+portals_unpursued_01,P441,B,— Atlantic-CC dataset (arXiv:2612.02061) and an Anthropic capability-pacing post (2026-12-04)
+portals_unpursued_01,P442,B,— Quorum-sensing-inhibition multi-agent safety (internal)
+portals_unpursued_01,Portals 44,B,"443–446 — DuoDiscover/Teamwork (arXiv:2610.17184), AI Mathematician (arXiv:2403.04571), BMS vs |Z₂| ordinal (MathOverflow 518288/518402, `apgoucher/z2_eq_bm4`)"
+portals_unpursued_01,P447,B,"— `kindelia/Kindelia` (C and Bend2 rewrite, no licence)"
+portals_unpursued_01,Portals 47,C,475–491 — operator-card merge batch (bookkeeping)
+unshipped_tracks_01,T01,B,Weft-Geosphere continual-learning fusion on RTX 3080 (S111)
+unshipped_tracks_01,T02,C,"HoloSphere v3 geometry scale-up (S114), no report"
+unshipped_tracks_01,T03,C,HostContentionSentinel: benchmark host-noise control (S128)
+unshipped_tracks_01,T04,A,1000-step LLM self-rewrite chains: semantic contraction and period-2 cycles (S129)
+unshipped_tracks_01,T05,A,"Rational Cayley activation steering: primary gate falsified, collateral-drift diagnostic (S131)"
+unshipped_tracks_01,T06,B,"Cayley tangent weight editing on SmolLM2-360M: first run, falsified (S132)"
+unshipped_tracks_01,T07,A,Cayley geodesic retraction with flow-null projection: confirmed after amendment (S132b)
+unshipped_tracks_01,T08,A,FNS adaptive boundary search falsified; procedural SU(2) seed evolution on A5/S3 words (S133/S134)
+unshipped_tracks_01,T09,B,Three-tier VRAM/RAM/NVMe Zipf roofline for big MoE on 8 GB GPU (S137)
+unshipped_tracks_01,T10,C,Log-free power comparator; 53-TET vs 12-TET for al-Farabi intervals (S138/S139)
+unshipped_tracks_01,T11,C,Four classical Arabic engines verified in exact rationals (S140)
+unshipped_tracks_01,T12,A,Inca khipu database: sum checksums confirmed; knot-direction parity refuted via Simpson's paradox (S142)
+unshipped_tracks_01,T13,C,"South Asian exact operators: Pingala, Panini, Madhava (S143)"
+unshipped_tracks_01,T14,C,"East Asia, Egypt and Maya exact operators (S144)"
+unshipped_tracks_01,T15,C,"Mediterranean and African exact operators: Antikythera, hydraulics, Sona, geomancy (S145)"
+unshipped_tracks_01,T16,C,"Epistemic RAG graph with anti-""lexical smuggling"" gate (S146)"
+unshipped_tracks_01,T17,C,Hyperspheric HUD and hysteresis thermal governor (S148)
+unshipped_tracks_01,T18,B,Cave-expedition audit theorems linked to historical operators (S149)
+unshipped_tracks_01,T19,C,65-minute passive open-room sensor run against historical operators (S151)
+unshipped_tracks_01,T20,C,"Biomimetic × historical structural ""isomorphisms"" (S153)"
+unshipped_tracks_01,T21,B,Exact-Q Farkas/Delsarte dual-certificate verifier benchmark (S154)
+unshipped_tracks_01,T22,B,CPU AVX-512 kernel for HoloSphere-V3 with DeltaNet/Woodbury equivalence (S155)
+unshipped_tracks_01,T23,B,Structured non-diagonal mixing before an FWHT output head (S156)
+unshipped_tracks_01,T24,A,Byte bias + two-stage Monarch mixer before FWHT head closes 92.6% of dense gap (S156b)
+unshipped_tracks_01,T25,B,HoloSphere-V4 end-to-end zero-table model across contexts 512-8192 (S157)
+unshipped_tracks_01,T26,C,SOP-gap recurrence matrix over 317 verification reports (S158)
+unshipped_tracks_01,T27,B,HoloSphere-V4 15M flagship training and export (S159)
+unshipped_tracks_01,T28,C,Velocity-engine pipeline forensics (S168b)
+unshipped_tracks_01,T29,B,Clean-EEG kill gate for sheaf/Schur operators on music surprisal (S169b)
+unshipped_tracks_01,T30,C,Gemma-4-E2B architecture audit and VRAM plan (S182)
+unshipped_tracks_01,T31,C,"Three-model ""functor"" and looped-model design (S182d)"
+unshipped_tracks_01,T32,B,SiliQwen flagship aborted; higher precision on first and last layers beats shipped anchor (S182e)
+unshipped_tracks_01,T33,C,Inkling-2-Mini architecture excavation and roofline plan (S183)
+unshipped_tracks_01,T34,C,Inkling-2-Mini local fusion and quantisation plan (S183b)
+unshipped_tracks_01,T35,A,Claim-to-witness blind spot shared by 11 AI verifier families (S20d)
+unshipped_tracks_01,T36,C,"SilQing 2.1 compact verifier (S242), no report"
+unshipped_tracks_01,T37,B,Exact rolling-shutter aliasing lattice: obstructions and a numerical slip (S252)
+unshipped_tracks_01,T38,B,Qwen3.5-9B scale-up deferred; 4 bpw anchor does not fit 7.2 GiB with BF16 embeddings (S253)
+unshipped_tracks_01,T39,C,Six CPU micro-models for swarm coordination (S254)
+unshipped_tracks_01,T40,B,"p-Laplacian (""turbulent"") MoE routing and Physarum pruning (S257)"
+unshipped_tracks_01,T41,B,Tile-boundary back-pressure MoE on CPU silicon (S258)

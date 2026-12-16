@@ -1,0 +1,402 @@
+portal_from,portal_to,class,headed_by_external_source,self_labelled_N0,board_mentions,formula_count,chars,title
+1,1,audit_or_exp_only,0,0,76,2,344,Portal 1 — Sharp Projected Novel-Subspace Rank Envelope ($R_{\mathrm{opt}}^\perp$) & Higher-Moment Spectral Witnesses
+2,2,written_only,0,0,24,1,249,Portal 2 — Zero-Log Null-Equivalence Operator for Discrete Scale Invariance & Complex Dimensions
+3,3,written_only,0,0,20,1,304,"Portal 3 — Unifying `fractals/witness-map` (`SEAM-09`) with Conservation of Separation, Modular Flow & Exact Quantum-Zeno Schur Protection"
+4,4,written_only,0,0,7,1,333,"Portal 4 — Sympathetic Epistemic Capture, Sheaf Obstruction & Active Multi-Basis Tomography as the Structural Cure for The Latch & Contextual Compute"
+5,5,written_only,0,0,14,2,204,Portal 5 — Stepanov Path-Quadric Positivity ($qN = M^k + R$) & Exact DFT Transfer Collapse
+6,6,written_only,0,0,0,6,1164,"Portal 6 — Pre-Linguistic Sensing Protocol for the Swarm (Session 1 Pairs 12–18, 22, 33)"
+7,7,written_only,0,0,4,2,335,Portal 7 — Live Loop-Back (`#37`): The $\beta$-Deformed Maslov–Doob Semiring Homotopy Unifying Linear Lumpability & Tropical Quotient Commutation
+8,8,written_only,0,0,3,2,305,Portal 8 — Live Loop-Back (`#37`): Non-Euclidean Bregman / KL Generalization of the Two-Loop Omitted-Variable Phase Boundary (`SEAM-07`)
+9,9,written_only,0,0,13,3,367,"Portal 9 — Live Loop-Back (`#41`): Split-Clifford Hodge Structure of $C_4^{\mathrm{nilp}}$, Empirical Refutation of Sabra Period-3, & The $F_8 \to E_8"
+10,10,audit_or_exp_only,0,0,15,1,361,"Portal 10 — Live Loop-Back (`#43–#45`): Four-Way Exact Schur-Complement / Fiber-Elimination Unification Across `gravity`, `incentre-lattices`, `spectr"
+11,11,audit_or_exp_only,0,0,15,15,1305,Portal 11 — Exact Zero-Float Möbius Cross-Ratio Observer-Quotient Invariant for `project-asma`
+12,12,track,0,0,1,12,2043,"Portal 12 — Pure-$\mathbb{Z}/\mathbb{Q}$ Point-Charge Maxwell Frontier & Law-4 Prior-Art Re-Entry (`Track S20a`, `Track S21d`, `Track S21g`, `Track S2"
+13,13,track,0,0,0,3,1471,"Portal 13 — Escher Conformal/Dual/Frobenius Triad & Universal Zone-B Trust-Boundary Ratchet (`Track S21a`, `S21b`, `S21c`, `S21e`, `S21f`)"
+14,14,track,0,0,9,20,1512,"Portal 14 — Perfect Numbers Exact-Operator Triad (`Track S22a`, `Track S22b`, `Track S22c`)"
+15,15,track,0,0,0,30,2388,Portal 15 — Seven-Theme Exact Operator Graph: Helicity / CK Force-Free / Knotted Flux Tubes / Jones–Chern–Simons / Poincaré Disk / Divisor-$\sigma_k$ 
+16,16,track,0,0,4,52,3777,Portal 16 — Subrahmanyan Chandrasekhar: Five-Pillar Exact-Operator Quintet (`Track S24`)
+17,17,track,0,1,2,27,2171,"Portal 17 — Catalan–Dickson Conjecture vs. Guy–Selfridge Heuristic: Parity-Lock Portal, Driver Markov Transfer Operator & Untouchable Obstructions (`T"
+18,18,track,0,0,2,41,2450,Portal 18 — Sylvester–Servais–Norton Prime-Factor Abundance Wall & Zero-Exception Odd-Prime Zsigmondy Obstruction (`Track S22b` / `Track S25b`)
+19,19,track,0,0,2,33,3052,"Portal 19 — Convergent Reciprocals, Abundancy Spectrum, Entropic Deficit, Pseudorandomness & Pomerance's Divisor Heuristic (`Track S22b` / `Track S25`"
+20,20,track,0,0,2,42,2689,Portal 20 — Harmonic Duality ($H(n)\cdot I(n) = \tau(n)$) & Ore's Conjecture (1948) (`Track S22b` / `Track S25`)
+21,21,track,0,0,2,36,2332,"Portal 21 — Cyclotomic Webs, Kirchhoff Valuation Conservation & Universal 2-Step $\Phi_\ell$-Attractor Cascade (`Track S22b` / `Track S25`)"
+22,22,track,1,0,6,48,4130,"Portal 22 — `arXiv:2611.24778v1` (Balestriero, LeCun, Varaku, Nov 2026): *Counterfactual World Models* — Gauge-Stabilizer Anisotropy & Exact 2-Step Ra"
+23,23,track,1,0,13,12,3999,Portal 23 — AlphaXiv MCP Live Portal (`https://api.alphaxiv.org/mcp/v1`) & Asymptotic Expansion / Borel–Écalle Resurgence / Quantum Modularity Bridge 
+24,24,track,0,0,8,78,7682,Portal 24 — The Alcubierre Drive & Exact-$\mathbb{Q}$ ADM / S-Lemma (`⦺`) / Hawking–Ellis / Horizon / Physical-Shell Tomography (`Track S28` Frontier)
+25,25,track,0,0,6,41,5603,Portal 25 — Terence Tao: Live 2025–2026 Frontier & Exact-$\mathbb{Q}$ Five-Pillar Synthesis (`Track S29` Candidate)
+26,26,track,0,0,5,16,6261,"Portal 26 — Live M1 Max `Moissanite-Labs/siliquant` Gemma 3 (`270M`, `1B`, `4B`) Ball-Sweep Tomography, Rate-Distortion Convexity & `E8`/`H8` Anisotro"
+27,27,track,0,0,2,2,4390,"Portal 27 — `2611.society-ai-scientists` (*A Society of AI Scientists*, Ahmad et al., alphaXiv/OpenResearch, Nov 21, 2026) -> Aletheia v2.2 Evolution "
+28,28,track,0,0,0,3,3525,"Portal 28 — `2611.weight-space-misfolding` (*Weight space misfolding*, von Csefalvay et al., HCLTech Robotics Intelligence CoE, Nov 2026) -> `siliquan"
+29,29,track,0,0,0,5,2897,Portal 29 — `Moissanite-Labs/siliquant#60 & #61` (*TPU Analytical Spectral / Static WCET / Numerical Overflow Bounds & `O(1)` Branchless Vector-LUT Ar
+30,30,track,0,0,4,45,4701,"Portal 30 — Leonardo da Vinci Live 2023–2026 Exact-Operator Quintet (*Codex Arundel*, *Codex Leicester*, *Codex Atlanticus*, *MS M / Trattato*, *De Lu"
+31,31,track,1,0,3,31,4219,"Portal 31 — Compression–Intelligence Two-Part MDL (`greene.sh/compression-and-intelligence/`, July/Sept 2026 + `arXiv:2607.11883` *Requential Coding*)"
+32,32,track,0,0,4,46,5226,Portal 32 — The 550-Year Geometric–Algorithmic Operator Lineage (*Paolo Uccello $\to$ Piero della Francesca $\to$ Albrecht Dürer $\to$ Piet Mondrian $
+33,33,track,0,0,4,27,3114,"Portal 33 — Aperiodic Quasicrystals, Alternating Knotwork & Conformal Codebooks (*Girih $\cdot$ Book of Kells $\cdot$ Victor Vasarely*)"
+34,34,track,0,0,7,37,6030,"Portal 34 — Entropy as Dual-Scale Smoothing & Equilibrium Restoration (*JKO Wasserstein Gradient Flow, Coffee-and-Cream Complexity, Arnold Cat-Map Mix"
+35,35,track,0,0,9,39,5166,Portal 35 — Higher-Dimensional Continuum Bounce & Imperceptible-Dimension Gravity as Dark Matter (Law-2b Transformational Steelman of Portal 34!)
+36,36,written_only,0,0,6,10,2695,Portal 36 — Nested Simulation & Boundary-Typing Calculus (`Level 0` Continuum $\to$ `Level 1` Simulated `!T` Determinism $\to$ `Level 2` `silq-lang/si
+37,37,track,0,0,7,47,4032,"Portal 37 — Wolfgang Amadeus Mozart & $n$-th Order Differences Within (Frobenius $\Delta^p \equiv S^p - I \pmod p$, Nyquist-Third Spectral Prism, Ducc"
+38,38,track,0,0,8,34,2774,Portal 38 — Exact-Operator Bridge: Mozart $n$-th Order Patterns $\to$ Perfect Numbers & $\mathbb{F}_2[x]$ Perfect Polynomial Proofs
+39,43,track,0,0,5,14,6496,Portals 39–43 — Live Nov 2026 Frontier Cluster: `gbench` · `professorpalmer` (`hard-proof`/`kintsugi`/`Puppetmaster`) · `ShinMegamiBoson` (`lookatmyqu
+44,44,track,0,0,4,47,4734,Portal 44 — Planetary Fluid Dynamics & Plate Tectonics as Neural Network Linear Regions
+45,45,track,0,0,1,33,3903,"Portal 45 — $\mathbf{P} \stackrel{?}{=} \mathbf{NP}$: Steelman Collapse Mechanisms, 3 Proof Barriers, Sign-Cancellation Chasm & Shared SOS/Praxis Rank"
+46,46,track,0,0,3,45,5102,"Portal 46 — Planetary-Scale Recursive Manufacturing, Energy-Hierarchy Obstructions & Closed-Loop Industrial Closure (`optifab` / `weft` Physical Analo"
+47,47,track,0,0,3,0,1670,"Portal 47 — `AtomicBot-ai/atomic-engine` (`codex/expert-weight-source`) & 25-Repo Apple-Silicon Local-AI Ecosystem (`Inkling 2 Mini`, `DSpark`, `DFlas"
+48,48,track,1,0,0,0,1054,"Portal 48 — `arXiv:2611.21003v1`: *K2-Horizon: A Frontier Fleet of Open Source Language Models* (LLM360 / K2 Team, Eric P. Xing et al., Nov 16 2026)"
+49,49,written_only,0,0,3,1,1035,"Portal 49 — `hodge.computer` (`hodge-computer/sextics`, Case `symmetric-sextic-residual` — Open Lean 4 Autoresearch on the Generalized Hodge Conjectur"
+50,50,track,0,0,0,0,1008,Portal 50 — `pequalnp.com` (`brilliant-hq/pequalnp-proofs` — Live Crowdsourced Lean 4 AI Agent Fleet Attacking `P vs NP`)
+51,51,track,1,0,0,0,1916,"Portal 51 — Google DeepMind `formal-quantum-computation` (`arXiv:2611.09822v3`, Nov 16 2026 — *Discovering Formally Verified Quantum Programs with AI*"
+52,52,track,0,0,8,14,2830,"Portal 52 — Extended Hamming Construction-A Lattices ($A_{16}$ / $A_{32}$), Negative Data-Free Column-Proxy Check, & Inkling-2-Mini Looped-MoE Ball Qu"
+53,53,track,0,0,21,15,2552,"Portal 53 — Extended Hamming Construction-A ($A_{16}$/$A_{32}$, `Track S47`) $\times$ `O(1)` 2-Stage Residual Flat-LUT & `Block-H2` `INT8` MXU (`Track"
+54,54,track,0,0,7,5,1991,Portal 54 — `silq-lang/silq` Boundary-Typing & Landauer Calculus (`Track S38`) $\times$ DeepMind `CS-21` Classical-Control Offloading Costing (`Track 
+55,55,track,0,0,2,15,2109,Portal 55 — $S^2$ Discrete Hodge / Viscoplastic ReLU Wall Advection (`Track S43`) $\times$ `MemT-1.0-Pro` `GDN-2` Channel-2B Latent-Memory Poisoning (
+56,56,track,0,0,6,9,2045,Portal 56 — Planetary Schur `⧄` EUV-Vitamin Closure Lock (`Track S46`) $\times$ Off-Brane Dark-Mode Schur `⧅` (`Track S37`) $\times$ Recursive Fabrica
+57,57,track,0,0,7,10,2305,Portal 57 — `Praxis` Rank-Gap SOS & Pólya Chasm (`Track S41`) $\times$ `hodge.computer` / `pequalnp.com` Modular Lean 4 Certificate Compression (`Trac
+58,58,written_only,0,0,3,31,3019,Portal 58 — Empirical `aletheia/diagnose.py` `CS-01` Asymptotic Blind-Spot Theorem & New Detectors `CS-22` / `CS-23` (Continual Toroidal-Poloidal Flow
+59,59,track,0,0,6,11,4409,"Portal 59 — Gemma 3 12B `P5` WikiText Falsification (`53.74%`), Full `HBG128` vs. `EBG128` Inversion, & `E4B`/`Inkling-2-Mini` `.in_sum2` Unread-Matri"
+60,60,track,0,0,2,7,3687,Portal 60 — Tri-Continent 4-Family Tomography (`Mistral Large 4` + `GLM 5.3` + `DeepSeek v4.1 Flash` + `Neon`) & Dedicated CUDA (`RTX 3080`) + Live Le
+61,61,track,0,0,2,4,2083,"Portal 61 — Live Ampere `sm_86` Silicon Closure (`Track S49`, RTX 3080 `8 GiB` GDDR6, `110W` AC)"
+62,62,track,0,0,2,12,2185,Portal 62 — Live Kernel-Checked Lean `4.36.0` Convergence (`Track S48` — Closing the `CS-07` `uncompiled_source` Gap)
+63,63,written_only,0,0,7,1,2260,Portal 63 — Real-Hardware vs. Mocked-Test Gap (`Moissanite-Labs/ml-os` on `UX582HS`) & Candidate Detector `CS-24` (*Mock-Anchor Silicon Divergence*)
+64,64,track,0,0,3,8,4664,"Portal 64 — Live Real-Weight Opposite-Sign `E_8` vs. `A_16` Hadamard Law (`672.4M` Weights, `Track S49b`) $\times$ Bare-Metal `sm_86` PTX/SASS (`648.6"
+65,65,track,0,0,2,18,4422,"Portal 65 — Unified Formal-Verification Closure (`Track S48`, `S50`, `S51`, `S54`, `S55`) & Parallel `/dev/shm` Verification (`Track S52`)"
+66,66,track,0,0,2,20,4745,"Portal 66 — Beyond-Language Physical Sensor Tomography on Living Silicon (`Track S53` Phases 1 & 2: Pre/Post-RAPL `⧅` Ablation, SI-2019 Landauer Erasu"
+67,67,track,0,0,4,51,4025,Portal 67 — Exact Algebraic Origin of the Opposite-Sign `E_8` vs. `A_16` Hadamard Law (`Track S59` Rational $O_{16}(\mathbb{Q})$ Codeword Alignment vs
+68,68,track,0,0,1,4,3948,"Portal 68 — Live-Compiler Lean `4.36.0` Static-Trust Escapes (`AL-LG-R5-01..02`), Wave-3 Kernel Proof Scaling (`75` Theorems), & Self-Immune CI Mutati"
+69,69,track,0,0,4,18,5427,Portal 69 — Calculational-Experimental Epistemic Recursion (`CEER`: `S61`/`S62`/`S62b`/`S62c`) $\times$ `1.5B -> 3B` `A16_BlockH2` Scale Phase Transit
+70,70,track,0,0,3,7,6975,Portal 70 — `Moissanite-Labs/siliquant#85` (`49283ff4`) 50-File Real-Weight Hamming-Lattice Motherlode $\times$ `Track S61` Live `intel-rapl` Landauer
+71,71,track,0,0,4,12,8047,Portal 71 — Closed-Loop `CEER` Wave 3 Completion (`S62`/`S62b`/`S62c`: `70` New Live `Lean 4.36.0` Theorems) $\times$ `Qwen2.5-3B` Re-Entrant Scale Os
+72,72,track,0,0,5,9,6747,Portal 72 — CEER Cycle 2 `4.757B`-Weight `A16_BlockH4` & Re-Entrant Oscillation Proof (`Track S67` $\to$ `Track S68`) $\times$ `+8` Clean-Room Verifie
+73,73,track,0,0,3,4,6258,Portal 73 — CEER Cycle 3 Cross-Layer Non-Additivity Obstruction & `592.31 Gw/s` `0 B`-Spill `sm_86` PTX `BlockH4` (`Track S68`) $\times$ Live `Lean 4.
+74,74,track,0,0,4,8,5134,"Portal 74 — Two-Way `64 B` Competing-Potential Proximity Horizon Unlock (`Track S71`, `16.973×` / `6.982×` `AVX-512` VNNI `146.892 Gw/s`) $\times$ `CE"
+75,75,track,0,0,5,10,5516,"Portal 75 — CEER Cycle 4 *Group-Ball Hessian Budget-Transfer Cannibalization* & `606.20 Gw/s` Coherent Cross-Layer Cure (`Track S69`, `siliquant#93`) "
+76,76,track,0,0,4,11,4808,"Portal 76 — CEER Cycle 5 Landmark Live Validation Shattering `BlockH2` `3/3` (`Track S72`, `siliquant#95`, `WikiKL 0.023154` / `PyKL 0.019520`) $\time"
+77,77,track,1,0,21,36,5935,"Portal 77 — Zero-Gradient Compilation of Exact Circuits into Pretrained LLMs (`arXiv:2611.26450v1`, Tanmay Sah) $\times$ Mellin-GLU Scale Invariance &"
+78,78,track,0,0,17,14,4742,"Portal 78 — AI-Discovered Formal Proof of `VP ≠ VNP` Over Every Field (`anthropics/formal-math/vp-vnp`, Lean `4.33.1` + `nanoda`) $\times$ Formal-Veri"
+79,79,track,1,0,10,45,4007,"Portal 79 — Circular Predictive Coding Theory (`arXiv:2611.27610`, Salvatori & Forasassi) $\times$ Loop-Schur Return Map, DEQ Equivalence, & Finite-Sw"
+80,80,track,0,0,1,11,2884,"Portal 80 — `rel-int/CircularEP` Empirical Benchmarks (Vision `DualCPCN`, Sudoku-Hard `98.2%–99.3%`, Circular Causal LM) & Live Trained Weights (`Trac"
+81,81,track,0,0,2,7,4250,Portal 81 — `emeraldant/WSP-Gym` (`weightgym`): Weight-Space Repair `CS-08` Compute-Budget Wall & `Qwen3.5-0.8B` `MATH-500` `CS-15`/`CS-18` Random-Edi
+82,82,track,0,0,6,40,6040,"Portal 82 — Engram (Nov 24, 2026), *""Predicting LoRA size for any dataset""* (`engram.com/blog/lora-size`) $\times$ Marchenko–Pastur Wishart Capacity, "
+83,83,track,0,0,3,13,4355,"Portal 83 — Microsoft AI `Rocket` Asynchronous RL Infrastructure (`3T` `MAI Base 2`, Nov 23, 2026) $\times$ Sampler–Learner Bitwise Parity, Staleness–"
+84,84,track,0,0,3,24,2607,Portal 84 — `SqueezeAILab/2DSD` & `hf/minseo25/2dsd`: Two-Dimensional Speculative Decoding for Looped Language Models (`7.6×` Greedy / `5.5×` Sampling
+85,85,track,0,0,1,12,3436,"Portal 85 — `SqueezeAILab` Full Optimization Foundry (`SqueezeLLM`, `KVQuant`, `MultipoleAttention`, `CDLM`, `LLMCompiler`, `QuantSpec`, `reward-under"
+86,86,track,0,0,2,7,2451,"Portal 86 — `sous-labs/songe` (★631, Apache 2.0): Idle-Compute Local Self-Training Engine (`Quick Dream` + `Deep Dream` On-Policy Distillation) $\time"
+87,87,track,0,0,1,9,3104,"Portal 87 — `unslothai` Kernel Stack (`unsloth` ★80.2k, `cut-cross-entropy`, `hyperlearn`) & `Inkling 2 Mini` (`26.4B` Looped MoE, `1M` Context) Fine-"
+88,88,track,1,0,4,13,5871,Portal 88 — Protein Design & Folding Trilogy: OpenAI `GPT-6` Intrinsic Protein Design + `MotifBench` (`arXiv:2502.12479v2`) + `biohub/esmfold_v1` $\ti
+89,89,track,0,0,4,79,9945,Portal 89 — Portal-78 (`vp-vnp`) 6-Mechanism Cross-Field Operator Propagation Blueprint (`Track S75-MECHANISM` `#2262` $\to$ `Track S82` Pre-Spec)
+90,90,track,0,0,2,17,8333,"Portal 90 — Wave-4/4B Convergence: `301/301` Live Kernel-Checked `Lean 4.36.0` Theorems on GitHub, Live Public Hugging Face Wave 1A Releases, `15`-Cla"
+91,91,track,0,0,2,38,5731,"Portal 91 — All-to-All Complete-Graph Interweaving Epistemic Mesh ($K_8$: Schur-Pushforward Compounding `⧄`, `56`-Triangle Holonomy `⦷`, `vp-vnp` `Pro"
+92,92,track,0,0,3,24,5596,"Portal 92 — Wave-4/4B & `vp-vnp` Propagation Public Shipment Convergence (`383/383` Live `Lean 4.36.0` Theorems, `6/6` Live Public HF Models, `alethei"
+93,93,track,0,0,3,2,2683,Portal 93 — `401/401` Live Kernel-Checked `Lean 4.36.0` Theorems (`Foundation-0/aletheia#74` `Track S83` $K_8$ Mesh) & `10/10` Live Public Hugging Fac
+94,94,track,0,0,5,94,12550,"Portal 94 — Wave-5 Higher-Order Interlocking Epistemic Convergence ($K_{16}$, Orders 1–4) & Six Structural Mesh Transformations ($T_1 \dots T_6$) — La"
+95,95,track,0,0,4,43,9430,"Portal 95 — Mega-Portal `hozifa1/islamic-scientific-heritage` (`sha 4698695f...`, `2,694` Files / `23.43 GiB` / `51` Scientific Trios) $\to$ `Tracks S"
+96,96,track,0,0,4,20,5806,"Portal 96 — Raw Pure-Arabic Zero-English-Loss Super-Exponential Collapse ($r^{\binom{k+1}{2}}$, `Foundation-0/bayt-al-hikma` `N0` Prior Art $\to$ `Tra"
+97,97,track,0,0,2,28,3630,"Portal 97 — OpenAI Nov 24, 2026 $\omega_F = 9/4$ & Euclidean Asymptotic Spectrum (`openai/math`) $\times$ `pequalnp.com/papers/note-1` (`open-goat/peq"
+98,98,track,0,0,7,11,2783,"Portal 98 — Privileged Neuron Basis & Zero-Training Weight Reflection (Anthropic Nov 23, 2026 Parts 1–2 + `stdlogits/neuron-lens` & `neuron-reflection"
+99,99,track,0,0,6,4,2084,"Portal 99 — Ternary `Bonsai 2.5 27B` (`PrismML`, `1.76 bpw` / `5.93 GB`) & `magnitudedev/magnitude` (`GPU + RAM + SSD` Streaming Engine, ★8,276) $\tim"
+100,100,track,0,0,3,15,5694,"Portal 100 — Crossing `100` Portals: Offline Sleep-Time Recurrence Trilogy (`2504.13171`, `2605.26099`, `2611` KV-Refinement Sleep) + Thinking Machine"
+101,101,track,0,0,2,1,2457,"Portal 101 — Micro-Specialist Extraction, PII Redaction, & Text-to-Graph Foundry (`Desert-Ant-Labs`, `NuMind`, `urchade`, `knowledgator`, `TinyModels`"
+102,102,track,0,0,2,1,2752,"Portal 102 — Small Concise Formal-Verification & Lean 4 Prover Ecosystem (`lean-dojo`, `hanwenzhu/nanocomparator`, `2506.07477v2`, `2510.23637v2`, `Py"
+103,103,track,0,0,2,20,4386,"Portal 103 — `Track S84` `AUDIT-184R2 VERIFIED` ($K_{16}$ Orders 1–4), `Track S85` Frozen ($T_1 \dots T_6$ & Braess Unmasking Paradox), & `Track S95` "
+104,104,track,0,0,4,27,9423,"Portal 104 — Beyond-LoRA Epistemic-Native Tooling, `Inkling-2-Mini` (`inkling2_loop`), & Recursive Weight-Space Editing Hill-Climb (`Tracks S95–S97`) "
+105,105,track,0,0,4,5,8781,Portal 105 — Four-Organization Full-Stack Convergence (`Moissanite-Labs` × `siliconcordat` × `proven-commons` × `Bend 2`) & Unmerged-Branch Deep Excav
+106,106,track,0,0,7,9,8772,"Portal 106 — Whole-Brain *Drosophila* MaleCNS v1.0 Connectome (`166,700` Neurons / `25.58M` Directed Edges / `124.18M` Synapses), `Foundation-0/exopla"
+107,107,track,0,0,9,7,9295,"Portal 107 — Pre-Compaction Checkpoint & Post-Compaction Addendum (`#2487–#2505`): `474/474` Live `Lean 4.36.0` Thms (`math0#48`), `aletheia#69` Merge"
+108,108,track,0,0,5,28,12408,Portal 108 — 7-Family Multi-Continent Council Activation (`SOP-11`) & Cross-Family Breakthrough Wave (`#2506–#2538`): Kronecker Factored Embeddings (`
+109,109,track,0,0,3,20,9396,"Portal 109 — 5-Org Production PR Wave, 12-Family Multi-CLI Council (`@council-router`), MaleCNS Pfaffian Skew-Schur Invariant, & `4,002`-File Rule-8 C"
+110,110,track,0,0,4,66,12516,"Portal 110 — 13-PR Live Shipment Surge (`590/590` Live `Lean 4.36.0` Thms + `optifab#21` `6/6` Kernels + `loom#11` Merged), Dual Chow Matroid Portal ("
+111,111,track,0,0,7,37,10537,"Portal 111 — Sphere/Hypersphere/Denominator-$\pi$ `EQ(S^{d-1})` & Physical-Force Operators (`siliquant`), `642/642` Live `Lean 4.36.0` Thms (`12` Ship"
+112,112,track,0,0,2,32,11144,"Portal 112 — `734/734` Live `Lean 4.36.0` Thms (`aletheia#88–#92`, `#34` R13b, `optifab#22`, `spliceware#6` Merged), `SOP-12` Automatic Zero-Drop Prer"
+113,113,track,0,0,4,63,10648,"Portal 113 — `846/846` Live `Lean 4.36.0` Thms (`aletheia#93–#97`), All 11/11 `grk-proof` Review Closures Pushed, 3-Family Pre-GPU Mathematical Obstru"
+114,114,track,0,0,4,55,13038,"Portal 114 — `884/884` Live `Lean 4.36.0` Thms (`aletheia#98`), Standalone `Moissanite-Labs/silikernels` (`SOP-14`), `14/14` Public HF Repos (`SOP-13`"
+115,115,track,0,0,3,14,11988,"Portal 115 — `Track S106` Phase 3 (`H6c` Native Hopf-$S^3$ Micro-LM `CONFIRMED` `-11.5% BPB` & `W10-OBS-27` Sinkhorn Gauge Annihilation), Dual-Verifie"
+116,116,track,0,0,4,14,9076,"Portal 116 — `918/918` Live `Lean 4.36.0` Thms (`aletheia#103` `Track S112`) & `Track S106` Phases 2–3 Live (`aletheia#102`), Dual-Verified `Track S11"
+117,117,track,0,0,4,20,9445,"Portal 117 — Live `aletheia#104` (`Track S113` `15/15` CI GREEN) & `#103` (`918/918` Lean `4.36.0` `10/10` Self-Verification GREEN), Complete `Track S"
+118,118,track,0,0,2,13,7246,"Portal 118 — `Project HoloSphere` (`Track S114`) `H14a` Live Ampere `sm_86` Silicon Breakthrough (`0.6765×` `RoPE-2D-nGPT` Wall-Clock, `5.83×` vs. Eag"
+119,119,track,0,0,2,50,6128,"Portal 119 — 5-Stream Cross-Org `SOP-9/10` Full-Branch & Open-PR Excavation (`EXP-Q22a..d` Public Across `Foundation-0`, `Proven-Commons`, `Moissanite"
+120,120,track,0,0,4,10,8293,"Portal 120 — `Moissanite-Labs/silikernels#2` (""Holosphere"" `@[account]`) $\to$ Persistent Cooperative `sm_86` Megakernel VM & `~1.4 MiB` On-Chip L2/SR"
+121,121,track,0,0,2,27,9672,Portal 121 — `Track S114` `H14b = CONFIRMED` (`51/51` RTX 3080 Zone-B Runs: SFU-Free `CayleySU2` `-11.31%` Eq-WC `T=2048` & `Stage1a-Cayley2x2` `-10.8
+122,122,track,0,0,4,44,13166,Portal 122 — Flagship `Moissanite-Labs/holosphere` Launched LIVE Public (`main @ 538a3fcbf3ce` + `PR #1 @ 7dc3508836ac` `5/5` CI GREEN $\to$ `954/954`
+123,123,track,0,0,3,16,7793,"Portal 123 — Live Public `Moissanite-Labs/silisense` (`b549354396a8`, `5/5` CI GREEN + `SOP-15` `Issue #1`) & `[account]/holosphere-v2-cayleysu2-15m` ("
+124,124,track,0,0,6,35,10108,"Portal 124 — `10` PRs Merged Upstream Today (`holosphere#1`, `silikernels#3`, `aletheia#93/#97/#100/#102/#103/#105/#106/#111` + `#104` `15/15` CI GREE"
+125,125,track,0,0,3,8,5713,"Portal 125 — Live RTX 3080 `W10-OBS-61` `148,382 tok/s` (`2.41×` Choice B, `-55.5%` Energy) & `20.51 µs` CellOp / `21.52 µs` `v3_d512` E2E (`7655e610."
+126,126,track,0,0,4,3,4221,"Portal 126 — Flagship `Moissanite-Labs/holosphere#3` (`6f75548d9e7e`, `5/5` CI GREEN, `51/51` `Lean 4.36.0` $\to$ `969/969` Live on GitHub!, `40/40` `"
+127,127,track,1,0,4,21,6489,"Portal 127 — `LoopCD: Decoding Looped Transformers Better for (Almost) Free` (`arXiv:2610.02185v1`, Apple Oct 2026) + Wave-10T Flagship Culmination (`"
+128,128,audit_or_exp_only,0,0,0,19,2652,"Portal 128 — `Simplicity Bias in Attention` (`jyopari.github.io/posts/attn-simplicity`, Jyo Pari, Yoon Kim, Pulkit Agrawal et al., MIT 2026) (`EXP-Q25"
+129,129,audit_or_exp_only,0,0,3,8,2734,"Portal 129 — `Plato's Key` (`hazyresearch.stanford.edu/blog/2026-11-25-platos-key`, Vivien Cheng, Jerry Liu, Morris Yau, & Chris Ré, Hazy Research Nov"
+130,130,track,0,0,0,28,3625,"Portal 130 — Canonical Five-PDE Continuum Operator Quintet (`04_five_pde_physics_quote.txt`: Heat, d'Alembert Wave, Maxwell Dipole, Inviscid Navier–St"
+131,131,track,0,0,0,12,2951,"Portal 131 — `Recursive Self-Improvement at 4B via Self-Play Weight Editing` (`lookatmyquant.com/self-editing/`, Shin Megami Boson Nov 2026) (`EXP-Q25"
+132,132,written_only,1,0,1,24,3170,"Portal 132 — `An Algebraic Quantization of Gravity from the Null Cone` (`arXiv:2611.34924v1 [hep-th]`, Venkatesa Chandrasekaran, Stanford Nov 23/25, 2"
+133,133,audit_or_exp_only,0,0,1,1,3074,"Portal 133 — LLM-Guided Mathematical Optimization & Solver Hyper-Heuristics (`07_rybin_astra_opt.txt` AutoKernel Nov 23, 2026 + `08_gurobi_llm_mip.txt"
+134,134,audit_or_exp_only,0,0,1,0,2009,"Portal 134 — `lsernau/grh-lean` (`main @ 72fead102f`, Unreviewed `76k` / `300k`-Line Lean 4.35.0 + Mathlib `56a00585` GRH Artifact) (`EXP-Q25e`, Poloi"
+135,135,audit_or_exp_only,0,0,0,0,3622,"Portal 135 — `stutxo/gaupenov-guyon-venier` (`main @ cea3ae285e`, Verified Lean 4.19.0 Vacuous-Orbit Rickroll Prank `dQw4w9WgXcQ`) & `SOP-10` Genuine "
+136,136,track,0,0,1,71,8256,"Portal 136 — Law-1 Active Re-Entry of `Portal x/π` (`ce35640d...`) Over Wave-11 & `Tracks S111–S122` (`PREREG-W11-XPI-NETWORK` `7c32bb0e...`, `EXP-Q26"
+137,137,track,0,0,2,17,8690,Portal 137 — `@[account]` `Moissanite-Labs/silikernels#2#issuecomment-7184268363` `HoloSphere-V3` / `50M` Upgrades (`PREREG-ORDA-V3-UPGRADES` `6cf193e
+138,141,track,0,0,4,47,11980,"Portals 138–141 — Wave-12 Frontier Synthesis (`PREREG-W12` `08ce3b2a...`, `EXP-Q28a..d`), Live Public HF `[account]/holosphere-v3-unified-sm86-15m @ c0"
+142,146,track,0,0,4,39,13155,"Portals 142–146 — Wave-13 Frontier Synthesis (`PREREG-W13` `a3db34db...`, `EXP-Q29a..d`: `aeyakovenko/lean-svm` & `percolator-lean`, `aeyakovenko/3sat"
+147,148,track,0,0,2,39,14290,"Portals 147–148 — Wave-14 Inference-Optimisation & Bare-Metal L3 Synthesis (`PREREG-W14` `871900e5...`, `EXP-Q30a..c` -> `84/84` Queue, `Tracks S124–S"
+149,152,track,0,0,2,52,28390,"Portals 149–152 — Wave-15 Frontier Synthesis (`PREREG-W15` `6c938ddb...`, `EXP-Q31a..b` -> `86/86` Queue, `W15-OBS-1..4`), Certified `Track S127` (`Ra"
+153,159,track,1,0,2,34,18068,"Portals 153–159 — Wave-16 Fractal Neural Synthesis (`arXiv:2611.32393v1`, `pCwOrM` 52-Repo Portfolio, `NuNER` `EMNLP 2024`, & Peer PRs `silisense#6`/`"
+160,162,track,0,0,1,21,12287,Portals 160–162 — Inaugural Continual Hyperspheric Fold Pass 54 (`S^3` Non-Abelian Epistemic Integration): Wave-18 Global Civilizations & Non-Prose En
+163,165,track,0,0,1,10,9690,Portals 163–165 — Continual Hyperspheric Fold Pass 55 (`S^3` Non-Abelian Epistemic Integration): 4th Standalone `SOP-14` Repo `Moissanite-Labs/holoemi
+166,168,track,0,0,1,17,6059,Portals 166–168 — Continual Hyperspheric Fold Pass 56 (`S^3` Non-Abelian Epistemic Integration): `26` PRs Merged Today (`Moissanite-Labs/holosphere` `
+169,171,track,0,0,1,12,5411,Portals 169–171 — Continual Hyperspheric Fold Pass 57 (`S^3` Non-Abelian Epistemic Integration): `42/42` CI GREEN Sweep Across `7` Active Public PRs +
+172,174,track,0,0,1,13,5003,Portals 172–174 — Continual Hyperspheric Fold Pass 58 (`S^3` Non-Abelian Epistemic Integration): Completed Live RTX 3080 `Track S156` (`EXP-Q39 = PART
+175,177,track,0,0,1,1,4553,Portals 175–177 — Continual Hyperspheric Fold Pass 59 (`S^3` Non-Abelian Epistemic Integration): `29` Public PRs Merged Today (`aletheia#120 @ d8642c1
+178,180,track,0,0,1,5,4898,Portals 178–180 — Continual Hyperspheric Fold Pass 60 (`S^3` Non-Abelian Epistemic Integration): `31` Public PRs Merged Today (`bayt-al-hikma#15 @ 066
+181,181,track,1,0,2,0,3207,"Portal 181 — `Track S159` (`EXP-Q41 = CONFIRMED`, `128/128` Dual Mutate `#3987`): Flagship `15.11M` Zero-HBM-Input & Zero-HBM-Output-Vocab `HoloSphere"
+182,182,track,0,0,0,8,2373,"Portal 182 — `SOP-16` Cross-Org & Historical Interposition on `Track S159` (`EXP-Q41`) Across All `5` Public Orgs + `bayt-al-hikma#16`, Piṅgala/Pāṇini"
+183,183,track,1,0,0,1,1938,Portal 183 — Live [`Foundation-0/aletheia#126`](https://github.com/Foundation-0/aletheia/pull/126) (`15/15` CI GREEN `#3948/#3975` $\to$ `63/63` Live 
+184,184,audit_or_exp_only,1,0,1,3,2068,Portal 184 — `33` Public PRs Merged Today (`Foundation-0/aletheia#126 @ 49abcbac` & `Moissanite-Labs/holosphere#12 @ 06d9113d` `#4031`) + Newly Shippe
+185,185,track,0,0,0,0,2605,"Portal 185 — Rule-8 `aletheia-corpus#1 @ 58f2bda2` (`5,484` Files `#4014`), Zero-Leak `Track S159` R2 Pre-Upload Hardening (`#4012`), `3` Disjoint Hyg"
+186,186,written_only,0,0,0,2,925,Portal 186 — Live 8-CLI Cross-Continental Adversarial Council (`SOP-11` Regional Diversity Ladder `#4034/#4035`)
+187,187,track,0,0,2,2,3106,"Portal 187 — `DeusExperiments/chantless` (`Apache-2.0`, `main @ b532d51f`) + `how-do-models-lose-weight-without-crying` + `ten-percent-challenge` (`ma"
+188,188,track,0,0,0,2,2233,"Portal 188 — `HuggingFaceSwarms/scaling-swarms` (`PyBot`: `1,000` Agents, `9` Days, `8,500+` PRs) + `huggingface/legion` (`★70`) + `huggingface/msgboa"
+189,189,track,0,0,5,7,8375,"Portal 189 — `SOP-17` / `CS-26` Context-Lifecycle & Cold-Cache Hygiene (`EXP-Q42e`), `15/15` Live HF Custom Infra Stack Cards (`#4092`), Live Public P"
+190,190,track,1,0,2,14,2455,"Portal 190 — `SOP-18` / `CS-27` Deep Portfolio Exhaustion & Wave-22 Pod A Mathematical Frontiers (`arXiv:2607.00096v1`, `arXiv:2511.16710v1`, `Telos-L"
+191,191,track,0,0,1,5,2398,"Portal 191 — Wave-22 Pod B Looped/Recurrent Architectures, `DualAxisCarry`, `AgenticPPL` & `Bayt al-Hikma` `SOP-16` Interposition (`hustvl/MoLT`, Shiw"
+192,192,track,0,0,1,4,1893,"Portal 192 — Wave-22 Pod C Self-Carving Lockout, `Floodgates` Calibration, `MUX` Cor. 15 Phase Boundary & `Al-Kāshī` Exact Contraction (`KadenZheng`, "
+193,193,track,0,0,1,8,2443,"Portal 193 — Wave-22 Pod D Spatial-Temporal BP, `LFM3-1.7B-ECG` Audit, `Ibn al-Nafīs` & `Ibn Sīnā` `SOP-16` Bridges, & `PREREG-W22-NEURO-FLY` (`EXP-Q4"
+194,194,track,0,0,0,4,1686,"Portal 194 — `guoriyue/z123` $\times$ `Track S105` Elementary Affine `AG(4,q)` Sub-Million `38.14x` Smaller Z-Polynomial Disproof (`PREREG-W22-Z123-ZP"
+195,195,track,0,0,1,2,2597,Portal 195 — `Track S160` `2/2 PASS` (`EXP-Q42b/c`) + `4` Newly `100%` CI-Green Ready PRs + `Bayt al-Hikma` Seminar D3->D4 + Wave-22 Active Tracks `S1
+196,196,written_only,0,0,4,2,1080,Portal 196 — Public Audit of `HDF_CRITICAL_EXPONENT.pdf` (`FALSIFIED` Circular-Spectrum `Thm 6` & `Haar` `Re(s)=0` Gap)
+197,197,track,0,0,3,5,1896,Portal 197 — `1337isnot1337/solved-conjectures#902` Pomerance–Sarkozy (`99` Lean Modules) & `EXP-Q46a` `EXP-Q46b` `EXP-Q46c` `EXP-Q46d`
+198,198,track,1,0,3,25,6887,"Portal 198 — `arXiv:2611.32334v2` Hadwiger 3D (`John`/`Helly`), `EXP-Q47a` `EXP-Q47b` `EXP-Q47c` (`Track S165`), & `SOP-18..20` `EXP-Q48` `EXP-Q49` (`"
+199,199,track,1,0,9,4,2860,"Portal 199 — `arXiv:2509.24372v3` Evolution Strategies at Scale (`VsonicV/es-at-scale`, `EXP-Q51a..c`, `Track S167` Active on RTX 3080)"
+200,200,audit_or_exp_only,0,0,5,12,1540,"Portal 200 — `vixhal-baraiya/local-hopf-problem` on $S^2 \times S^2$ (`DOSSIER_LOCAL_HOPF.md`, `EXP-Q52a`)"
+201,201,track,0,0,3,12,1721,"Portal 201 — `vixhal-baraiya/hepp-martin-conflict` & Portfolio (`DOSSIER_HEPP_MARTIN.md`, `EXP-Q52b..c`)"
+202,202,audit_or_exp_only,1,0,5,8,2133,"Portal 202 — `arXiv:2611.32606v1` Recursive Collective Intelligence on an Equal-Budget Ladder (`lixuan27/RCI-official`, `EXP-Q53a..c`)"
+203,203,audit_or_exp_only,1,0,3,3,1289,"Portal 203 — `arXiv:2611.33102v2` RL Rollout Recovery (`JingwenGu/MaxRL_Data_Reuse`, `EXP-Q54a`, `EXP-Q54c`)"
+204,204,audit_or_exp_only,1,0,1,3,1111,"Portal 204 — `arXiv:2410.23244v3` GPU-BART (`bartz-org/bartz`, `EXP-Q54b`)"
+205,205,track,1,0,1,9,1307,"Portal 205 — `arXiv:2611.30325v1` Verifiable On-Policy Distillation (`juntongshi48/VOPD`, `EXP-Q54a`, `EXP-Q54c`)"
+206,206,audit_or_exp_only,1,0,1,2,1302,"Portal 206 — `arXiv:2611.33158v2` OmniAct: One Policy, One Million Embodiments (`worldio/omniact`, `EXP-Q54d`)"
+207,207,track,0,0,1,7,2415,"Portal 207 — Mozart / Musical-""Click"" Derivative Neural Patterns (`OpenNeuro ds002725`, `EXP-Q58a..c`, `Track S169` Stage-1 Active)"
+208,208,track,1,0,6,9,2442,"Portal 208 — `arXiv:2610.16733v2` `TheoPhysEval` (`RameshChandra1/TheoPhysEval`, `harbor-framework/harbor`, `EXP-Q59`, `#4348`)"
+209,209,track,0,0,4,23,2574,"Portal 209 — Dick Lipton & Ken Regan: *Galactic Algorithms* (`EXP-Q60` De-Galactification, Crossover-Horizon $N^*$, & Galactic-Shadow Dual to `CS-09`,"
+210,210,track,0,0,1,14,2070,"Portal 210 — Coupled Pilot-Valve Kirchhoff Network & Omnidirectional Flow Control (`DOSSIER_FLOW_CONTROL.md`, `EXP-Q62a..c`, `#4368`)"
+211,211,audit_or_exp_only,0,0,4,1,2014,"Portal 211 — Open-Source Flow-Management PLC Code Excavation (`w22-plc-flow-scout`, `13` Public `IEC 61131-3` / `OSCAT` / `OpenPLC` / `SWaT` / `EPANET"
+212,212,track,1,0,13,10,1491,"Portal 212 — `vixhal-baraiya/null-clock-obstruction` (`arXiv:2611.34924` Zero-Point Focusing Obstruction, `EXP-Q65a..c`)"
+213,213,track,0,0,2,0,1275,"Portal 213 — `nasqret/riemann-rev` & `lsernau/grh-lean` (`72fead10` Formal RH/GRH Audit, `EXP-Q66a/b`)"
+214,214,track,0,0,4,0,1058,"Portal 214 — `David-glitc/a105720-counterexample` (`a(111008771) = 622112686^2`, `EXP-Q67`)"
+215,215,track,1,0,4,4,988,"Portal 215 — Philip Maymin (`arXiv:1002.2284`: *Markets are efficient iff P = NP*, `EXP-Q68`)"
+216,216,track,1,0,9,1,902,"Portal 216 — `arXiv:2605.23872v1` Training-Free Looped Transformers (`DOSSIER_P216_P219_P220.md`, `EXP-Q70a`)"
+217,217,track,0,0,5,0,888,"Portal 217 — `FibonacciAi/pnp-lean` (`N0 KILL_FALSIFIED` Rickroll Honeypot, `EXP-Q69a`)"
+218,218,audit_or_exp_only,0,0,4,0,747,"Portal 218 — `Dr-Logvinovich/round-square` (`VERIFIED_CLASS_RELATIVE_NO_GO`, `EXP-Q69b`)"
+219,219,track,1,0,5,3,873,Portal 219 — `three.dev` 1M-Token Memory Collapse & `arXiv:2609.19969` `DeepSeek-V4.1-Flash` (`EXP-Q70b`)
+220,220,audit_or_exp_only,1,0,11,1,918,"Portal 220 — `arXiv:2611.34911v1` Almost-Linear SSSP & `igholami/sssp-lean` (`590^64` Galactic Specimen, `EXP-Q70c`)"
+221,221,track,0,0,4,2,617,"Portal 221 — `vp-vnp.html?m=1` & Depth-2 William Hoza `ECCC TR26-323` (`NL = UL`, `EXP-Q69c`)"
+222,222,track,0,0,5,3,924,"Portal 222 — LessWrong `1+2+3+4+5 = -1/12` 3-Way Synthesis (`Ramanujan` x `Portal 212` x `Bayt al-Ḥikma`, `EXP-Q69d`)"
+223,223,track,0,0,0,5,1259,Portal 223: `Gemma-4-E2B-it <-> Qwen2.5` Exact Architecture Functor $\mathcal{T}$ & **`SiliQwen 1.0`** Reverse Functor $\mathcal{T}^{-1}$ (`Track S182
+224,224,track,0,0,1,0,1589,"Portal 224: `thinkingmachines/Inkling-2-Mini` Looped-MoE Spectral Split & Streaming Fusion (`Track S183` `#4492`, `S183b` `#4519`)"
+225,225,track,0,0,3,4,2344,Portal 225 — `P223a`: `eelbaz/Recursive-Self-Improving-Loopers` (`PR #1`) & `Inkling-2-Mini` `L17` Rank-1 Flip (`EXP-Q79a`)
+226,226,track,0,0,0,0,888,Portal 226 — `P223b`: Google Cloud Open-Model Tuning `Gemma-4` PEFT/Text-Only Boundary (`EXP-Q79b`)
+227,227,track,0,0,0,2,1515,"Portal 227 — `P223c`: `zedlanguage/zed` Acyclic Value DAG, Canonical Float Trees & `i128`/`Refusal::Work` (`EXP-Q79c`)"
+228,228,track,0,0,0,0,1433,"Portal 228 — `P224a`: Vitalik Open-Source Chip Stack, `IRIS` Runtime+Scan CRC, `mcy` & `leanSeal` (`EXP-Q80a`)"
+229,229,track,0,0,0,1,1354,"Portal 229 — `P224b`: `lukehutch/SAT-benchmarks` (`0x9E3779B9`, Tobit `CS-09`) & `matmul-9-ov-4` `85` Pure-`Init` Thms (`EXP-Q80b/c`)"
+230,230,track,0,0,0,5,1858,"Portal 230 — `P224c`: `lukehutch/SGM` `BimoduleOctonions` $S^7$ Obstruction, `RiccatiDecoupling` & `dag_check` Firewall (`EXP-Q80c`)"
+231,231,track,0,0,10,4,2423,"Portal 231 — `0thernes/ultrametrica` (`P231a`, `v1.8.0` `add5e558` Zero-Mathlib `250/250` `p`-Adic Monna Ball-Slab Holography, `EXP-Q84a`, `EXP-Q84c`)"
+232,232,track,0,0,1,7,2138,"Portal 232 — `KenWuqianghao/kenwu-lab` (`P231b`, `morse-link-2adic-conjecture-v1` `91d81a86` + Sibling `colt-hadamard-boosting-gap` `Had.16.3`, `EXP-Q"
+233,233,track,0,0,8,10,2655,"Portal 233 — `openai/math` *Euclidean Geometry in the Asymptotic Spectrum of Tensors* (`P231c`, `3344da59` + `oaM` $\underline{R}(T_n) \ge n^{9/4}$ `W"
+234,234,track,1,0,1,0,1393,"Portal 234 — `arXiv:2608.22527v2` (`P233a`: `WMDP++` `Boundary` Preservation, `Target` vs `Max-JB`, & `PAIR` Leak Guard, `EXP-Q85d`)"
+235,235,track,0,0,0,0,1410,"Portal 235 — `LuminaBench/solved-conjectures` (`P233b`: `9` Lean `4.33.1` Solves, `102`-v Rank-`4` `lambda_2=17`, `n=37` Fourier Minor, & Blind Refere"
+236,236,audit_or_exp_only,0,0,0,0,1509,"Portal 236 — `dlouapre/looped-transformers` (`P233c`: `O(2^L-1)` Pointer-Doubling vs `2 b/param` Invariance, Norm-Gated Halting, & `Goodfire d_2027`, "
+237,237,track,1,0,0,0,1248,"Portal 237 — `arXiv:2610.02185v1` (`P233d`: `LoopCD-Hidden` Zero-Coda Contrastive Decoding, `EXP-Q85a`)"
+238,238,audit_or_exp_only,0,0,0,0,1507,"Portal 238 — `LottoLottoLotto/endpointmaxxing` (`P233e`: `emx v0.3.5` `cacheiso.go`, `FusedMHC` Sinkhorn, & `luce-megakernel` `S_TILE=8` `220W` Knee, "
+239,239,track,0,0,0,2,1483,"Portal 239 — `ggml-org/llama.cpp v1.1.0` (`P233f`: `ClassLRU`/`cpu_share`, `#15550` Pareto-Lagrangian BPW, `#33207` Carry-Free SWAR Negation, & `#2634"
+240,240,track,0,0,0,0,1940,"Portal 240 — `unslothai/unsloth` (`P233g`: `#2921` `sm_86` `64`-Row Cutoff, `#401` `__fmul_rn`, `#448` `F32` Act, `message_gate` Guard, `Div300@32`, &"
+241,241,audit_or_exp_only,0,0,4,4,3345,"Portal 241 — `P241a..c`: `Looped-Qwen3.8-27B` / `jasontitus/loopedqwen` / `tiltastech` (`LoopCD-Hidden` (`N0`), `(p_idx, rem_idx)` Workspace Re-Entry,"
+242,242,audit_or_exp_only,0,0,2,0,1611,"Portal 242 — `migtissera/Tess-4.5-26B-A3B` (`P242a`: `145`-Tensor BF16 Delta-`.slqi` over `Inkling-2-Mini` & `U-1` Precision Floor, `EXP-Q99a`)"
+243,243,audit_or_exp_only,0,0,0,0,1495,"Portal 243 — `alesha-pro/llm.asm` (`P242b`: Split-Scale `Q8_0`, Zen 4 `FAST_Q8=1` Drift `#29`, Ring-`-1` Validator, `21 KB` INT8 eBPF Watchdog, & `may"
+244,244,audit_or_exp_only,0,0,2,0,1176,"Portal 244 — `FBR-ROM/FBR-RAM-Downloader` (`P242c`: GV100 `BAR0` PLL Correction, `NO_READ` Guard, `PMC_BOOT_0`, `36-bit hi-lo-hi <=50 us`, & Rollback,"
+245,245,audit_or_exp_only,0,0,0,1,1383,"Portal 245 — `trymirai/uzu` `exp/ane` (`P242d`: Anti-Collapse `H_N(D H_32)`, `InputBasis` Elision, `MxuTiled` XOR-`0x80`, `AsyncStager`, & `cgt/ane`, "
+246,246,audit_or_exp_only,1,0,0,7,1458,"Portal 246 — `arXiv:2611.32063v1` *Integral DeltaNet* (`P242e`: Two-Timescale `(S_t, X_t)`, `Prop 1/2` $1/3 \to 0$, & `1024x` Slow-State RTN Cliff, `E"
+247,247,audit_or_exp_only,0,0,0,8,1375,"Portal 247 — `IACR 2026/3020` *DetDLP* (`P242f`: BTN Contraction over $\mathcal{B}_{P_0,\ell}$, `prove2.me` Lean, `fast-ecdlp`, & Galactic $b > 65536$"
+248,248,track,0,0,0,1,1310,"Portal 248 — `anpaure/pretraining-index` + DCLM Fig. 5 + `rl-no-backward#1` (`P242g`: `L_ans` vs `L_MCF`, Thurstone $d'$, & `FO-NPG`, `EXP-Q100a` LIVE"
+249,249,audit_or_exp_only,0,0,0,6,1328,"Portal 249 — `akilansank.com/finite_response.pdf` (`P243a`: Type-II$_1$ Trace Circularity & Crossed-Product Clock Obstruction vs `P212`, `EXP-Q101c`)"
+250,250,audit_or_exp_only,0,0,0,3,1108,"Portal 250 — `Zenodo 24620019` *Aquarius* (`P243b`: Universal `TAA` Contraction, Ellipsoid Circulation, & $\mathbb{Z}/12\mathbb{Z}$ Carry Unifier, `EX"
+251,251,audit_or_exp_only,0,0,0,7,1011,"Portal 251 — `Zenodo 24417767` *Winding and Mirrored* (`P243c`: Hilbert-Mirror $C_k$, Mirror Split `W5`, & Degree-3 Monopole `W10`, `EXP-Q101b/c`)"
+252,252,audit_or_exp_only,0,0,0,1,1287,"Portal 252 — `colony.technology` / `speedrunpapi v0.7.6` (`P243d`: `Exact16 U8U8`, `Freivalds`/`Spare-Row`, `SECDED(72,64)` `120` LUT-6, & `unit-dials"
+253,253,audit_or_exp_only,0,0,0,8,1177,"Portal 253 — Petersen Snark $P_{10}$ `4/3` LP Gap & `n = 7349018265530947712856` (`P243e`: Pure-$\mathbb{Z}/\mathbb{Q}$ `mod 120` Certificate & `""Erdő"
+254,254,audit_or_exp_only,0,0,0,0,1520,Portal 254 — `google-gemini/demolab` (`P244a`: Deep Research Protocol + `gemini-skills`/`langgraph` Reverse-Offset Citations -> `aletheia/research_dag
+255,255,audit_or_exp_only,0,0,0,0,1480,"Portal 255 — `kuraneko1/nvidia-idle-clock` (`P244b`: Hidden `P0` `-lgc` `135 MHz` Clamp, `SETTLE_S=0.3s`, Xid 79 Fallback -> `SiliSense` Read-Only Tel"
+256,256,written_only,0,0,0,3,1738,"Portal 256 — `SOP-10` Backfill Portfolio 1: `0thernes` (`92` Public GH, `443` ND Branches, `30` PRs, Zero-Choice `barker-hadamard` & `apollonian-sandp"
+257,257,written_only,0,0,0,1,1398,"Portal 257 — `SOP-10` Backfill Portfolio 2: `KenWuqianghao` + `KenWu` HF (`119` Public GH, `2,016` ND Branches, `114` PRs, `10` HF, `kenwu-lab#27`, `p"
+258,258,track,0,0,1,4,1226,"Portal 258 — `SOP-10` Backfill Portfolio 3: `LuminaBench` (`+4` New `2026-11-28` Solves -> `13` Total & `proof/green-75-alon`, `BACKFILL-L3`)"
+259,259,audit_or_exp_only,0,0,3,2,1630,"Portal 259 — `research.google/blog/supercharging-transformer-residual-connections/` (`P259a`: Dynamic Residual Routing `2-DCA`, `Block AttnRes`, & Bir"
+260,260,track,0,0,0,3,1475,"Portal 260 — `zanette-labs.github.io/rl-rollouts/` (`P259b`: Chronological MaxRL Rollout Replay & `Inkling2-Mini` Harbor Traces, `EXP-Q103b`)"
+261,261,track,1,0,0,0,1218,Portal 261 — `arXiv:2611.33102v2` *Reinforcement Learning Can Be Recovered From Its Own Rollouts* (`P259c`: `v2` Forward-KL Trajectory/Endpoint Recove
+262,262,track,1,0,0,3,1640,"Portal 262 — `sophielwang.com/cues` + `arXiv:2610.06851` + `sophicle/cues` (`P259d`: 2-Token Reasoning Cues, `PR=1.56..1.62` LoRA, & `G C^{-1}` Whiten"
+263,263,audit_or_exp_only,1,0,0,0,1407,Portal 263 — `burtenshaw/qwen-arc-loop/tree/eval` + `TFLT` `arXiv:2605.23872v1` (`P259e`: `K=2` Layer-Mode Damped Euler `+3.16 pp` & Heavy-Ball Refuta
+264,264,track,1,0,0,4,1382,"Portal 264 — `arXiv:2506.05233v2` *MesaNet* & `fla-org/flash-linear-attention` (`P259f`: $(H_t+\Lambda)^{-1}q$ Jacobi-CG, `fla` 3-Bug Audit, & `SiliSe"
+265,265,audit_or_exp_only,1,0,0,4,1307,"Portal 265 — `arXiv:2502.06785v2` *DeepCrossAttention* (`P259g`: `GRN-v1..v3`, `k-DCA`, & Eckart–Young Rank Bounds, `EXP-Q104b`, `EXP-Q104c`)"
+266,266,audit_or_exp_only,1,0,2,4,1274,Portal 266 — `arXiv:2502.12346v1` *QuZO* + `lloo099/QuZO` + `arXiv:2605.10673v1` *CAQ-ZO* (`P266`: `Q-RGE1` Seed Bug & Compander Grid `z_t +- Delta*r`
+267,267,audit_or_exp_only,1,0,0,3,1128,"Portal 267 — `arXiv:2505.13430v3` *QZO* + `maifoundations/QZO` + `arXiv:2609.33548v1` *TerMeZO* (`P267`: Scale-Only `Q-SPSA`, `DDC`, & Ternary BitNet "
+268,268,audit_or_exp_only,1,0,0,7,1265,Portal 268 — `jianghoucheng/AlphaEdit` + `arXiv:2610.25914v1` *FisherEdit* (`P268`: `P_\tau \approx I` Mirage & Row-Wise Woodbury $\delta_i = e_i K_1^
+269,269,audit_or_exp_only,1,0,0,3,940,"Portal 269 — `AlphaLab-USTC/AlphaSteer` + `arXiv:2506.07022v2` (`P269`: Benign Left-Null-Space Safety Steering $\Delta\hat{P}H_b=0$, `EXP-Q106d`)"
+270,270,track,1,0,0,8,1286,Portal 270 — `arXiv:2611.03260v2` *ZO-BOLT* + `oh-lab/NFPO` (`P270`: $1/\mu^2$ Oracle-Noise Cancellation `98.2%` FO GSM8K @ `+920 MB` & $N$-Step Trace
+271,271,audit_or_exp_only,1,0,0,0,1007,"Portal 271 — `google-deepmind/formal-conjectures` + `arXiv:2605.13171` (`P271`: `7,559` Lean `v4.33.1` Statements, Sidon `C1a`, & `OQP/13,23`, `EXP-Q1"
+272,272,audit_or_exp_only,0,0,0,0,1004,"Portal 272 — `teorth/erdosproblems` + `BruceLoveLee000/erdos-lean-proofs` (`P272`: `1,221` Problems, `optprobs#451/#452` Exact Rationals, & `#881 k=2`"
+273,273,track,0,0,0,0,1208,Portal 273 — `LuminaBench/solved-conjectures` (`+4` `2026-11-28` Solves) + `GasStationManager/SafeVerify` + `leanprover/lean4checker` (`P273`: `Enviro
+274,274,audit_or_exp_only,0,0,0,0,862,"Portal 274 — `OpenITI/{0450AH, 0675AH, barzakh, RELEASE, kitab-metadata-automation}` (`P274`: Primary Arabic `Manāẓir`, *Majisṭī*, & *Jabr* Editions +"
+275,275,audit_or_exp_only,0,0,1,0,1029,"Portal 275 — `ISMI` (`ismi.mpiwg-berlin.mpg.de` + Neo4j) (`P275`: `CC-BY-SA` Al-Kāshī `/text/130763` *Miftāḥ al-ḥisāb*, Al-Samawʾal `/text/102132`, & "
+276,276,track,1,0,0,0,1236,Portal 276 — `arXiv:2610.16368` *LoopQuant* + `LoopVQ` + `LoopQ` (`W25A-P1`: `CLDC`/`ILPA`/`LCTC` & Loop-Axis `VQ` Curing `Track S206` `+0.17pp` Quant
+277,277,track,1,0,0,0,966,"Portal 277 — `arXiv:2610.06833` + `ifm-ai/xllm-loop` (`W25A-P2`: `orthoinj` `(I-uu^T)h`, `PLN-5`, & Terminal KV Sharing, `EXP-Q105a`)"
+278,278,track,1,0,0,2,1196,Portal 278 — `arXiv:2603.22324` *DAQ* inside `Tencent/AngelSlim` + `nunchaku` + `PrinMix` (`W25A-P3`: Delta Sign/Cosine Search & `#319` Tied-Embedding
+279,279,track,1,0,0,3,1121,Portal 279 — `arXiv:2609.35465` *Tetra* + `pjmalandrino/llvq-tetra` + `Pier-Jean/Inkling-2-Mini-LLVQ-Tetra` (`W25A-P4`: `#![forbid(unsafe_code)]` Rust
+280,280,track,1,0,0,0,1092,"Portal 280 — `arXiv:2610.02240` *assay-gpu* + `MacraMacra/OS2-Xe` (`W25A-P5`: `76%` BF16 ABFT Failure Proof & `<=256` Coprime RNS/CRT `INT8` Engine, `"
+281,281,track,1,0,0,6,1206,Portal 281 — `arXiv:2611.27193` *cmHC* + `shadi97kh/certified-equilibrium-layers` (`W25A-P6`: Exact `0-exp` KM Birkhoff Contraction $P_\gamma$ & M-Mat
+282,282,track,1,0,0,0,1052,Portal 282 — `arXiv:2611.29092` + `aminems/inkling-1m-mlx` + `jundot/omlx#5512` (`W25A-P7`: Calibration-Free `2.0625b` SRFT `1M`-Ctx KV in `19.49 GiB`
+283,283,audit_or_exp_only,1,0,0,0,1102,"Portal 283 — `arXiv:2608.07915` *SPECTRA* + `FutureMLS-Lab/OSCAR` (`W25A-P8`: `G`-Whitened SVD Reverse Water-Filling, Bit-Reversed KV Rotation, & `Ink"
+284,284,track,1,0,0,1,1334,"Portal 284 — `arXiv:2505.24722` *HELM* + `Busemannformer` + `PVFormer` + `hyperbolix` (`W25A-P9`: `HMLA` `kv_cache` Bug Audit & `CAT(-1)` Horospheres,"
+285,285,audit_or_exp_only,1,0,5,2,1145,"Portal 285 — `arXiv:2606.05608v1` *The End of Software Engineering* & `NousResearch/hermes-agent` (`P285a`: Ephemeral Agent `A=(M,T,M,Pi)` vs `alethei"
+286,286,audit_or_exp_only,0,0,0,3,923,"Portal 286 — `HF Space: werr-lab/fractal-neural-synthesis` (`P285b`: `24 B` Mandelbrot Explorer & `S134` `SU(2)` Lift, `EXP-Q107c/d`)"
+287,287,track,1,0,0,5,1282,"Portal 287 — `arXiv:2611.32393v1` *Fractal Neural Synthesis* + `pCwOrM` Portfolio (`P285c`: `24 B` `Prop 1`, `A_8^3`, & `werr-lean-triage`, `EXP-Q107c"
+288,288,track,1,0,0,0,901,"Portal 288 — `werr-lab/fns-core-24b` + `arXiv:2609.33066v1` + `werr-system1-triage` (`P285d`: Cortex-M4 `Q16.16` & `1,205` Decision Trajectories, `EXP"
+289,289,track,1,0,0,2,1047,"Portal 289 — `arXiv:2407.12718v2` *SlimFlow* + `yuanzhi-zhu/{SlimFlow, DiMO, SoftDiMO, OFTSR}` (`P285e`: Annealing Reflow $\beta(k)$ & `1`-Step Flow/D"
+290,290,audit_or_exp_only,0,0,0,0,1024,Portal 290 — `OpenReview: 3Eutnnd6Hy` (*TR-LDM* / *TR-LDM-DS*) & `SamsungSAILMontreal/TinyRecursiveModels` (`P285f`: Per-Cycle Masked Diffusion Superv
+291,291,audit_or_exp_only,0,0,0,1,1263,Portal 291 — `gokayfem/glsl-studies` + `shader-skills` + `openai-math-explained` + `autopinn` + `video-to-physics` (`P286a`: 8 Reality-Mimicking Opera
+292,292,track,0,0,0,8,1148,"Portal 292 — `openai/math` Strongly Polynomial LP (Nov 24, 2026) & Sibling Preprints (`P287a`: $D_+D_-=I$, Frank–Tardos, & `Farkas/Sparse.lean` $\le\m"
+293,293,audit_or_exp_only,0,0,0,7,1162,"Portal 293 — `nathanael-fijalkow/ParityGamesInPtime` + `PierreOhl/parity_games_solving` (`P287b`: Rational $t=1/(8N)$, $R=4(8N)^d$ Oracle & `TM2Comput"
+294,294,track,0,0,0,4,1065,Portal 294 — `Dr-Logvinovich/longevity-codon-torus` + `Zenodo 24584221` (`P287c`: Steelman Klein $V_4$ vs Quarantined Sauropsid Confounder & Numerolog
+295,295,written_only,0,0,0,0,964,"Portal 295 — `google-gemini/gemini-skills` (`P288a`: 6-Manifest Packaging, `Decisions API` `0`-Token Screener, & `sanitize_error()`, `Tier 1 T1-4`)"
+296,296,written_only,0,0,0,0,1038,"Portal 296 — `googleapis/mcp-toolbox` (`P288b`: Pinned `v1.18.0` Custom RO `?mode=ro` `sqlite-sql` Over `epistemic_rag.sqlite`, `Tier 1 T1-1` & `Tier "
+297,297,written_only,0,0,0,1,1108,"Portal 297 — `modelcontextprotocol/servers` + `modelcontextprotocol/ext-skills` (`P288c`: SSRF-Hardened `fetch`, Empirical Skill Science, & `SEP-2640`"
+298,298,track,0,0,0,4,1034,"Portal 298 — `PI #1`: 5-Point First-Principles Critique of 1-Bit RLVR (`WAVE26_CLUSTER_A_RL_TENSORS.md` §2, `EXP-Q107a`)"
+299,299,track,0,0,0,10,937,"Portal 299 — `PI #2`: Algebraic & Geometric Structures Beyond 2D Matrices (`WAVE26_CLUSTER_A_RL_TENSORS.md` §3, `EXP-Q107c`)"
+300,300,audit_or_exp_only,0,0,1,11,1026,"Portal 300 — `PI #3`: Active-Pixel 2D Silicon Grid $\leftrightarrow$ Fluid Hypersphere $S^n$ (`WAVE26_CLUSTER_BC_HYPERSPHERE_MATH.md` §2, `EXP-Q108a`)"
+301,301,track,0,0,3,5,1561,"Portal 301 — `Moissanite-Labs/silistack#1` (`BODY+C1..C9`, `6/13` Manifest Drift, `Had-H4` vs `Coxeter-H4 600-Cell`, & `C9` Smoke Hardening, `EXP-Q112"
+302,302,track,0,0,0,2,1282,"Portal 302 — `kabedayo/llama.cpp-memt` + `kabe0515/memt-Qwen3.8-27b-nf4-gguf` (`MemTv2`, `HOTEXP`, & `Qwen3-8B-Loop-Retrofit` Negative Result, `EXP-Q1"
+303,303,track,0,0,0,1,1265,"Portal 303 — `lookatmyquant.com/sentinel/` + `ShinMegamiBoson/lookatmyquant` (`Sentinel v3`, `PR #16` `ROTATE_PALEY`, `kv_q35` Bug, & `SpecEvolve`, `E"
+304,304,track,0,0,0,4,1229,"Portal 304 — `evolvingmachines.ai/blog/edith-1` + `echelon` + `evolving-machines-lab/echelon-lean` (Zero-Output Rubric & Rank-$r$ Head–Tail Polar LMO,"
+305,305,audit_or_exp_only,1,0,0,0,997,"Portal 305 — `horizon-labs.ai/` + `horizon-ai-labs/agent-io-guards` + `arXiv:{2610.03448,2611.08834}` (`CS-09` Artifact-vs-Semantics Witness, `EXP-Q10"
+306,306,audit_or_exp_only,0,0,0,0,1157,Portal 306 — `openresearch.sh/p/AmBYYEExW495` + `alphaXiv/OpenResearch` + `sox8502/spindle-grpo-macro-format-repro` (`79`-Agent `Inkling-2-Small` & RL
+307,307,audit_or_exp_only,1,0,0,2,1060,"Portal 307 — `github.com/0hq/mean` + `PR #1` (`mean.cpp`) (`334 L` Python / `614 L` C++17 8-Op Two-Sort CoC Kernel, `EXP-Q110b`)"
+308,308,track,1,0,0,4,1175,"Portal 308 — `github.com/vmware-archive/differential-datalog` (`DDlog` $\mathbb{Z}$-Sets, `PR #1081`, `PR #725`, `dogs3`, & `feldera/feldera`, `EXP-Q1"
+309,309,track,1,0,0,1,1201,Portal 309 — `github.com/NVIDIA/auto-ontology` + `auto-ontology-eval` + `apache/ossie-converters` (Semantic FK Containment & Answer-Time Certification
+310,310,track,1,0,0,1,1163,"Portal 310 — `github.com/whitecircle/halo` + `whitecircle/agent-peer-trust` (`mxfp4`/`nvfp4`, Sinkhorn-`mHC`, `head_logprobs`, & `#263 Inkling-2-Mini`"
+311,311,track,1,0,0,7,1376,"Portal 311 — `the-puzzler.github.io/blog/beautiful-on-the-inside/` + `the-puzzler/ANNA` + `arXiv:{2611.11862,2505.11581}` (Spherical $k_\ell$-NN Lapla"
+312,312,track,0,0,0,1,1309,"Portal 312 — `the-puzzler/epijepa` + `basilboy/epiwm` + `the-puzzler/flm` (`MaleCNS v1.0`) + `the-puzzler/aag` (Portfolio Discoveries, `EXP-Q111a..d`)"
+313,313,track,0,0,0,6,1556,"Portal 313 — `hexagonmath.org/2611.00174v1` (*The Spinless Modular Bootstrap at Large Central Charge*, `App. G` `11` Arb Certs, & `[OpenAI]`/`[Salmon1"
+314,314,audit_or_exp_only,0,0,1,9,1340,"Portal 314 — `hexagonmath.org/2611.00175v1` (*The Hawking-Page Transition at Weak Coupling*, Schur `I=1.1192`, & Sec. 9 Shared-Basis Counterterm, `EXP"
+315,315,audit_or_exp_only,0,0,0,7,1406,"Portal 315 — `Foundation-0/cave-expedition` & `Foundation-0/continuum` (Live Wave-27 Anchor Audit: `PT-01..16`, `hawking`, `ramanujan`, `point-charges"
+316,316,track,0,0,1,2,1296,"Portal 316 — `0thernes` Delta (`secmesh-pqsi v3.0.1`, `ultrametrica v1.8.1`, & `human-synapse-bouton-lab v1.4.0`, `EXP-Q114`)"
+317,317,written_only,0,0,0,0,1485,"Portal 317 — `hexagonmath.org/2611.01389v1` & `AxiomMath` (`erh-totally-real`, `RamanujanPetersson`, & `77`-Repo Sweep)"
+318,318,track,0,0,0,0,1599,"Portal 318 — `shinmegamiboson/Bartleby-Qwen3.5-9B` & `ShinMegamiBoson` Delta (`Sovereign`, `lookatmyquant` `PR #18..#20`, `specevolve`, `EXP-Q114a..e`"
+319,319,written_only,0,0,0,0,1686,Portal 319 — Wave-28 Deduplicated Ingestion Triage (`374` `PRE_EXPEDITION` Net-New) & `lefttosolve2` Wave-1/Wave-2 Receipts
+320,320,track,0,0,1,0,1405,Portal 320 — `MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold` + `pCwOrM/fractal-neural-synthesis` Delta + `tsotchke/eshkol` & `GeoRefine` (`EXP-Q115a..
+321,321,track,0,0,0,5,1122,"Portal 321 — `Foundation-0/math0` PR `#1` Merge + `Ergodex-Labs/Ramsey-6-6-result` (`EXP-Q116a..e`, `Track S237`)"
+322,322,track,0,0,0,0,1205,"Portal 322 — `0thernes` Unsolved-Problems Maps (`mega-atlas`, `erdos-142-atlas`, `unsolved-mathematics`, `unsolved-black-hole-problems` BLOCKED) (`EXP"
+323,323,track,0,0,0,0,1040,"Portal 323 — `shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB` & `ShinMegamiBoson/lookatmyquant` (`EXP-Q117b/d`, `Track S240`)"
+324,324,written_only,0,0,0,0,1291,"Portal 324 — `0thernes` 95-Repo Portfolio (Algebra/Spectral + Geometry/Dynamics Audits, Wave-33)"
+325,325,written_only,0,0,0,0,894,"Portal 325 — `teorth` (`sendov`, `pfr`, `IEANTN`, `estimates`, Wave-33)"
+326,326,written_only,0,0,0,0,829,"Portal 326 — `tsotchke` (`moonlab`, `eshkol`, Quantum Geometric Tensor, Wave-31/33)"
+327,327,written_only,0,0,0,0,949,"Portal 327 — `facebookresearch/atlas-lean` (Lean `v4.36.0`, Mathlib Atlas, Wave-33)"
+328,328,written_only,0,0,0,0,892,"Portal 328 — `openai/math` Asymptotic Spectrum of Tensors (+ 8 Siblings, Wave-33)"
+329,329,written_only,0,0,0,0,799,"Portal 329 — `aquariuslab/aquarius` (Schur–Steklov `pi` Galois Descent, Wave-33 Crown Portal)"
+330,330,written_only,1,0,0,0,1307,"Portal 330 — `arXiv:2611.36584v1` Ifrim–Pineau–Tataru, 3D Nonlocalized Gravity Waves (Wave-33)"
+331,331,written_only,1,0,0,0,882,Portal 331 — `arXiv:2611.32334v3` Hadwiger Covering in Three Dimensions (Wave-32)
+332,332,written_only,0,0,0,0,609,"Portal 332 — `cirg.org/statements/1/` (Lattice-Claim Assessment, Wave-32)"
+333,333,written_only,0,0,0,0,813,"Portal 333 — `anthropics/formal-math` (`lattices/` + Siblings, Wave-32)"
+334,334,written_only,0,0,0,0,753,Portal 334 — `[private-repo]` (Wave-31)
+335,335,written_only,0,0,0,0,942,Portal 335 — `SOP-23` / `CS-32` Codification & Continuum Grand Synthesis (Wave-33)
+336,336,track,0,1,0,0,1950,Portal 336 — `shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB` + `ShinMegamiBoson/lookatmyquant` & `professorpalmer/Kintsugi-Inkling-2-Mini` (W
+337,337,audit_or_exp_only,0,1,0,0,1147,"Portal 337 — `drost-ai/finetune-inkling-2-mini` (Wave-34 Track A, `EXP-Q121` LoRA-QAT Mechanics)"
+338,338,track,1,1,0,0,1014,"Portal 338 — `arXiv:2611.36205v1` Grouped Mixture-of-Experts (Wave-34 Track A, Meituan LongCat)"
+339,339,track,1,1,0,0,1151,Portal 339 — `arXiv:2610.18649v2` Tiny Recursive Message Passing (Wave-34 Track A; v1 fully excavated by Track B)
+340,340,written_only,0,1,0,0,896,"Portal 340 — `lukasseier.com/blog/opinimarl/` (Wave-34 Track B, Opinion Dynamics at 1,000 Agents)"
+341,341,written_only,1,1,0,0,768,Portal 341 — `arXiv:2606.07487v2` Modelling Opinion Dynamics at Scale with Deep MARL (Wave-34 Track B)
+342,342,written_only,0,1,0,0,1090,"Portal 342 — `flipbagels/OpiniMARL` (Wave-34 Track B, `MIT`, SOP-23 PR-Eligible Bug Bundle)"
+343,343,written_only,1,1,0,0,1132,"Portal 343 — `arXiv:2602.04870v1` Multi-Head LatentMoE & Head Parallel (Wave-34 Track B, Pairing Mismatch Corrected)"
+344,344,written_only,0,1,0,0,2186,"Portal 344 — `rel-int/TRMP` + `rel-int/discopy-next` + `rel-int/CircularEP` Cross-Link (Wave-34 Track B, NO-LICENSE Boundary & Confirmed SOP-16 Bridge"
+345,345,track,1,1,0,1,2766,"Portal 345 — `arXiv:2611.34816v1` Transferring Architecture as an Optimization Prior (Wave-35, `EXP-Q121`/`EXP-Q122` cross-link, `Law-4: N0`)"
+346,346,audit_or_exp_only,0,1,0,0,2440,"Portal 346 — `desert-ant-labs` (Wave-36, On-Device Hyper-Narrow Micro-Model Fleet, `EXP-Q122`, `Law-4: N0`)"
+347,347,audit_or_exp_only,0,1,0,1,2293,"Portal 347 — `Amazon-FMR/amazon-ergo` + `aws.amazon.com/products/ergo/` (Wave-37, Frontier Open-Weight MoE + DSpark Speculative Draft, `Law-4: N0`)"
+348,348,track,0,1,1,4,4139,"Portal 348 — Google DeepMind Scientific Data Curation & Citation Verification + `google-deepmind/science-skills` (`Wave-38`, `Apache-2.0` + `CC-BY-4.0"
+349,349,written_only,1,1,0,0,1785,"Portal 349 — ScaleDown (`https://scaledown.ai/` & `https://docs.scaledown.ai/`, Wave-39, Constrained Decoding & Context Compression, `Law-4: N0`)"
+350,350,audit_or_exp_only,1,1,0,1,1842,"Portal 350 — Quadrillion / Qualia (`https://quadrillion.ai/` & `https://docs.quadrillion.ai/`, Wave-39, Autonomous Research & Runtime-Captured Evidenc"
+351,351,audit_or_exp_only,0,1,0,3,3329,"Portal 351 — `blaiszik` Mint Suite (`mintfig`, `mintmatter`, `mintchip`, Google Antigravity Science Program, `Law-4: N0`)"
+352,352,audit_or_exp_only,0,1,0,1,2733,"Portal 352 — `AxiomMath/LeanEval-solutions` (Lean 4.35.0 Benchmark Proofs on Stacks & CFSG, `Law-4: N0`)"
+353,353,audit_or_exp_only,0,1,0,3,3493,"Portal 353 — `0thernes/erdos-142-atlas` (Zero-Mathlib Lean 4.35.0 `G2` SAT Iff + 312 CakeML LRAT Certificates + Finite Erdős #142 Atlas, `Law-4: N0`)"
+354,354,written_only,1,1,0,1,2672,"Portal 354 — `Einsia/InsightPro` (`arXiv:2611.40962v1` + GitHub + HF Dataset + Live API, Condensed Domain Knowledge for Autonomous Research Ideation, "
+355,355,audit_or_exp_only,0,1,0,5,3451,"Portal 355 — `astral-sh/ty` (`1.0.0`) & `astral-sh/ruff` (`crates/ty_*`, Gradual Set-Theoretic Python Type Checker & Salsa Fixpoint Engine, `Law-4: N0"
+129,129,track,0,1,3,7,2433,"Portal 129 (`Law-1` Re-Entry) — `Plato's Key` (`hazyresearch.stanford.edu/blog/2026-11-25-platos-key`, Cheng, Liu, Yau, & Ré, `Law-4: N0`)"
+356,356,audit_or_exp_only,1,1,3,2,991,"Portal 356 — `arXiv:2405.07987v5` (*The Platonic Representation Hypothesis*, Huh et al., MIT; `minyoungg/platonic-rep`, `Law-4: N0`)"
+357,357,written_only,1,1,0,0,1106,"Portal 357 — `arXiv:2403.17844v2` (*MAD: Mechanistic Design and Scaling of Hybrid Architectures*, Poli et al.; `athms/mad-lab`, `Law-4: N0`)"
+358,358,written_only,1,1,0,0,1116,"Portal 358 — `arXiv:2312.04927v1` & `HazyResearch/zoology` (*Zoology: Measuring and Improving Recall in Efficient Language Models*, Arora et al., `Law"
+359,359,audit_or_exp_only,0,1,0,0,1937,"Portal 359 — `tobi/dgx-station-autoresearch` (`main @ c0de06e6`, `mattzcarey/everystate`, & `sm103_static_audit.ts`, `Law-4: N0`)"
+361,361,audit_or_exp_only,0,1,3,4,2628,"Portal 361 — `simplex.pub/character-counts/` (*What does it take to find a feature manifold?*, Michaud, Ray, Chaudhari, & Shai, `Law-4: N0`)"
+362,362,track,1,1,3,20,2591,"Portal 362 — `arXiv:2602.15029v3` (*Symmetry in language statistics shapes the geometry of model representations*, Karkada, Korchinski, Nava, Wyart, &"
+363,363,track,0,1,4,23,3809,"Portal 363 — `quantamagazine.org/...-turns-biologys-wheels-20260420/` (*External CLI Non-Biological Operator Extraction*, `opencode-go/glm-5.3`, `Law-"
+364,364,track,0,1,2,17,2842,"Portal 364 — Local `$HOME/Documents/aletheia/02-12/` Bio-Neural Excavation & Verbatim RH Proof Candid X CoT (`Law-1` Live Portal, `Law-4: N0`)"
+365,365,track,1,1,0,12,1909,"Portal 365 — `https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces` (`Apache-2.0`, PR `#72`, `Law-4: N0`)"
+366,366,track,1,1,0,7,1345,"Portal 366 — `https://arxiv.org/html/2611.33353v1` (*The Marauder's Map / Nimbus*, `CC BY-NC-SA 4.0`, `Law-4: N0`)"
+367,367,written_only,1,1,1,0,789,"Portal 367 — `https://pub.sakana.ai/hilbnets/` (`HilbNets` Cluster 1 / `DAG P367`, Sakana AI NeurIPS 2026 Spotlight, `Law-4: N0`)"
+368,368,track,1,1,0,8,1520,"Portal 368 — `https://arxiv.org/html/2605.06395v3` (*Consistent Geometric Deep Learning via Hilbert Bundles and Cellular Sheaves*, `DAG P368` / `C1`, "
+369,369,track,1,1,0,5,1304,"Portal 369 — `https://github.com/clabat9/hilbnet` (`MIT`, `DAG P369` / `C1`, `Law-4: N0`)"
+370,370,track,1,1,1,3,1656,"Portal 370 — `https://github.com/chirathyh/neurostimenv` (`licenseInfo: null` Missing Root `LICENSE`, `DAG P370` / `C2`, `Law-4: N0`)"
+371,371,track,1,1,0,1,1655,"Portal 371 — `https://hatchery.build/blog/the-bitter-lesson-for-agent-memory` (Arjun Kumar / `clavia-labs`, `DAG P371` / `C3`, `Law-4: N0`)"
+372,372,track,1,1,0,2,1960,"Portal 372 — `https://github.com/abhi-iyer/nimbus` (`C4` / `DAG P372a`) & `https://meu-labs.net/raven/` (`C5` / `DAG P372b`, `Law-4: N0`)"
+374,374,track,1,1,3,26,7394,"Portal 374 — `https://whitecircle.com/halo/competition` + `https://whitecircle.com/research/halo` + `whitecircle/halo` & Notion Guides (`DAG P374`, `L"
+375,377,track,0,1,8,2,2693,"Portals 375–377 — `colony-technology/httpc`, `Qwen3.5-4B-LookAtMyQuant-Turbo4-3.6GB`, & `Matter-1 / LeMat-GenBench` (`Law-4: N0`)"
+378,378,written_only,1,1,2,6,1125,"Portal 378 — `https://github.com/LuminaBench/solved-conjectures/tree/main/solves/fourth-difference-log-convexity` (`MIT`, `75` solves, `Law-4: N0` ups"
+379,379,track,1,0,2,1,970,"Portal 379 — `https://arxiv.org/html/2611.37942v1` (*PocketRL*, `CC BY 4.0`) + `dualverse-ai/pocketrl` (`Apache-2.0`, `Law-4: N2`)"
+380,380,written_only,1,1,2,2,700,"Portal 380 — `https://github.com/kolinhuang0427/open-math-results/tree/main/targets/oeis-A360949` (`licenseInfo: null`, `385` targets / `63` Lean 4, `"
+381,381,audit_or_exp_only,1,1,2,3,2685,"Portal 381 — `https://github.com/hodge-computer/statement` (`Apache-2.0`, `Law-4: N0` upstream + `N1` live kernel audit & `SOP-23` catches)"
+382,382,written_only,1,1,8,0,1764,"Portal 382 — `https://github.com/google-deepmind/superhuman` (`Apache-2.0` code / `CC-BY-4.0` docs/data, `main @ cec5818`, `isPrivate: false`, `810★`,"
+383,383,written_only,1,1,1,4,1083,"Portal 383 — `https://arxiv.org/abs/2611.29832v1` (*Higher Realizability Toposes*, Yoshihiro Maruyama, `cs.LO`, `arXiv` non-exclusive, `0` GH/HF artif"
+384,384,written_only,1,1,1,1,1601,"Portal 384 — `https://arxiv.org/abs/2611.41696` (*Platonic Reasoning*, Randall Balestriero & Yann LeCun, `MIT` code / `CC-BY-SA-4.0` dataset, `Law-4: "
+385,385,track,1,1,8,1,1634,Portal 385 — `https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-general-position-pinned-distances` (`MIT` + `Apache-2.0` cro
+386,386,written_only,1,1,3,2,1188,"Portal 386 — `https://arxiv.org/html/2612.03144v1` (*The Riemann Hypothesis for humans*, Olga Holtz, `CC BY 4.0`, `2026-12-02`, `0` new GH/HF artifact"
+387,387,written_only,1,1,2,1,1745,"Portal 387 — `https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen3.8-27B-Facet` (`sha: 895215b9`, `Apache-2.0`) + `https://github.com/Tsotchke-C"
+388,388,written_only,1,1,2,3,1301,"Portal 388 — `https://github.com/CassOnMars/rhoboat` (`main @ 3ede2935bc`, `isPrivate: false`, **`license:null` QUARANTINE — 0 code reuse**, `6★`, `53"
+389,389,track,1,1,2,5,1306,"Portal 389 — `https://qualiacomputing.com/2024/07/30/costs-of-embodiment/` (*Costs of Embodiment*, Andrés Gómez Emilsson, `2024-07-30`; linked `Qualia"
+390,390,track,1,1,6,0,1575,"Portal 390 — `https://huggingface.co/MinimaLabs/KLM-1.6-Chat` (`apache-2.0`, `private: false`, `sha: ec8e64be32`, `57` likes, `866` dl; `MinimaLabs` `"
+391,391,written_only,1,1,1,3,1182,"Portal 391 — `https://arxiv.org/html/2602.12266v3` (*Repulsive Gravitational Force as a Witness of the Quantum Nature of Gravity*, Saldanha, Marletto "
+392,392,track,1,1,1,1,1661,"Portal 392 — `https://github.com/InviscidAI/OpenReynolds` (`MIT`, `main @ f50ac3b1fb`, `isPrivate: false`, `167★`, `20` forks, `130` branches, `214` P"
+393,393,track,1,1,8,0,2664,"Portal 393 — `https://pub.sakana.ai/auto-disco-ls/` (`SakanaAI/AutoDiscoLS` `Apache-2.0`, `arXiv:2611.40024v1`, `main`, `isPrivate: false`, `2★`, `Sak"
+394,394,track,1,1,1,5,2064,"Portal 394 — `https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces` (`Apache-2.0`, PR `#72`, `is"
+395,395,track,1,1,4,4,4123,"Portal 395 — `https://github.com/lluiseriksson` (`314` public GH repos, `isPrivate: false` for all `314`, `0` HF artifacts, `airr.science`, `Law-4: N0"
+396,396,track,1,1,4,0,3047,"Portal 396 — `https://github.com/MiniMax-AI/MiniMax-M4` (`license: null` QUARANTINE, `isPrivate: false`, `132★`, `5` forks, `main@8ec83a291b93`, `0` M"
+397,397,track,1,1,1,0,1929,"Portal 397 — `https://conjectures.io/results/b03bcd66-f923-4d67-a866-76f87400bb8c/solution` (`Main.lean` `license: null` QUARANTINE, `sha256:531c6ffc2"
+398,398,track,1,1,1,1,1758,Portal 398 — `https://www.radical-ai.com/news/radical-simulates-millions-of-atoms-with-coreweave` (+ CoreWeave blog `2026-12-03`; `TorchSim/torch-sim`
+399,401,track,1,1,4,3,4504,"Portals 399–401 — `arXiv:2611.28286v1` (`SBM`), `arXiv:2608.01692v4` (`BTM`), & `FlorentinCDX/Beckmann-Transport-Models` (`Law-4: N0`)"
+402,407,written_only,0,1,1,3,5324,"Portals 402–407 — `Foundation-0` `hist0ria` 6-PR Hub-and-Spoke Ecosystem (`isPrivate: false` all `6`, `OPEN Draft`, author `zero-aska` / `mithrax-exo`"
+408,409,track,1,1,0,12,2027,"Portals 408–409 — `arXiv:2611.12880v1` (*Kolmogorov-Chapman Maps*, `CC BY 4.0`, HTML `sha256:7ddbd0f8...1568af`) & `https://github.com/majhas/kc-maps`"
+410,410,written_only,1,1,0,6,1441,"Portal 410 — `https://github.com/kolinhuang0427/open-math-results` (`targets/cooper-2302.00757-conj11.2`, extends `Portal 380`, `main @ 20603890`, `is"
+411,412,track,1,1,0,4,1807,"Portals 411–412 — `arXiv:2611.11862v1` (*Are UFOs Real?*, HTML `sha256:b43c1d47...118326`) & `https://github.com/fl97inc/are-ufos-real` (`Apache-2.0`,"
+413,413,written_only,1,1,0,2,1464,"Portal 413 — `https://github.com/frnsco/constellation` (`main @ cd559540`, `isPrivate: false`, **`license: null` QUARANTINE — `0` code reuse**, `3★/0`"
+414,414,track,1,1,1,2,1508,"Portal 414 — `https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness` (`2026-11-10`, HTML `sha256:d0f1bb5f...118eb9`, `Law-4: N0` + "
+415,415,track,1,1,3,16,3102,"Portal 415 — `https://github.com/terrorproforma/GraPHIC` (`MIT`, `main @ f2810a472b`, `PyPI graphic-pic==1.0.0`, `isPrivate: false`, `4★/0` forks, `0`"
+416,416,track,1,1,2,21,2820,"Portal 416 — `arXiv:2612.03144v1` (*The Riemann Hypothesis for humans*, Olga Holtz w/ ChatGPT Astra 6.2 Max, `CC BY 4.0`; deep TeX/PDF/code-fidelity e"
+417,417,track,1,1,4,6,2537,"Portal 417 — `https://github.com/rleshner/erdos-561` (`MIT`, Lean `4.33.1`, `HEAD db0a8793c1` / replay-pinned `C1 e295aeb88d`, `isPrivate: false`, `2★"
+418,418,track,1,1,1,0,1778,Portal 418 — DeepMind Scientific Data Curation & Citation Verification (`https://deepmind.google/blog/scientific-data-curation-citation-verification-w
+419,419,written_only,1,1,0,3,1595,"Portal 419 — `mit-zardini-lab/leanncd` (`license: null`, Lean `4.36.0`) + `arXiv:2612.04311v1` (*Grab, Drop, Glue: Formalizing Deep Learning's Data Fl"
+420,420,written_only,0,1,0,3,1614,"Portal 420 — `Fortuna-laboratories/lemma` (`lemma-ml v0.1.0`, `Apache-2.0`, `HEAD 3addd82`, `5★`, `26` branches, `Law-4: N0`)"
+421,421,track,1,1,0,6,950,"Portal 421 — `arXiv:2612.04288v1` (*PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale*, D. E. Shaw Research, `physics.chem-ph`, closed"
+422,422,written_only,1,1,0,7,1991,"Portal 422 — `MoLT` (*Mixture-of-Loops Transformer*, Local TeX + `arXiv:2611.34923v1` + `hustvl/MoLT @ 16eac5a`, ByteDance Seed + HUSTVL + UofT, `Law-"
+423,423,written_only,1,1,0,16,1125,"Portal 423 — `arXiv:2612.04487v1` (*Fermion–Monopole Scattering: From Instantons to Rotor and Back*, Hao Geng & Zekai Wang, `hep-th`, `0` code, `Law-4"
+424,424,written_only,0,1,0,4,1421,"Portal 424 — `PriorLabs/autofit` (`v0.1.1`, `Apache-2.0` code / closed TabPFN-4 API, `HEAD 3273d235`, `102★`, `Law-4: N0`)"
+425,425,written_only,1,1,0,6,1385,"Portal 425 — `arXiv:2612.06167v1` (*Waiting for Gödel: Do Self-Improving Agents Improve at Improving?*, Surina, Foster, Kirsch, Hughes — Inherent Labs"
+426,426,track,1,1,1,16,2350,"Portal 426 — Google Research *Commitment Tuning* (`arXiv:2604.25907`, Chu-Cheng Lin & Eugene Ie, Blog `2026-12-04`, `0` Code / `0` Weights Released, `"
+427,427,track,1,1,0,0,1933,"Portal 427 — `ojus1/Tinkling` (`https://github.com/ojus1/Tinkling`, `HEAD 8c62edc`, Zig `0.17.1` + RDNA3 `gfx1100` HIP, `150` commits, `0` CI, Apache-"
+428,428,written_only,0,1,0,4,2244,"Portal 428 — `Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear` (`f46d2661`, `Apache-2.0`) + `Qwen/Qwen4-35B-A3B` + `Tsotchke-Corporation/GeoRefine` "
+429,429,written_only,0,1,0,3,1772,"Portal 429 — `Pyrfume` & Inverse-Psychophysics Cave (`18` Public Portals Audited, `5` Open Primary Human Corpora `>1.52M` Judgments + `hT1R1/T1R3`, `1"
+430,430,written_only,0,1,0,7,2715,"Portal 430 — Four-Kingdom Bio-Evolutionary Geometry, Higher-Order Jerk, & Live 6-Stage Grand Convergence Cave (`#6288`–`#6307`, `Law-4: N0` + `N1`)"
+431,431,written_only,1,1,6,11,2774,"Portal 431 — Apollo Research *RL Dynamics / Trait Selection Decomposition* (`arXiv:2612.04323v1`, Blogs, & `ApolloResearch/rl-dynamics` @ `52f5aaf2b2b"
+432,432,written_only,0,1,3,1,2175,"Portal 432 — `luka0x12/Lyra` (`Lyra-326M-base` & `Lyra-326M-Instruct`, GH `aeb08df670` `Apache-2.0` / HF `CC-BY-NC-4.0` Quarantined, `WEIGHTS=0`, `Law"
+433,433,written_only,0,1,5,4,2602,"Portal 433 — `lluiseriksson` 27h Portfolio Delta (`314 -> 370` Public Repos, `+56` New / `15` Updated / `+450` Commits, `18` Pure-`Init` Lean `4.36.0`"
+437,437,track,1,0,3,11,3634,"Portal 437 — `arXiv:2612.04683v1` (*Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models*, Williams, Chai, Türeci & Narasimhan,"
+438,438,track,1,1,4,0,4502,"Portal 438 — `Goedel-Prover-V3` (`https://princeton-pli.github.io/Goedel-Prover-V3/`, `princeton-pli/Goedel-Prover-V3 @ 9157fcfd789d` `Apache-2.0`, `P"
+436,436,track,0,1,3,22,4820,"Portal 436 — `openai/math` Big Update: Family 381 *Exotic Four-Spheres & Smooth 4D Poincaré Conjecture* (`231fff3d8465` / PR `#7`, `Apache-2.0`, `6` P"
+441,441,written_only,1,1,14,0,4602,"Portal 441 — `Atlantic-CC` (`https://atlantic-cc.org/`, `arXiv:2612.02061`) & Anthropic `Measuring Model Capabilities for Pacing the Frontier` (`2026-"
+439,439,track,1,1,2,2,5590,Portal 439 — `Gunes-Dili` / `arXiv:2609.30115v2` (`OED v4.0`) / `Zenodo 24642180` Update Cluster (`pCwOrM/gunes-dili @ 1b3524ba92` `BSL-1.1` Quarantin
+440,440,track,1,1,7,8,5449,"Portal 440 — Sliced Amortized OT (`arXiv:2604.15114v2` + `tmp0810/Sliced-Amortized-OT` `license:null`) + OpenReview `gLFhs8AKyU` (`ASCollab`, `arXiv:2"
+442,442,written_only,0,0,1,11,3901,"Portal 442 — Quorum-Sensing Inhibition (QSI) Multi-Agent Safety & Cross-Pillar Convergence (`EXP-QSI-HALO-CONVERGENCE`, Pure-`Init` Lean `4.36.0` `[]`"
+443,446,written_only,1,0,11,14,4561,"Portals 443–446 — Teamwork / DuoDiscover (`arXiv:2610.17184v1`, Google Research & Antigravity Blogs), AI Mathematician (`arXiv:2403.04571v2`), & BMS v"
+447,447,written_only,0,0,1,0,3702,"Portal 447 — `kindelia/Kindelia` (`main` Dec 05 C+Bend2 Rewrite, `license: null` Quarantine, & `SOP-23` Upstream PR Strike Blueprint)"
+448,450,track,1,1,2,11,4979,"Portals 448–450 — Kolmogorov / KT / Physics Complexity (`arXiv:0704.1147v1`, `giulioruffini.com/kt/`, `ericelmoznino.github.io/blog/2026/11/27/laws-of"
+451,454,written_only,1,0,4,33,4443,"Portals 451–454 — PRX / Parity / ArXiv Batch (`arXiv:0808.2669`, `arXiv:2609.25659v1`, `PRX 16, 041066`, `79jke/radius-three-parity`, `2026-12-05`, `p"
+455,471,track,0,0,7,21,10415,"Portals 455–471 — Dec 05 4-Bundle Convergence Batch (`Hitchhike`, `BankVal-ABC`, `JEPA-Sphere`, `EKA-QPh-Bio`, `2026-12-05`, `$0.00` CPU, `0` CAPTCHA "
+472,473,track,0,0,3,9,4354,"Portals 472–473 — Dec 05 Wave-4 Merge (`TRIP` & `TopoRobRel`) + Live Repo/PR Parity Check (`2026-12-05`, `$0.00` CPU + Pure-$\mathbb{Q}/\mathbb{Z}$ + "
+474,474,track,0,1,2,5,4582,"Portal 474 — `[account]/soko` Full-Branch Excavation & Turn-0 Domain-Stripped Interposition (`2026-12-05`, `isPrivate: false`, `60` Branches / `64` PRs"
+475,491,written_only,0,0,0,1,3453,"Portals 475–491 — HBRI + Reality Spelunking Wave-A/Wave-B Blinded-Certified Batch (`89 -> 106` Operator Cards, `2026-12-05`)"
