@@ -3,9 +3,11 @@ R='$WORK/refs'
 idx={}  # blob sha -> set of (repo, kind)   kind: main / branch / pr
 def run(args,cwd):
     return subprocess.run(args,cwd=cwd,capture_output=True,text=True).stdout
-repos=sorted(glob.glob(R+'/*.git'))+['~/cave-expedition/.git']
+# Extra repositories are passed as arguments: blobindex.py <repo-git-dir> ...
+repos=sorted(glob.glob(R+'/*.git'))+sys.argv[1:]
 for g in repos:
-    name=os.path.basename(g)[:-4] if g.endswith('.git') and not g.endswith('/.git') else 'Foundation-0_cave-expedition'
+    b=os.path.basename(g.rstrip('/'))
+    name=os.path.basename(os.path.dirname(g)) if b=='.git' else (b[:-4] if b.endswith('.git') else b)
     refs=run(['git','for-each-ref','--format=%(refname)'],g).split()
     head=run(['git','symbolic-ref','-q','HEAD'],g).strip()
     for r in refs:
