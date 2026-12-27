@@ -76,7 +76,7 @@ Python standard library only. Each script gave the same output in all three mode
 ```bash
 cd studies/independence-of-checks
 for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
-  python3 $flags simulate_mixing.py    # about 5 seconds; RESULT simulate_mixing: PASS
+  python3 $flags simulate_mixing.py    # a few seconds; RESULT simulate_mixing: PASS
   python3 $flags recheck_rulings.py    # RESULT recheck_rulings: PASS
   python3 $flags tally_rulings.py      # RESULT tally_rulings: PASS
 done
