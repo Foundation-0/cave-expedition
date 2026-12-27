@@ -1,0 +1,29 @@
+{
+  "schema": "independence_of_checks.classification.v1",
+  "note": "One reader's sorting of the 37 outside rulings by what could settle each one, and of the 18 rated results by whether the outside label kept the internal one. Judgement, not a ruling. No second reader has checked it.",
+  "settled_by": {
+    "computation": ["spectral/F3", "spectral/F4", "spectral/F5", "twoloop-stack/F3", "twoloop-stack/F5", "peeling/F2", "peeling/F3", "peeling/F4", "zerolog/F3", "zerolog/F4", "zerolog/F5", "leech-sheaf/F3", "leech-sheaf/F4", "physics/F1", "physics/F2", "physics/F3"],
+    "literature": ["spectral/F1", "spectral/F2", "twoloop-stack/F1", "twoloop-stack/F4", "peeling/F1", "peeling/F5", "zerolog/F1", "zerolog/F2", "folds-dn-e8/F1a", "folds-dn-e8/F3", "leech-sheaf/F1", "leech-sheaf/F5", "leech-sheaf/F6", "physics/F4", "physics/F5"],
+    "wording": ["spectral/F6", "twoloop-stack/F2", "folds-dn-e8/F1b", "folds-dn-e8/F2", "folds-dn-e8/F4", "leech-sheaf/F2"]
+  },
+  "labels": [
+    {"row": "`F_8` to `E_8` fold (017)", "internal": "N2", "outcome": "kept"},
+    {"row": "`F_n` to `D_n` for every `n` (009)", "internal": "N2", "outcome": "lowered"},
+    {"row": "Barnes-Wall and Leech realizations and arcs (020R)", "internal": "N2", "outcome": "lowered"},
+    {"row": "Fold-sheaf collapse (019)", "internal": "N2", "outcome": "lowered"},
+    {"row": "`R_opt` with sharpness (002)", "internal": "N2", "outcome": "lowered"},
+    {"row": "Higher moments A2 (014)", "internal": "N2", "outcome": "lowered"},
+    {"row": "Higher moments A4 (014)", "internal": "N2", "outcome": "lowered"},
+    {"row": "Two-loop law (005)", "internal": "N1", "outcome": "lowered", "note": "in part: identity N0, application N1"},
+    {"row": "`Q_stack` (006R)", "internal": "N1", "outcome": "lowered"},
+    {"row": "Peeling tower (004, Part A)", "internal": "N2", "outcome": "lowered"},
+    {"row": "Optimality theorem (004)", "internal": "N2", "outcome": "lowered"},
+    {"row": "No-log theorems A and B (010)", "internal": "N1", "outcome": "lowered", "note": "theorem A"},
+    {"row": "No-log theorems A and B (010)", "internal": "N2", "outcome": "lowered", "note": "theorem B"},
+    {"row": "No-log theorem C (010)", "internal": "N1", "outcome": "kept"},
+    {"row": "AeST closure (011R)", "internal": "N2", "outcome": "lowered"},
+    {"row": "The 185 km/s result (012)", "internal": "N1", "outcome": "kept", "note": "label kept, sentence reworded"},
+    {"row": "Inertia box certifier (013R)", "internal": "N1", "outcome": "kept"},
+    {"row": "Lindblad reduction (018)", "internal": "N2", "outcome": "lowered"}
+  ]
+}
